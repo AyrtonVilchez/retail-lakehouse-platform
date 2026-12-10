@@ -126,6 +126,74 @@ Run the tests with:
 python -m pytest tests/unit/ -v
 ```
 
-## 9. Next Steps
+## 9. Historical Sales
 
-The next implementation phase will generate historical sales transactions and prepare the datasets for ingestion into Databricks using Delta Lake and `COPY INTO`.
+### Overview
+
+The Historical Sales dataset contains 100,000 synthetic retail sales lines covering the period from January 1, 2021, to December 8, 2026.
+
+Each row represents one product line within a customer transaction. A transaction can contain multiple products, meaning multiple rows may share the same transaction_id.
+
+### Dataset Statistics
+
+| Metric | Value |
+|---|---:|
+| Sales lines | 100,000 |
+| Unique transactions | 33,336 |
+| Average basket size | ~3 products |
+| Historical start date | 2021-01-01 |
+| Historical end date | 2026-12-08 |
+| Currency | PEN |
+
+### Schema
+
+| Column | Description |
+|---|---|
+| transaction_id | Unique transaction identifier |
+| transaction_date | Transaction date |
+| transaction_time | Transaction time |
+| customer_id | Customer reference |
+| product_id | Product reference |
+| store_id | Store reference |
+| quantity | Units purchased |
+| unit_price | Product selling price |
+| discount_percent | Applied discount percentage |
+| discount_amount | Monetary discount |
+| total_amount | Final line amount |
+| payment_method | Payment method |
+| sales_channel | STORE or ONLINE |
+| transaction_status | COMPLETED, CANCELLED or PENDING |
+| currency | Transaction currency (PEN) |
+
+### Business Rules
+
+- Each transaction contains between 1 and 5 distinct products.
+- Transaction headers are consistent across all lines belonging to the same transaction.
+- Customer registration date must be earlier than or equal to the transaction date.
+- Product creation date must be earlier than or equal to the transaction date.
+- Store opening date must be earlier than or equal to the transaction date.
+- Quantity ranges from 1 to 10.
+- Discounts are 0%, 5%, 10%, 15% or 20%.
+- Monetary calculations use decimal arithmetic and ROUND_HALF_UP rounding.
+- All monetary values are expressed in Peruvian soles (PEN).
+- Customer, product and store references must exist in their respective master datasets.
+
+### Data Quality
+
+The dataset was validated for:
+
+- Referential integrity.
+- Historical date consistency.
+- Product price consistency.
+- Monetary calculation accuracy.
+- Transaction header consistency.
+- Basket size constraints.
+- Null values and business rules.
+
+Automated validation is implemented in:
+
+`tests/unit/test_historical_sales.py`
+
+## 10. Next Steps
+
+The next implementation phase will prepare the datasets for ingestion into Databricks using Delta Lake and `COPY INTO`.
