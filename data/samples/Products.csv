@@ -1,0 +1,1001 @@
+product_id,sku,product_name,category,subcategory,brand,unit_cost,unit_price,supplier,is_active,created_at,updated_at
+PROD000001,SKU00000001,Sus Dairy,Food,Dairy,Industrias Godoy & Asociados S.L.,371.29,549.73,Suministros BL S.Coop.,True,2026-06-10,2026-07-01 14:50:25
+PROD000002,SKU00000002,Cualquier Snacks,Food,Snacks,Giménez y Sanchez S.Coop.,45.3,77.9,Grupo Rocamora S.Com.,True,2021-03-24,2025-12-31 17:27:54
+PROD000003,SKU00000003,Máximo Bakery,Food,Bakery,Calatayud & Asociados S.Com.,117.87,231.35,Núñez y asociados S.L.L.,True,2022-04-29,2024-02-26 22:57:27
+PROD000004,SKU00000004,Mientras Cosmetics,Personal Care,Cosmetics,Bermúdez y Marcos S.L.L.,111.78,217.47,Fernandez & Asociados S.A.,True,2024-11-28,2026-01-18 12:00:58
+PROD000005,SKU00000005,Segundo Televisions,Electronics,Televisions,Hotel TX S.L.L.,171.44,233.14,Promociones Padilla S.A.T.,False,2022-12-10,2026-03-24 22:04:36
+PROD000006,SKU00000006,Estilo Dairy,Food,Dairy,Distribuciones LITZ S.L.,191.2,312.54,Logística Castellana S.A.T.,False,2023-04-10,2026-04-04 05:45:27
+PROD000007,SKU00000007,Papel Hygiene,Personal Care,Hygiene,Comercializadora Galván y asociados S.A.T.,403.95,862.49,Ruy Segarra Clavero S.C.P,True,2021-04-10,2023-12-16 01:53:03
+PROD000008,SKU00000008,Libre Furniture,Home,Furniture,Suministros Pujol y asociados S.A.T.,276.92,628.52,Transportes Bou S.L.,False,2023-02-06,2026-04-08 07:12:08
+PROD000009,SKU00000009,Sangre Haircare,Personal Care,Haircare,Suministros Bartolomé S.Com.,352.88,427.64,Benigna Iglesias Alberdi S.L.,True,2021-12-07,2023-03-26 20:40:29
+PROD000010,SKU00000010,Carrera Men,Clothing,Men,Manufacturas Cantón y asociados S.Com.,427.95,992.74,Abraham Lago Valle S.L.,False,2021-12-22,2026-07-17 07:24:35
+PROD000011,SKU00000011,Área Footwear,Clothing,Footwear,Finanzas Coronado y asociados S.L.,318.57,523.26,Hermanos Torres S.A.,False,2025-04-27,2025-07-18 15:38:29
+PROD000012,SKU00000012,Padre Women,Clothing,Women,Grupo Bermúdez S.A.,335.75,704.22,Olalla Bayón Casas S.A.,True,2024-02-02,2025-05-24 16:57:27
+PROD000013,SKU00000013,Embargo Haircare,Personal Care,Haircare,Suministros Galán & Asociados S.L.,268.0,396.77,Perea y Ríos S.L.N.E,False,2025-01-16,2026-03-19 01:04:54
+PROD000014,SKU00000014,Último Decoration,Home,Decoration,Comercializadora Internacionales S.A.,494.78,996.49,Hotel Avanzadas S.A.,True,2024-11-03,2025-02-04 23:40:54
+PROD000015,SKU00000015,Tu Men,Clothing,Men,Banco DMI S.A.T.,116.07,138.51,Tecnologías Herrero S.L.,False,2026-05-15,2026-06-06 20:44:35
+PROD000016,SKU00000016,Gran Decoration,Home,Decoration,Suministros WYL S.L.,34.96,83.3,Comercial LPF S.A.,False,2024-06-18,2025-04-09 18:59:46
+PROD000017,SKU00000017,Mejor Televisions,Electronics,Televisions,Español y Lopez S.Coop.,199.02,474.59,Supermercados FHCA S.A.,False,2025-07-25,2026-07-08 10:45:45
+PROD000018,SKU00000018,Dado Accessories,Electronics,Accessories,Alicia García Quero S.L.N.E,71.54,154.22,Restauración Abril S.L.U.,False,2023-01-05,2023-09-20 08:31:39
+PROD000019,SKU00000019,Película Cosmetics,Personal Care,Cosmetics,Lucho Rocha Torrecilla S.A.,449.12,758.65,Fábrica Barragán & Asociados S.L.,True,2023-04-04,2026-08-04 00:16:14
+PROD000020,SKU00000020,Favor Televisions,Electronics,Televisions,Ani Criado Barberá S.L.N.E,47.27,57.37,Farmaceútica EJ S.A.U,True,2021-06-27,2021-11-29 18:53:00
+PROD000021,SKU00000021,Través Audio,Electronics,Audio,Familia Rius S.L.,396.46,681.88,Julián & Asociados S.L.,True,2022-01-08,2026-11-12 22:04:39
+PROD000022,SKU00000022,Mañana Cleaning,Home,Cleaning,Castro y Marín S.Coop.,298.75,532.33,Alimentación GDF S.Coop.,False,2023-09-04,2024-09-08 18:51:26
+PROD000023,SKU00000023,Están Skincare,Personal Care,Skincare,Bayona & Asociados S.Com.,340.78,444.6,Supermercados Mate S.Coop.,False,2025-04-21,2025-11-12 23:41:38
+PROD000024,SKU00000024,Se Men,Clothing,Men,Construcción Cañizares y asociados S.A.,148.16,202.02,Despacho OKR S.L.,True,2026-07-25,2026-11-04 17:02:32
+PROD000025,SKU00000025,Economía Women,Clothing,Women,Comercial Bru y asociados S.L.L.,254.83,329.66,Familia Múgica S.L.,False,2023-04-01,2025-05-25 03:00:55
+PROD000026,SKU00000026,Poder Haircare,Personal Care,Haircare,Carmen Roma Agustí S.A.,78.11,170.23,Banco Peiró S.Coop.,True,2026-06-03,2026-07-23 20:48:00
+PROD000027,SKU00000027,Momento Hygiene,Personal Care,Hygiene,Hermanos Pastor S.L.N.E,245.33,319.18,Hermanos Gallo S.L.,False,2022-04-06,2025-12-01 07:13:13
+PROD000028,SKU00000028,Dios Women,Clothing,Women,Cortes y Guzmán S.L.N.E,30.85,72.04,Soluciones Amat S.A.,True,2026-09-04,2026-09-13 23:31:35
+PROD000029,SKU00000029,Unidad Beverages,Food,Beverages,Inmobiliaria Iberia S.L.,408.38,1008.81,Restauración SL S.L.L.,True,2023-10-30,2025-07-30 13:46:45
+PROD000030,SKU00000030,Primero Televisions,Electronics,Televisions,Hotel Avanzadas S.L.,473.53,650.12,Moya y Lopez S.L.N.E,False,2024-12-01,2025-08-29 14:06:19
+PROD000031,SKU00000031,Lucha Audio,Electronics,Audio,Muñoz y Amorós S.A.,357.05,602.93,Farmaceútica Lara & Asociados S.A.,False,2023-05-18,2024-11-13 11:40:35
+PROD000032,SKU00000032,Sean Cleaning,Home,Cleaning,Rubio & Asociados S.Com.,62.26,90.49,Infraestructuras Castellana S.L.,False,2024-09-12,2026-03-03 00:08:58
+PROD000033,SKU00000033,Siguientes Snacks,Food,Snacks,Promociones del Noroeste S.A.,277.85,540.25,Mir & Asociados S.L.,True,2021-01-06,2025-06-09 08:04:15
+PROD000034,SKU00000034,Trata Dairy,Food,Dairy,Morera y Quevedo S.L.,116.01,275.21,Finanzas Rivero S.L.,False,2023-07-23,2025-09-17 18:53:50
+PROD000035,SKU00000035,Blanco Snacks,Food,Snacks,Servicios Abad y asociados S.C.P,120.53,247.46,Montserrat y Sola S.Com.,True,2024-03-23,2024-12-18 08:12:34
+PROD000036,SKU00000036,Pública Haircare,Personal Care,Haircare,Nadia Doménech Blazquez S.C.P,362.23,848.06,Bueno & Asociados S.L.,False,2026-10-01,2026-10-21 17:57:37
+PROD000037,SKU00000037,Cualquier Televisions,Electronics,Televisions,Banca Privada Arteaga S.A.U,404.13,568.63,Emiliana Beltran Sarabia S.Com.,True,2022-11-29,2026-05-04 22:50:39
+PROD000038,SKU00000038,Estructura Decoration,Home,Decoration,Urrutia y Pulido S.A.U,212.94,379.14,Familia Rodríguez S.A.T.,True,2026-05-11,2026-07-25 12:16:03
+PROD000039,SKU00000039,Nuevos Dairy,Food,Dairy,Grupo Carrión S.Coop.,202.51,325.65,Guadalupe Molins Salas S.Coop.,True,2026-12-03,2026-12-09 06:51:58
+PROD000040,SKU00000040,Ocasión Audio,Electronics,Audio,Teófila Cuenca Taboada S.Coop.,96.72,169.8,Inmobiliaria del Sur S.L.,False,2025-04-18,2026-03-15 11:01:27
+PROD000041,SKU00000041,Otros Accessories,Electronics,Accessories,Industrias Llabrés y asociados S.Com.,232.39,541.6,Desarrollo MK S.L.,True,2023-05-04,2025-03-17 07:38:20
+PROD000042,SKU00000042,Base Furniture,Home,Furniture,Solano y asociados S.A.,27.19,67.95,Porras y Aller S.L.L.,True,2021-07-19,2025-01-27 22:47:33
+PROD000043,SKU00000043,Valor Bakery,Food,Bakery,Hermanos Martín S.L.,84.82,153.15,Giménez y Torrents S.A.T.,True,2025-11-24,2026-04-20 17:24:29
+PROD000044,SKU00000044,Si Furniture,Home,Furniture,Navarrete y Quiroga S.L.,83.99,96.83,Zaira Castell Amores S.L.N.E,False,2024-09-16,2026-10-10 10:02:45
+PROD000045,SKU00000045,Permite Footwear,Clothing,Footwear,Familia Romero S.A.,144.05,301.12,Germán Ayllón Juan S.Com.,False,2026-01-13,2026-08-20 04:30:52
+PROD000046,SKU00000046,Iba Audio,Electronics,Audio,Pinilla y asociados S.L.,149.76,368.07,Iniesta y Bilbao S.Coop.,True,2022-10-20,2024-09-25 08:25:10
+PROD000047,SKU00000047,Hicieron Men,Clothing,Men,Gomez & Asociados S.L.,26.97,48.38,Familia Huertas S.A.D,True,2025-08-03,2025-09-12 10:56:45
+PROD000048,SKU00000048,Luego Snacks,Food,Snacks,Desarrollo del Sur S.L.,41.9,58.7,Talleres Integrales S.L.,True,2021-03-05,2026-06-17 10:08:40
+PROD000049,SKU00000049,Conciencia Televisions,Electronics,Televisions,Inversiones Campoy S.Coop.,61.7,145.11,Restauración Puente & Asociados S.A.,True,2022-06-06,2023-05-27 20:11:22
+PROD000050,SKU00000050,Sangre Skincare,Personal Care,Skincare,Construcción Inteligentes S.L.L.,310.45,532.72,Banco BID S.L.,False,2026-11-16,2026-12-06 03:50:34
+PROD000051,SKU00000051,Ocasiones Women,Clothing,Women,Curro Rosselló Paredes S.L.,335.52,528.16,Laura Coronado Rozas S.A.,False,2021-02-09,2024-09-06 01:50:59
+PROD000052,SKU00000052,Pueblo Kitchen,Home,Kitchen,Adela Ruano Ledesma S.Com.,336.5,523.26,Compañía Integrales S.L.N.E,False,2025-06-10,2026-10-28 05:24:18
+PROD000053,SKU00000053,Nuevos Dairy,Food,Dairy,Navarrete y Andrade S.Coop.,230.23,575.09,Espada y asociados S.A.T.,True,2023-01-28,2026-04-07 19:47:01
+PROD000054,SKU00000054,Unidos Snacks,Food,Snacks,Alimentación Villanueva & Asociados S.A.,108.15,163.09,Torres y Hernandez S.L.,False,2023-03-14,2024-08-23 16:45:06
+PROD000055,SKU00000055,Jefe Bakery,Food,Bakery,Mónica Alemany Buendía S.Com.,186.02,253.54,Hervia y Medina S.L.,False,2026-06-30,2026-11-15 05:25:33
+PROD000056,SKU00000056,Sol Skincare,Personal Care,Skincare,Roig y asociados S.Com.,334.6,635.31,Kike Medina Iglesias S.A.T.,True,2024-02-21,2026-02-25 04:25:47
+PROD000057,SKU00000057,Ellos Accessories,Electronics,Accessories,Finanzas Gascón S.L.,59.48,77.0,Instalaciones Cabrera & Asociados S.Com.,True,2022-08-22,2025-04-28 08:57:36
+PROD000058,SKU00000058,Propio Children,Clothing,Children,Grupo Lledó S.A.,303.21,642.43,Hermanos Cases S.L.,True,2024-01-27,2024-10-31 18:03:56
+PROD000059,SKU00000059,Vio Footwear,Clothing,Footwear,Hermanos Soria S.Coop.,127.06,301.9,Espinosa & Asociados S.C.P,True,2025-03-06,2025-05-24 16:22:20
+PROD000060,SKU00000060,Pese Beverages,Food,Beverages,Servicios DGC S.A.,415.02,501.97,Compañía Hurtado & Asociados S.Coop.,False,2025-01-24,2025-04-22 14:44:18
+PROD000061,SKU00000061,Produce Accessories,Electronics,Accessories,Sanjuan y Salas S.Com.,82.47,144.03,Mayoral y Barrena S.Coop.,False,2024-07-17,2025-07-02 14:13:34
+PROD000062,SKU00000062,República Skincare,Personal Care,Skincare,Infraestructuras Española S.A.,57.71,139.99,Comercializadora Crespi S.A.,True,2021-11-05,2023-08-12 13:47:20
+PROD000063,SKU00000063,Color Skincare,Personal Care,Skincare,Lupe Antúnez Guardiola S.C.P,417.63,808.69,Talleres Belda & Asociados S.L.N.E,True,2024-10-31,2026-04-19 10:48:33
+PROD000064,SKU00000064,Cultura Kitchen,Home,Kitchen,Hotel HNHD S.L.,22.83,37.49,Supermercados Casanova y asociados S.L.,True,2026-04-26,2026-07-11 19:48:31
+PROD000065,SKU00000065,Congreso Women,Clothing,Women,Urbano Bernat Ariño S.L.N.E,341.67,700.55,Ibáñez & Asociados S.A.,False,2024-06-04,2025-07-31 22:04:25
+PROD000066,SKU00000066,Clase Cosmetics,Personal Care,Cosmetics,Hermanos Arjona S.L.,486.97,1052.73,Tecnologías Villena S.L.,True,2026-09-26,2026-11-20 20:18:39
+PROD000067,SKU00000067,Cantidad Audio,Electronics,Audio,Téllez y Bou S.Coop.,440.95,521.85,Mínguez y Montesinos S.L.,False,2023-05-15,2024-02-20 22:24:20
+PROD000068,SKU00000068,Libertad Kitchen,Home,Kitchen,Luis Pérez Arco S.Coop.,134.87,298.46,Iniesta y asociados S.A.,True,2022-05-15,2025-03-04 15:56:37
+PROD000069,SKU00000069,Solución Furniture,Home,Furniture,Hnos Reyes S.A.,429.58,623.01,Valentín y asociados S.L.,False,2024-06-09,2026-08-17 09:32:19
+PROD000070,SKU00000070,Contrario Children,Clothing,Children,Instalaciones Ríos S.L.N.E,410.63,955.24,Domingo Andres Heras S.L.,True,2022-09-25,2023-11-13 20:34:41
+PROD000071,SKU00000071,No Bakery,Food,Bakery,Buendía y Gomila S.L.U.,200.44,305.89,Talleres HI S.L.N.E,True,2023-08-24,2025-12-26 16:46:00
+PROD000072,SKU00000072,Participación Children,Clothing,Children,Soluciones Tolosa y asociados S.A.U,321.46,543.13,Restauración Farré S.L.N.E,False,2023-06-26,2025-08-24 12:07:25
+PROD000073,SKU00000073,Abril Dairy,Food,Dairy,Comercializadora Llorente S.L.,438.77,659.31,Nieto y Vera S.C.P,False,2025-04-29,2026-11-29 15:54:04
+PROD000074,SKU00000074,Mayores Dairy,Food,Dairy,Transportes Comas y asociados S.Coop.,299.09,483.53,Márquez y asociados S.Coop.,False,2021-01-08,2023-06-05 18:00:11
+PROD000075,SKU00000075,Ocho Furniture,Home,Furniture,Restauración Ibéricos S.L.L.,193.83,373.78,Arranz y Monreal S.L.,False,2023-09-27,2024-07-16 01:28:12
+PROD000076,SKU00000076,Análisis Beverages,Food,Beverages,Transportes Arco S.A.,2.84,6.81,Cabrera y asociados S.A.,True,2024-03-30,2025-11-19 18:03:32
+PROD000077,SKU00000077,Carta Footwear,Clothing,Footwear,Soluciones Cortes S.A.,36.85,75.42,Manufacturas Puga & Asociados S.L.L.,False,2024-11-20,2024-12-01 22:05:59
+PROD000078,SKU00000078,Ex Hygiene,Personal Care,Hygiene,Torrents & Asociados S.Coop.,332.37,438.14,Instalaciones Ibéricos S.L.,False,2026-09-27,2026-11-17 19:25:48
+PROD000079,SKU00000079,Cultural Hygiene,Personal Care,Hygiene,Supermercados KU S.A.,334.11,531.35,Hermanos Palmer S.Com.,False,2024-09-10,2025-02-09 22:13:32
+PROD000080,SKU00000080,Conjunto Haircare,Personal Care,Haircare,Escolano y Domínguez S.A.,97.54,199.73,Hernando y Valenciano S.L.N.E,False,2022-03-29,2024-04-25 16:40:49
+PROD000081,SKU00000081,Pronto Accessories,Electronics,Accessories,Talleres Jara & Asociados S.L.N.E,204.23,464.73,Valentina Maestre Cruz S.A.,False,2022-03-21,2024-03-11 09:13:30
+PROD000082,SKU00000082,Partir Women,Clothing,Women,Ibáñez y Saura S.L.L.,216.08,417.68,Restauración del Sur S.A.,False,2023-12-10,2026-06-09 18:15:39
+PROD000083,SKU00000083,Fuerza Cleaning,Home,Cleaning,Instalaciones Almeida y asociados S.C.P,222.2,319.63,Hnos Macías S.L.,False,2024-03-30,2026-09-04 10:49:24
+PROD000084,SKU00000084,Unidad Computers,Electronics,Computers,Gilabert & Asociados S.Coop.,143.33,293.28,Construcción Ariza S.Com.,False,2022-12-16,2025-07-16 01:01:24
+PROD000085,SKU00000085,Podemos Bakery,Food,Bakery,Catalá & Asociados S.L.N.E,337.05,489.82,Ribes & Asociados S.A.D,True,2024-10-01,2024-11-21 19:55:11
+PROD000086,SKU00000086,Conjunto Computers,Electronics,Computers,Distribuciones Jimenez y asociados S.L.N.E,25.01,61.98,Manufacturas Cardona y asociados S.L.N.E,True,2025-08-03,2026-05-14 04:04:43
+PROD000087,SKU00000087,Razones Cleaning,Home,Cleaning,Paz y Bosch S.L.,443.3,854.31,Hermanos Casals S.Coop.,False,2022-03-14,2024-02-12 23:03:02
+PROD000088,SKU00000088,Francia Cleaning,Home,Cleaning,Restauración Pera & Asociados S.L.,123.5,251.41,Amador Mosquera Giralt S.L.,True,2026-09-22,2026-12-03 17:19:24
+PROD000089,SKU00000089,Hermano Beverages,Food,Beverages,Soluciones Carnero & Asociados S.A.,110.98,248.1,Hermanos Ugarte S.A.,False,2026-05-29,2026-11-25 07:17:13
+PROD000090,SKU00000090,Causa Snacks,Food,Snacks,Restauración Santiago S.Com.,126.1,289.43,Cortes y Ribera S.L.,False,2022-12-31,2026-10-09 07:25:28
+PROD000091,SKU00000091,Base Televisions,Electronics,Televisions,Banco Pellicer & Asociados S.Com.,334.45,830.66,Promociones Españolas S.L.U.,False,2025-03-01,2026-06-22 04:35:20
+PROD000092,SKU00000092,Llama Cleaning,Home,Cleaning,Barrera y asociados S.C.P,415.62,785.37,Talleres IH S.Coop.,True,2024-02-16,2026-06-10 19:09:30
+PROD000093,SKU00000093,Fuego Cleaning,Home,Cleaning,Hervia & Asociados S.L.,131.08,194.49,Comercializadora Ibérica S.Coop.,False,2021-03-08,2021-08-12 03:24:25
+PROD000094,SKU00000094,Cuadro Cosmetics,Personal Care,Cosmetics,Alimentación Lluch S.L.L.,314.12,477.68,Desarrollo Iglesia S.L.,True,2022-12-25,2024-05-18 09:35:16
+PROD000095,SKU00000095,Hombre Women,Clothing,Women,Hermanos Gárate S.Coop.,137.31,217.17,Grupo Lara S.A.,True,2021-12-08,2022-02-26 02:18:27
+PROD000096,SKU00000096,Ante Audio,Electronics,Audio,Tecnologías OAF S.Coop.,117.17,244.51,Hermanos Sedano S.L.,True,2024-07-31,2026-10-26 05:53:24
+PROD000097,SKU00000097,Investigación Beverages,Food,Beverages,Roldan y Campoy S.Coop.,204.98,385.88,Candelario Berrocal Montserrat S.Coop.,False,2021-04-07,2021-10-12 23:28:14
+PROD000098,SKU00000098,Da Bakery,Food,Bakery,Piquer y asociados S.Coop.,416.78,698.44,Cabezas y Carbó S.L.L.,True,2021-07-24,2022-08-20 01:31:36
+PROD000099,SKU00000099,Modelo Cosmetics,Personal Care,Cosmetics,Suministros del Norte S.L.N.E,239.54,580.33,Nicolau y Santana S.Com.,False,2026-07-16,2026-10-31 01:24:30
+PROD000100,SKU00000100,Alto Cleaning,Home,Cleaning,Jara y asociados S.L.N.E,270.03,578.34,Bonifacio Bou Blázquez S.A.,True,2021-10-23,2024-06-20 01:17:39
+PROD000101,SKU00000101,Octubre Kitchen,Home,Kitchen,Comercial Murcia S.L.,137.92,249.03,Otero y Rocha S.L.N.E,False,2021-10-28,2024-12-28 18:33:48
+PROD000102,SKU00000102,Debido Footwear,Clothing,Footwear,Minería Calleja & Asociados S.A.,362.64,828.52,Jacobo Campoy Ordóñez S.L.L.,True,2021-06-09,2023-11-19 15:12:10
+PROD000103,SKU00000103,Práctica Skincare,Personal Care,Skincare,Hotel Romeu & Asociados S.Coop.,453.65,884.19,Banca Privada Escribano y asociados S.L.,True,2024-02-16,2024-08-12 11:14:05
+PROD000104,SKU00000104,Total Beverages,Food,Beverages,Grupo Clemente S.Coop.,69.58,123.39,Baños y Cifuentes S.L.,True,2023-08-18,2025-01-26 21:34:53
+PROD000105,SKU00000105,Ideas Footwear,Clothing,Footwear,Restauración del Noroeste S.Coop.,165.02,291.07,Promociones Mesa S.L.,False,2021-04-06,2022-01-16 01:56:55
+PROD000106,SKU00000106,Victoria Decoration,Home,Decoration,Grupo Criado S.L.,376.5,855.82,Familia Lladó S.Com.,False,2025-10-30,2026-01-03 23:42:50
+PROD000107,SKU00000107,Parecía Beverages,Food,Beverages,Severino Llano Garriga S.L.,11.65,21.88,Minería FJE S.Coop.,False,2024-08-10,2026-09-03 10:46:50
+PROD000108,SKU00000108,Ley Computers,Electronics,Computers,Ballesteros y Aguilera S.A.D,391.05,793.78,Desarrollo Integrales S.C.P,True,2023-08-17,2023-10-26 13:16:55
+PROD000109,SKU00000109,Cabo Audio,Electronics,Audio,Echevarría y Castelló S.Com.,419.94,835.18,Minería Española S.Com.,True,2022-01-08,2022-02-01 00:23:00
+PROD000110,SKU00000110,Al Televisions,Electronics,Televisions,África Bermejo Millán S.Coop.,335.39,641.05,Rios y Mancebo S.A.,True,2021-05-12,2025-01-26 06:53:27
+PROD000111,SKU00000111,Tienen Decoration,Home,Decoration,Paz Paredes Borja S.Com.,383.92,528.47,Industrias EBU S.Com.,True,2021-03-06,2023-12-10 00:28:15
+PROD000112,SKU00000112,Aquella Accessories,Electronics,Accessories,Comercializadora Vicens S.L.,55.83,66.14,Minería del Levante S.L.,False,2023-11-21,2024-10-30 04:48:18
+PROD000113,SKU00000113,Política Cosmetics,Personal Care,Cosmetics,Construcción Globales S.C.P,199.53,422.06,Despacho Benet S.A.,True,2026-06-29,2026-12-04 06:20:51
+PROD000114,SKU00000114,Nuevos Haircare,Personal Care,Haircare,Isa Moraleda Molina S.A.,52.75,115.67,Tecnologías GPE S.Com.,True,2026-05-05,2026-11-12 21:30:16
+PROD000115,SKU00000115,Pronto Skincare,Personal Care,Skincare,Anselmo Barberá Peinado S.L.L.,174.91,302.3,Compañía ETEX S.L.,False,2021-08-19,2024-04-09 09:41:12
+PROD000116,SKU00000116,Reforma Snacks,Food,Snacks,Logística del Sur S.Coop.,324.48,378.69,Hnos Calderón S.L.L.,False,2021-05-08,2025-03-05 06:34:30
+PROD000117,SKU00000117,Mundial Furniture,Home,Furniture,Banco Huguet S.L.,217.89,357.11,Azucena Yáñez Cuenca S.Com.,False,2023-12-04,2024-04-13 00:01:04
+PROD000118,SKU00000118,Capital Televisions,Electronics,Televisions,Badía y asociados S.A.,89.72,166.37,Restauración NSY S.Coop.,False,2023-05-29,2025-01-19 19:56:10
+PROD000119,SKU00000119,Hace Cosmetics,Personal Care,Cosmetics,Minería Menéndez S.L.N.E,233.51,528.84,Castelló y Blazquez S.Com.,False,2022-04-13,2025-02-11 17:16:31
+PROD000120,SKU00000120,Volvió Women,Clothing,Women,Compañía Roda S.Coop.,415.7,526.69,Hermanos Mendizábal S.A.,False,2024-03-16,2025-08-08 06:29:36
+PROD000121,SKU00000121,R Televisions,Electronics,Televisions,Gregorio Gonzalo Cervantes S.A.,285.79,586.46,Construcción Vera & Asociados S.L.,False,2022-10-28,2024-04-10 20:42:18
+PROD000122,SKU00000122,P Beverages,Food,Beverages,Correa y Cámara S.A.,425.77,594.16,Supermercados Arranz S.Com.,True,2026-04-05,2026-05-25 21:27:56
+PROD000123,SKU00000123,Niveles Children,Clothing,Children,Emiliana López Sanchez S.A.U,171.49,401.02,Inversiones del Sur S.L.N.E,False,2026-10-03,2026-10-26 01:29:07
+PROD000124,SKU00000124,Padres Skincare,Personal Care,Skincare,Íñigo Luján Piña S.Coop.,259.28,365.05,Cáceres y Flores S.L.,True,2022-08-26,2025-10-11 20:12:34
+PROD000125,SKU00000125,Sólo Cleaning,Home,Cleaning,Sandra Pera Calderon S.L.,278.48,410.6,Instalaciones NO S.L.N.E,False,2022-03-06,2024-04-20 17:35:27
+PROD000126,SKU00000126,Sí Cleaning,Home,Cleaning,Supermercados del Levante S.L.N.E,396.88,506.27,Baeza y Prieto S.Coop.,True,2022-04-03,2025-12-22 04:19:07
+PROD000127,SKU00000127,Hace Kitchen,Home,Kitchen,Gomez & Asociados S.Com.,154.49,298.95,Manufacturas HO S.L.L.,False,2023-01-03,2024-08-24 21:18:58
+PROD000128,SKU00000128,Diferencia Hygiene,Personal Care,Hygiene,Vidal Adadia Bernad S.A.,213.9,461.39,Despacho del Noroeste S.A.,False,2026-12-03,2026-12-04 16:25:34
+PROD000129,SKU00000129,Llegar Footwear,Clothing,Footwear,Comercial VP S.Coop.,136.92,203.93,Transportes BGDL S.C.P,True,2023-06-15,2024-06-18 03:52:11
+PROD000130,SKU00000130,Tengo Accessories,Electronics,Accessories,Soluciones Iberia S.L.,61.54,115.29,Promociones XC S.L.,True,2021-01-05,2026-03-30 03:31:31
+PROD000131,SKU00000131,Lo Audio,Electronics,Audio,Soriano y Arranz S.L.,369.83,563.35,Izaguirre & Asociados S.Com.,False,2025-04-27,2026-07-01 10:08:28
+PROD000132,SKU00000132,Gente Bakery,Food,Bakery,Manufacturas CC S.L.L.,149.53,244.81,Talleres Tejero S.L.,False,2021-07-29,2024-07-04 06:20:15
+PROD000133,SKU00000133,Corazón Snacks,Food,Snacks,Angelino Marcos Fortuny S.A.,65.04,78.79,Banco Internacionales S.L.N.E,True,2022-02-23,2022-09-07 01:07:01
+PROD000134,SKU00000134,G Hygiene,Personal Care,Hygiene,José Luis Arce Feijoo S.C.P,349.31,461.26,Hermanos Llano S.A.,False,2025-05-21,2026-03-26 07:26:03
+PROD000135,SKU00000135,Ii Dairy,Food,Dairy,Sabater y Pomares S.Com.,287.88,513.49,Transportes Valencia S.Com.,False,2024-02-18,2025-12-27 18:43:41
+PROD000136,SKU00000136,Informe Women,Clothing,Women,Suministros WZ S.A.,482.82,719.81,Logística Calderon & Asociados S.Com.,False,2025-06-02,2025-12-26 04:02:02
+PROD000137,SKU00000137,Cara Dairy,Food,Dairy,Diaz y Saldaña S.Com.,201.55,251.94,Hermanos Royo S.C.P,True,2023-07-08,2024-10-26 02:59:37
+PROD000138,SKU00000138,Crecimiento Audio,Electronics,Audio,Parra y Vilalta S.L.,405.95,986.99,Banca Privada Clavero S.L.L.,True,2021-06-28,2022-02-16 03:28:29
+PROD000139,SKU00000139,Cuando Computers,Electronics,Computers,Comercializadora Guzman S.L.,279.92,479.18,Paredes y asociados S.L.N.E,True,2026-10-08,2026-11-19 13:01:00
+PROD000140,SKU00000140,Pasado Cosmetics,Personal Care,Cosmetics,Raimundo Peral Saldaña S.L.,226.36,395.6,Promociones Puig S.Com.,False,2021-04-11,2026-06-03 23:08:26
+PROD000141,SKU00000141,Líder Men,Clothing,Men,Banca Privada JAVG S.L.,305.6,656.77,Iker Machado Tudela S.A.D,True,2023-05-16,2024-06-06 18:11:48
+PROD000142,SKU00000142,Puntos Accessories,Electronics,Accessories,Supermercados Bonilla S.L.L.,330.89,450.68,Olivera & Asociados S.Coop.,True,2022-02-26,2022-10-14 01:43:13
+PROD000143,SKU00000143,Tribunal Skincare,Personal Care,Skincare,Farmaceútica Pardo S.Coop.,79.95,136.03,Finanzas MZ S.Com.,False,2023-06-22,2024-09-29 23:11:43
+PROD000144,SKU00000144,Posibilidad Men,Clothing,Men,Compañía Bastida S.Com.,117.28,246.8,Begoña Reig Recio S.L.L.,False,2025-11-14,2026-08-27 13:00:09
+PROD000145,SKU00000145,N Bakery,Food,Bakery,Benavent y asociados S.Coop.,462.11,1022.91,Castellanos & Asociados S.L.,True,2021-08-18,2022-09-11 09:02:31
+PROD000146,SKU00000146,Hijos Furniture,Home,Furniture,Familia Villegas S.A.,273.19,553.02,Distribuciones Mora S.L.N.E,False,2022-02-05,2025-10-11 02:21:26
+PROD000147,SKU00000147,R Computers,Electronics,Computers,Compañía Iglesia & Asociados S.L.,31.7,70.38,Desarrollo Mateo & Asociados S.Coop.,False,2022-12-02,2024-05-22 12:40:31
+PROD000148,SKU00000148,Tienen Furniture,Home,Furniture,Armengol & Asociados S.A.,235.41,367.36,Fábrica Riera & Asociados S.Coop.,False,2022-06-08,2023-09-30 01:33:28
+PROD000149,SKU00000149,Segundo Footwear,Clothing,Footwear,Tecnologías Hierro y asociados S.Com.,220.0,430.62,Comercial WZ S.A.D,False,2026-05-03,2026-11-30 21:09:02
+PROD000150,SKU00000150,Semana Children,Clothing,Children,Ojeda y asociados S.A.,14.88,21.71,Villa & Asociados S.Com.,True,2026-02-28,2026-04-24 19:05:21
+PROD000151,SKU00000151,Nosotros Men,Clothing,Men,Jose Miguel Chico Caballero S.A.,382.03,529.69,Ripoll y Hurtado S.L.N.E,False,2024-12-20,2025-03-25 03:58:26
+PROD000152,SKU00000152,Constitución Women,Clothing,Women,Falcó & Asociados S.Coop.,498.48,866.58,Andrea Mendez Valencia S.A.,False,2022-05-12,2025-02-22 07:23:02
+PROD000153,SKU00000153,Joven Beverages,Food,Beverages,Fábrica del Levante S.A.,175.28,280.44,Transportes Sosa y asociados S.Coop.,True,2024-05-06,2026-06-30 04:20:07
+PROD000154,SKU00000154,Hoy Accessories,Electronics,Accessories,Promociones Quintana y asociados S.A.,207.0,376.51,Grupo Pareja S.Coop.,False,2021-11-30,2025-07-30 20:18:12
+PROD000155,SKU00000155,Mundial Skincare,Personal Care,Skincare,María Cristina Losa Carrera S.A.,228.5,359.8,Servicios PRW S.L.,False,2021-08-17,2024-11-29 08:15:22
+PROD000156,SKU00000156,Duda Beverages,Food,Beverages,Vall y Arjona S.A.,432.73,979.55,Manufacturas Sáez S.Coop.,True,2022-09-11,2025-04-03 21:26:48
+PROD000157,SKU00000157,Mejor Cosmetics,Personal Care,Cosmetics,Montalbán & Asociados S.Com.,207.8,291.59,Manufacturas Vendrell y asociados S.L.,False,2022-04-08,2026-08-26 14:53:37
+PROD000158,SKU00000158,Encontrar Cosmetics,Personal Care,Cosmetics,Hermanos Muñoz S.L.,313.45,682.06,Mena y Amor S.Coop.,True,2023-07-21,2025-07-27 17:16:45
+PROD000159,SKU00000159,Chile Women,Clothing,Women,Comercial del Sur S.A.,463.98,808.0,Coloma y Herrera S.A.,False,2023-04-05,2026-01-17 10:12:10
+PROD000160,SKU00000160,Al Dairy,Food,Dairy,Mauricio Riquelme Cordero S.Com.,486.63,959.62,Soluciones del Sur S.L.N.E,True,2021-12-08,2023-07-23 17:54:39
+PROD000161,SKU00000161,Apenas Accessories,Electronics,Accessories,Logística del Sur S.Coop.,276.32,523.78,Duran y asociados S.L.N.E,True,2021-07-13,2022-09-15 00:10:34
+PROD000162,SKU00000162,Dios Computers,Electronics,Computers,Tecnologías Fernandez & Asociados S.C.P,231.8,303.33,Hotel Martorell y asociados S.L.,True,2023-11-30,2026-03-27 14:32:30
+PROD000163,SKU00000163,Voz Decoration,Home,Decoration,Paco Llanos Maestre S.A.,255.42,388.01,Prat y Ochoa S.L.N.E,False,2026-11-15,2026-12-08 17:43:47
+PROD000164,SKU00000164,Había Kitchen,Home,Kitchen,Compañía Olivares y asociados S.L.,229.48,308.71,Iker Franch Linares S.L.N.E,True,2022-04-01,2024-09-19 09:43:11
+PROD000165,SKU00000165,Nacional Haircare,Personal Care,Haircare,Industrias CV S.A.T.,432.29,658.35,Comercial Españolas S.Com.,False,2026-12-03,2026-12-06 07:06:55
+PROD000166,SKU00000166,Derecha Children,Clothing,Children,Alimentación Cruz S.Com.,410.63,629.02,Albina Flores Madrigal S.Com.,False,2025-01-07,2025-03-26 02:17:34
+PROD000167,SKU00000167,Precios Cosmetics,Personal Care,Cosmetics,Hotel MSBV S.Com.,432.9,758.8,Banco Puerta S.L.,False,2026-06-30,2026-07-11 11:43:03
+PROD000168,SKU00000168,Pp Children,Clothing,Children,Familia Martín S.Coop.,276.85,521.48,Manufacturas XHB S.L.N.E,False,2022-08-02,2025-01-17 08:13:19
+PROD000169,SKU00000169,Sigue Women,Clothing,Women,Finanzas Capdevila y asociados S.A.,490.43,722.1,Flora Jimenez Estrada S.A.,False,2022-02-21,2026-06-06 12:49:19
+PROD000170,SKU00000170,Comunicación Televisions,Electronics,Televisions,Farmaceútica del Mediterráneo S.L.L.,23.74,51.17,Bolaños y asociados S.L.,False,2023-11-14,2025-02-14 07:18:05
+PROD000171,SKU00000171,Valor Kitchen,Home,Kitchen,Hurtado & Asociados S.C.P,248.67,298.4,Supermercados Integrales S.L.N.E,False,2022-07-29,2023-10-08 20:46:53
+PROD000172,SKU00000172,Construcción Beverages,Food,Beverages,Hermanos Palomares S.L.,51.66,122.9,Familia Solana S.Com.,True,2023-07-28,2026-01-17 19:42:38
+PROD000173,SKU00000173,Sistemas Televisions,Electronics,Televisions,Consultoría Marquez y asociados S.Coop.,435.72,1071.63,Desarrollo del Sur S.A.,True,2024-06-13,2026-08-02 15:19:15
+PROD000174,SKU00000174,Ir Decoration,Home,Decoration,Marita Gil Huertas S.L.,170.6,355.73,Supermercados KEDD S.Coop.,True,2026-02-25,2026-07-20 02:26:09
+PROD000175,SKU00000175,Respuesta Footwear,Clothing,Footwear,Distribuciones Mosquera S.L.L.,477.16,952.5,Demetrio Fuertes Torrijos S.A.,False,2025-04-20,2025-09-24 00:28:31
+PROD000176,SKU00000176,Título Skincare,Personal Care,Skincare,Hnos Catalán S.Coop.,309.49,454.0,Cintia Barco Sevilla S.L.,False,2025-05-05,2026-04-16 00:23:57
+PROD000177,SKU00000177,Más Computers,Electronics,Computers,Iñiguez y Acero S.L.,218.12,279.83,Banco RDZ S.L.N.E,True,2023-08-16,2026-09-12 13:50:09
+PROD000178,SKU00000178,Este Kitchen,Home,Kitchen,Soluciones Escolano & Asociados S.L.,347.61,823.7,Perelló y Piñeiro S.Coop.,True,2021-08-03,2025-08-08 16:10:48
+PROD000179,SKU00000179,Eso Men,Clothing,Men,Minería Carrasco S.A.,148.1,245.26,Ángel y Castejón S.L.,True,2024-03-18,2025-10-22 13:04:50
+PROD000180,SKU00000180,El Televisions,Electronics,Televisions,Hermanos Sierra S.L.,283.83,630.07,Pinilla y Gras S.C.P,True,2022-11-23,2026-06-11 20:24:20
+PROD000181,SKU00000181,Tú Computers,Electronics,Computers,Consultoría Castellana S.L.L.,305.53,509.15,Alcázar y Hernandez S.A.D,True,2023-12-12,2024-08-08 23:20:38
+PROD000182,SKU00000182,Entre Kitchen,Home,Kitchen,Elba Atienza Hierro S.L.,117.63,236.57,Ródenas y Guillén S.Coop.,False,2021-11-10,2026-11-29 07:41:09
+PROD000183,SKU00000183,Justicia Men,Clothing,Men,Hotel Montaña y asociados S.A.U,449.66,799.54,Hotel Reyes S.Com.,False,2021-06-25,2022-09-03 09:15:57
+PROD000184,SKU00000184,Aquellas Haircare,Personal Care,Haircare,Suministros Valcárcel S.A.,38.78,94.08,Piquer y asociados S.L.,False,2021-07-09,2026-04-03 15:54:40
+PROD000185,SKU00000185,Falta Decoration,Home,Decoration,Espejo y Sáenz S.A.U,229.5,357.53,Inversiones Globales S.L.L.,False,2024-06-22,2025-02-08 19:14:08
+PROD000186,SKU00000186,Relaciones Furniture,Home,Furniture,Cañete y Pont S.A.U,120.13,230.9,Manufacturas Española S.L.N.E,False,2021-06-29,2026-04-11 06:32:09
+PROD000187,SKU00000187,Pasa Men,Clothing,Men,Comercial Integrales S.Com.,489.02,996.92,Familia Fabra S.L.,False,2024-02-27,2024-07-19 15:18:27
+PROD000188,SKU00000188,Crecimiento Snacks,Food,Snacks,Tecnologías Ibérica S.L.N.E,432.8,952.47,Mateo & Asociados S.A.T.,True,2025-12-31,2026-10-08 07:00:50
+PROD000189,SKU00000189,Ideas Cosmetics,Personal Care,Cosmetics,Yaiza Herrera Fuente S.Com.,416.75,987.26,Logística Inteligentes S.Com.,True,2022-08-14,2023-08-13 11:43:46
+PROD000190,SKU00000190,Fuerza Hygiene,Personal Care,Hygiene,Infraestructuras Palomares y asociados S.Coop.,111.06,156.23,María Montero Frutos S.Com.,False,2025-07-16,2026-12-01 21:02:32
+PROD000191,SKU00000191,Administración Computers,Electronics,Computers,Despacho Avanzadas S.C.P,451.9,913.99,Marquez y Corominas S.A.,False,2024-07-10,2024-09-19 00:23:43
+PROD000192,SKU00000192,Experiencia Furniture,Home,Furniture,Transportes Internacionales S.C.P,290.63,621.57,Loreto Trujillo Serna S.A.,True,2022-12-16,2024-07-28 01:27:11
+PROD000193,SKU00000193,Mejor Children,Clothing,Children,Gerónimo Barral Zamora S.A.,374.25,519.13,Comercial VR S.A.T.,True,2023-12-31,2024-09-18 22:40:59
+PROD000194,SKU00000194,Posible Hygiene,Personal Care,Hygiene,Raúl Barrena Tomas S.L.,266.36,634.79,Familia Reina S.A.,True,2022-04-15,2022-05-13 09:38:13
+PROD000195,SKU00000195,Pasa Footwear,Clothing,Footwear,Banca Privada Vallés y asociados S.L.L.,483.76,749.07,Construcción Bárcena S.Coop.,False,2025-07-03,2026-02-01 09:32:18
+PROD000196,SKU00000196,Opinión Beverages,Food,Beverages,Minería Lastra y asociados S.A.,481.52,645.25,Segovia y Hervia S.L.U.,True,2023-01-19,2023-11-13 03:44:44
+PROD000197,SKU00000197,Habrá Decoration,Home,Decoration,Banco VT S.Coop.,46.97,79.04,Grupo Blanch S.Coop.,False,2022-12-03,2024-03-12 23:51:54
+PROD000198,SKU00000198,Cine Skincare,Personal Care,Skincare,Banco KT S.L.N.E,228.48,470.28,Kike Artigas Benavente S.L.,False,2024-09-10,2026-02-06 14:39:49
+PROD000199,SKU00000199,Común Cosmetics,Personal Care,Cosmetics,Grupo Miranda S.A.,411.56,995.73,Despacho del Mediterráneo S.L.N.E,True,2023-05-22,2025-09-11 13:39:06
+PROD000200,SKU00000200,Común Televisions,Electronics,Televisions,Restauración Internacionales S.Com.,14.46,33.89,Compañía Valle S.L.,False,2023-07-19,2024-03-27 08:35:03
+PROD000201,SKU00000201,Mundo Haircare,Personal Care,Haircare,Guerra y Benitez S.Com.,324.53,651.59,Morera y Andreu S.L.,False,2023-12-11,2024-03-03 09:56:53
+PROD000202,SKU00000202,Mí Footwear,Clothing,Footwear,Perez y asociados S.A.,60.1,72.79,Boada y Marquez S.L.,True,2024-10-31,2025-11-16 01:30:40
+PROD000203,SKU00000203,Hora Footwear,Clothing,Footwear,Restauración Correa S.L.,59.83,87.77,Palomo & Asociados S.A.,True,2021-08-17,2022-04-28 21:11:51
+PROD000204,SKU00000204,Solo Cleaning,Home,Cleaning,Construcción Cazorla & Asociados S.A.,186.76,454.14,Cecilia Vila Raya S.A.,False,2023-08-16,2025-07-06 20:57:17
+PROD000205,SKU00000205,Jóvenes Haircare,Personal Care,Haircare,Logística AVO S.L.,442.94,901.0,Distribuciones del Mediterráneo S.A.,False,2021-10-06,2024-10-09 13:45:42
+PROD000206,SKU00000206,Hora Cosmetics,Personal Care,Cosmetics,Esteban Barroso Diego S.Com.,469.65,717.46,Marí y Tomé S.L.,False,2023-04-16,2024-07-26 18:59:14
+PROD000207,SKU00000207,Arriba Televisions,Electronics,Televisions,Transportes Ibérica S.Coop.,223.46,328.21,Inversiones Agudo S.L.N.E,False,2024-01-27,2025-02-21 00:02:46
+PROD000208,SKU00000208,Ex Meat,Food,Meat,Sacristán y asociados S.Com.,273.14,674.68,Inversiones Montes S.Coop.,False,2023-10-30,2026-06-19 10:26:26
+PROD000209,SKU00000209,Investigación Beverages,Food,Beverages,Elías y asociados S.L.N.E,139.39,342.49,Transportes Herrera y asociados S.Com.,False,2026-12-01,2026-12-03 10:30:08
+PROD000210,SKU00000210,Ante Bakery,Food,Bakery,Farmaceútica Avanzadas S.L.N.E,321.57,629.04,Leandra Gallego Ríos S.L.,True,2024-05-05,2025-11-23 00:45:56
+PROD000211,SKU00000211,Fútbol Meat,Food,Meat,Valera y Chaparro S.L.,123.3,162.76,Infraestructuras Globales S.L.,True,2026-11-23,2026-11-24 16:17:16
+PROD000212,SKU00000212,Movimiento Snacks,Food,Snacks,Dafne Pérez Velázquez S.L.N.E,105.16,151.59,Arco y Palomares S.L.,True,2024-03-17,2024-07-09 21:37:12
+PROD000213,SKU00000213,Tomar Women,Clothing,Women,Construcción IS S.L.,394.74,771.55,Hnos Mármol S.L.N.E,False,2025-07-27,2026-10-31 05:36:21
+PROD000214,SKU00000214,Las Audio,Electronics,Audio,Infraestructuras AA S.Coop.,271.03,603.85,Supermercados del Levante S.Com.,True,2024-08-30,2025-02-10 13:53:57
+PROD000215,SKU00000215,Río Bakery,Food,Bakery,Minería Amat S.Coop.,9.4,20.83,Soluciones Boada & Asociados S.L.L.,True,2026-10-13,2026-12-09 03:30:50
+PROD000216,SKU00000216,Respecto Hygiene,Personal Care,Hygiene,Sarabia & Asociados S.Coop.,9.86,14.87,Tamayo & Asociados S.Com.,True,2022-03-17,2025-03-03 05:16:00
+PROD000217,SKU00000217,Señor Furniture,Home,Furniture,Inversiones QF S.L.L.,373.34,669.37,Distribuciones MJID S.L.N.E,False,2026-12-05,2026-12-07 17:53:32
+PROD000218,SKU00000218,Especial Skincare,Personal Care,Skincare,Farmaceútica Rosell S.Com.,227.1,329.09,Supermercados del Noroeste S.Com.,True,2022-12-22,2026-05-14 06:29:29
+PROD000219,SKU00000219,María Hygiene,Personal Care,Hygiene,Construcción JQXN S.L.L.,230.11,564.1,Pont y asociados S.Coop.,True,2022-10-30,2023-09-14 16:12:05
+PROD000220,SKU00000220,Señaló Cleaning,Home,Cleaning,Esmeralda Duque Martorell S.L.N.E,214.28,277.65,Desarrollo GPJ S.L.,False,2023-12-17,2025-06-15 18:56:56
+PROD000221,SKU00000221,Empresas Dairy,Food,Dairy,Restauración Rocha S.A.,162.41,219.29,Distribuciones Tovar S.C.P,True,2025-05-07,2026-03-04 17:28:48
+PROD000222,SKU00000222,Oposición Children,Clothing,Children,Estefanía Baeza Palomar S.L.N.E,191.69,375.04,Elías Ferrero Plana S.L.N.E,False,2022-08-05,2025-04-08 08:47:09
+PROD000223,SKU00000223,Sociales Cleaning,Home,Cleaning,Téllez y Ricart S.L.,51.39,107.79,Amaya Diego Blanch S.Coop.,True,2025-04-20,2026-09-09 06:06:09
+PROD000224,SKU00000224,Ya Cleaning,Home,Cleaning,Hotel Malo & Asociados S.L.,444.27,759.1,Carmela Vicente Carbajo S.Coop.,False,2022-11-17,2024-02-13 17:54:04
+PROD000225,SKU00000225,Vamos Cleaning,Home,Cleaning,Arnaiz y asociados S.Coop.,365.35,574.31,Calatayud y Huertas S.Com.,False,2023-04-13,2026-07-30 02:18:29
+PROD000226,SKU00000226,Todavía Children,Clothing,Children,Bonet y asociados S.L.N.E,476.89,990.6,Industrias QE S.Com.,False,2021-04-11,2025-02-06 06:28:27
+PROD000227,SKU00000227,Media Dairy,Food,Dairy,Desarrollo Gabaldón S.L.L.,416.22,531.04,Hermanos Lucas S.Coop.,True,2026-03-12,2026-11-12 17:50:59
+PROD000228,SKU00000228,Valores Women,Clothing,Women,Instalaciones Lastra & Asociados S.A.,279.07,541.88,Barranco y Lluch S.L.N.E,False,2022-06-08,2025-03-09 13:21:44
+PROD000229,SKU00000229,Mis Beverages,Food,Beverages,Logística Huertas S.L.,178.09,364.77,Tovar y Cisneros S.Coop.,False,2022-01-30,2023-03-18 06:08:50
+PROD000230,SKU00000230,Medios Meat,Food,Meat,Sans y Benet S.L.,301.0,489.04,Servicios MKTX S.Coop.,True,2023-04-15,2025-12-15 06:33:30
+PROD000231,SKU00000231,Recuerdo Televisions,Electronics,Televisions,Talleres ISDB S.A.T.,113.67,147.33,Galán y Uría S.C.P,False,2025-12-14,2025-12-14 23:03:02
+PROD000232,SKU00000232,Importancia Meat,Food,Meat,Transportes Nuñez S.L.N.E,287.9,644.82,Familia Cabezas S.L.,True,2023-06-01,2024-11-06 16:25:29
+PROD000233,SKU00000233,Mientras Hygiene,Personal Care,Hygiene,Supermercados Sastre S.A.,16.42,24.94,Francisco y Catalán S.L.N.E,False,2024-11-28,2024-12-10 15:30:23
+PROD000234,SKU00000234,Aun Children,Clothing,Children,Compañía Palomo y asociados S.A.,5.04,11.71,Comercial Prieto S.L.,False,2023-07-27,2024-03-29 23:06:33
+PROD000235,SKU00000235,Boca Bakery,Food,Bakery,Construcción LE S.Coop.,371.0,913.38,Agapito Aguiló Nuñez S.L.L.,True,2022-12-29,2024-10-25 18:53:21
+PROD000236,SKU00000236,Aire Haircare,Personal Care,Haircare,Hotel EPF S.Com.,189.34,333.7,Desarrollo Piñeiro & Asociados S.L.,True,2024-08-05,2025-02-26 07:50:48
+PROD000237,SKU00000237,Mismo Children,Clothing,Children,Grupo Sacristán S.Com.,361.35,794.51,Despacho del Noroeste S.Coop.,True,2026-10-05,2026-10-18 20:52:18
+PROD000238,SKU00000238,Siempre Bakery,Food,Bakery,Desarrollo ET S.L.N.E,80.39,159.5,Chaves & Asociados S.C.P,True,2024-10-06,2025-09-08 11:28:07
+PROD000239,SKU00000239,Sol Footwear,Clothing,Footwear,Banca Privada Mata & Asociados S.Coop.,331.65,598.84,Servicios Inteligentes S.L.,False,2021-09-19,2023-10-30 00:40:28
+PROD000240,SKU00000240,Antonio Decoration,Home,Decoration,Industrias HDU S.A.,109.35,201.39,Moliner & Asociados S.Com.,False,2023-01-14,2025-02-20 18:45:05
+PROD000241,SKU00000241,Pesar Furniture,Home,Furniture,Tecnologías Beltran S.A.,143.06,295.56,Alimentación LVX S.Com.,False,2025-11-01,2026-09-23 21:27:53
+PROD000242,SKU00000242,Marcha Hygiene,Personal Care,Hygiene,Roda y Quesada S.A.,24.62,41.45,Inmobiliaria Blanes S.Com.,True,2023-06-10,2026-02-10 10:48:50
+PROD000243,SKU00000243,Términos Bakery,Food,Bakery,Logística Portillo S.Coop.,152.11,218.3,Inversiones WXMM S.L.N.E,True,2025-05-08,2025-10-12 19:52:32
+PROD000244,SKU00000244,Formas Children,Clothing,Children,Hermanos Echevarría S.A.,165.4,191.94,Alimentación Céspedes S.Coop.,False,2021-12-27,2025-11-04 13:51:17
+PROD000245,SKU00000245,Popular Audio,Electronics,Audio,Distribuciones Peral & Asociados S.L.,191.34,401.81,Consultoría Andreu y asociados S.L.L.,False,2023-12-14,2026-03-05 11:03:11
+PROD000246,SKU00000246,Él Beverages,Food,Beverages,Comercializadora Valderrama y asociados S.Coop.,431.16,520.46,Hnos Diaz S.Com.,True,2023-04-26,2025-07-17 18:42:02
+PROD000247,SKU00000247,Sino Furniture,Home,Furniture,Hotel ACSM S.Coop.,431.33,831.29,Conesa y Escamilla S.L.N.E,False,2023-03-04,2026-06-17 07:47:35
+PROD000248,SKU00000248,Distintos Decoration,Home,Decoration,Gomez y Montserrat S.C.P,59.36,69.94,Linares & Asociados S.Coop.,False,2021-04-20,2026-01-01 16:35:10
+PROD000249,SKU00000249,Compañía Televisions,Electronics,Televisions,Grupo Godoy S.L.,416.35,995.78,Hnos Bayón S.L.N.E,True,2022-01-06,2026-04-14 18:53:08
+PROD000250,SKU00000250,Señaló Furniture,Home,Furniture,Logística Boix y asociados S.A.,123.17,239.56,Instalaciones Inteligentes S.L.,True,2023-05-28,2026-09-10 15:11:40
+PROD000251,SKU00000251,Calle Decoration,Home,Decoration,María Teresa Ferrán Higueras S.A.,373.41,541.12,Alvarez y Guijarro S.Coop.,True,2023-01-24,2025-01-13 16:26:26
+PROD000252,SKU00000252,Espera Snacks,Food,Snacks,Hermanos Abella S.L.,317.35,592.28,Meléndez y Calleja S.A.D,True,2026-05-30,2026-11-09 00:41:54
+PROD000253,SKU00000253,Estamos Children,Clothing,Children,Grupo Losada S.A.,364.23,821.55,Soluciones del Levante S.Coop.,True,2023-01-10,2024-10-23 03:52:08
+PROD000254,SKU00000254,País Computers,Electronics,Computers,Servicios Benavides S.Coop.,74.93,106.12,Hnos Castrillo S.A.U,True,2021-09-21,2026-08-30 09:23:49
+PROD000255,SKU00000255,Real Bakery,Food,Bakery,Morera y Monreal S.Coop.,475.74,950.4,Comercializadora Ibérica S.A.,False,2023-03-22,2026-11-02 20:21:44
+PROD000256,SKU00000256,Medio Cosmetics,Personal Care,Cosmetics,Distribuciones YVB S.L.N.E,341.2,798.67,Supermercados Inteligentes S.Coop.,False,2025-12-22,2026-02-02 07:42:01
+PROD000257,SKU00000257,Estas Women,Clothing,Women,Banco Garrido y asociados S.A.,221.0,394.05,Minería del Mediterráneo S.Coop.,False,2022-01-08,2022-10-15 22:16:12
+PROD000258,SKU00000258,Público Men,Clothing,Men,Banca Privada Quiroga S.L.L.,177.27,221.62,Construcción del Norte S.A.,False,2026-10-05,2026-11-03 00:20:57
+PROD000259,SKU00000259,Por Furniture,Home,Furniture,Grupo Castrillo S.A.,30.33,68.93,Perales y Blasco S.Coop.,True,2022-03-11,2023-03-23 08:12:41
+PROD000260,SKU00000260,Otro Snacks,Food,Snacks,Familia Figueroa S.L.N.E,297.85,497.13,Nydia Castells Briones S.L.N.E,True,2023-03-16,2026-08-29 13:24:28
+PROD000261,SKU00000261,Había Kitchen,Home,Kitchen,Aureliano Diéguez Rosselló S.L.L.,162.12,290.54,Valderrama y Andreu S.Com.,True,2023-10-28,2024-05-05 08:09:44
+PROD000262,SKU00000262,Dios Beverages,Food,Beverages,Farmaceútica Integrales S.C.P,53.54,126.56,Banco Hoyos S.L.,False,2024-08-18,2025-05-13 10:43:11
+PROD000263,SKU00000263,López Snacks,Food,Snacks,Benjamín Bonilla Losa S.Com.,323.77,389.44,Flores y Zaragoza S.C.P,False,2025-03-31,2026-02-14 00:05:28
+PROD000264,SKU00000264,Presencia Kitchen,Home,Kitchen,Tena y asociados S.Com.,183.22,437.75,Pont y asociados S.A.,False,2025-08-17,2025-09-01 04:03:54
+PROD000265,SKU00000265,Tarde Decoration,Home,Decoration,Hermanos Barragán S.L.L.,340.09,415.15,Benita Pallarès Guerrero S.L.N.E,False,2023-09-18,2026-04-02 14:06:40
+PROD000266,SKU00000266,Plaza Meat,Food,Meat,Inmobiliaria Castellana S.L.,49.06,101.35,Restauración del Levante S.L.N.E,False,2021-11-08,2023-12-18 01:33:41
+PROD000267,SKU00000267,Sociedad Women,Clothing,Women,Palmer & Asociados S.L.,168.01,325.38,Cisneros & Asociados S.L.L.,True,2022-06-24,2023-12-23 02:59:43
+PROD000268,SKU00000268,Trata Children,Clothing,Children,Transportes Arellano S.A.,483.91,1012.8,Hotel Avanzadas S.Coop.,False,2025-03-10,2026-05-05 01:56:06
+PROD000269,SKU00000269,Concepto Computers,Electronics,Computers,Desarrollo Internacionales S.L.,156.17,259.01,Barranco & Asociados S.A.,False,2021-01-03,2023-10-30 15:52:44
+PROD000270,SKU00000270,Santiago Computers,Electronics,Computers,Belmonte y asociados S.L.,323.72,557.32,Cabrero y Navarro S.Com.,False,2022-03-17,2023-02-24 14:50:18
+PROD000271,SKU00000271,Dejó Meat,Food,Meat,Torrens y Molins S.A.,155.82,379.28,Godoy & Asociados S.Com.,False,2022-02-28,2023-07-02 08:20:26
+PROD000272,SKU00000272,Momento Kitchen,Home,Kitchen,Alimentación Posada S.L.L.,114.82,153.37,Grupo Monreal S.L.N.E,True,2026-11-10,2026-11-24 07:08:14
+PROD000273,SKU00000273,Bastante Men,Clothing,Men,Transportes RE S.Com.,254.83,478.75,Diez & Asociados S.L.L.,True,2026-03-15,2026-06-08 18:53:34
+PROD000274,SKU00000274,Sean Women,Clothing,Women,Salom & Asociados S.C.P,299.43,406.7,Comercializadora del Levante S.C.P,True,2026-09-13,2026-11-14 01:13:01
+PROD000275,SKU00000275,Está Haircare,Personal Care,Haircare,Ríos y Rivas S.L.N.E,361.15,436.62,Ureña y Pinedo S.Com.,False,2021-12-02,2021-12-05 23:31:48
+PROD000276,SKU00000276,París Televisions,Electronics,Televisions,Modesta Gomis Cánovas S.Coop.,306.08,662.89,Hermanos Almagro S.Com.,False,2024-03-12,2024-08-16 13:31:50
+PROD000277,SKU00000277,Ahí Audio,Electronics,Audio,Restauración Cuevas S.L.,156.12,349.97,Manufacturas ZUKW S.L.,False,2021-11-22,2022-07-10 12:46:58
+PROD000278,SKU00000278,Va Accessories,Electronics,Accessories,Familia Muñoz S.A.D,339.8,652.44,Soluciones Integrales S.L.,False,2026-03-02,2026-08-17 15:02:27
+PROD000279,SKU00000279,Según Decoration,Home,Decoration,Hnos Tudela S.A.,389.51,712.38,Acevedo y asociados S.A.,False,2023-07-13,2024-07-16 00:26:31
+PROD000280,SKU00000280,Noche Audio,Electronics,Audio,Banca Privada IP S.A.,401.03,536.11,Inversiones YUN S.L.,False,2026-08-19,2026-11-20 06:29:33
+PROD000281,SKU00000281,Tampoco Beverages,Food,Beverages,Peiró y Estévez S.Com.,437.31,830.29,Supermercados Sola y asociados S.A.T.,True,2024-04-19,2025-01-31 04:52:17
+PROD000282,SKU00000282,Parte Skincare,Personal Care,Skincare,Construcción Boada S.L.,143.96,313.86,Gordillo y Barrera S.L.L.,False,2023-04-15,2025-09-07 12:38:15
+PROD000283,SKU00000283,Destino Kitchen,Home,Kitchen,Constanza Gutiérrez Tamayo S.Com.,415.86,529.73,Arana y Vallés S.Coop.,True,2025-06-12,2026-05-03 03:52:02
+PROD000284,SKU00000284,Acciones Decoration,Home,Decoration,Consultoría Sanchez S.A.,465.38,795.85,Fábrica Fernández S.A.,False,2025-05-25,2026-08-11 21:15:36
+PROD000285,SKU00000285,I Hygiene,Personal Care,Hygiene,Franch y Coloma S.L.L.,119.42,297.67,Logística Bautista & Asociados S.Com.,False,2024-08-08,2024-12-07 17:47:24
+PROD000286,SKU00000286,Claro Computers,Electronics,Computers,Talleres Alberola y asociados S.A.,160.71,206.31,Despacho Cabrera S.L.N.E,False,2024-05-19,2026-09-23 14:04:19
+PROD000287,SKU00000287,Puerto Audio,Electronics,Audio,Minería Reig y asociados S.Com.,21.07,50.33,Concha Suárez Arcos S.A.,False,2025-10-15,2026-01-01 10:35:53
+PROD000288,SKU00000288,Económico Televisions,Electronics,Televisions,Arias y Priego S.L.N.E,225.4,260.81,Gámez & Asociados S.L.,True,2024-06-05,2025-01-14 11:12:58
+PROD000289,SKU00000289,Lo Meat,Food,Meat,Mateo y asociados S.C.P,109.4,147.89,Rosa Cabello Goñi S.A.,False,2023-04-15,2024-11-13 13:35:44
+PROD000290,SKU00000290,Muchas Meat,Food,Meat,Borrell y Expósito S.Com.,120.34,158.19,Tormo y Villalonga S.L.N.E,True,2024-10-08,2026-02-18 10:50:16
+PROD000291,SKU00000291,Local Cleaning,Home,Cleaning,Comercializadora Merino S.L.,33.28,75.86,Cerdá y Zamora S.L.N.E,False,2021-06-24,2025-11-10 21:17:36
+PROD000292,SKU00000292,Cuatro Skincare,Personal Care,Skincare,Comercial Ibéricos S.A.,316.71,610.08,Hermanos Flor S.C.P,True,2021-03-31,2022-09-21 18:47:47
+PROD000293,SKU00000293,Seis Footwear,Clothing,Footwear,Banca Privada TE S.A.,2.78,4.52,Delia Olmo Ocaña S.A.,False,2024-12-13,2026-01-09 08:14:17
+PROD000294,SKU00000294,Ocasión Computers,Electronics,Computers,Instalaciones UI S.Coop.,262.7,429.99,Hotel Ibéricos S.L.,True,2023-03-15,2026-05-21 11:17:41
+PROD000295,SKU00000295,Ambos Cleaning,Home,Cleaning,Familia Sáez S.L.N.E,23.68,39.6,Alimentación Goicoechea S.C.P,False,2023-04-17,2026-01-23 04:56:11
+PROD000296,SKU00000296,Proyectos Men,Clothing,Men,Suministros Peñas y asociados S.Coop.,179.83,223.21,Talleres Inteligentes S.L.,True,2023-08-08,2026-08-19 04:53:28
+PROD000297,SKU00000297,Favor Snacks,Food,Snacks,Alimentación ZYRD S.Coop.,368.12,588.59,Inversiones Campoy y asociados S.A.,True,2026-04-22,2026-09-23 05:43:47
+PROD000298,SKU00000298,Luz Children,Clothing,Children,Infraestructuras Martín & Asociados S.A.,407.13,564.43,Comercial del Mediterráneo S.L.,False,2023-05-10,2026-01-29 03:06:11
+PROD000299,SKU00000299,Modelo Kitchen,Home,Kitchen,Hnos Marqués S.C.P,406.13,501.65,Quiroga y Pont S.L.,False,2026-10-17,2026-10-30 14:03:33
+PROD000300,SKU00000300,Plan Meat,Food,Meat,Manufacturas Ibéricos S.L.,102.39,227.1,Victoria Palmer Vendrell S.Com.,True,2025-12-17,2026-09-17 23:40:51
+PROD000301,SKU00000301,Casos Children,Clothing,Children,Tecnologías ML S.Coop.,258.66,642.85,Manufacturas Borrell S.A.T.,False,2022-06-13,2023-12-27 18:28:06
+PROD000302,SKU00000302,Aparece Men,Clothing,Men,Soluciones Muñoz y asociados S.C.P,377.14,531.01,Talleres Carranza y asociados S.A.,False,2022-11-25,2026-01-24 02:09:25
+PROD000303,SKU00000303,Atención Meat,Food,Meat,Consultoría del Mediterráneo S.Coop.,138.06,307.75,Balaguer y Contreras S.A.,False,2026-05-26,2026-06-22 15:46:43
+PROD000304,SKU00000304,Ambos Cleaning,Home,Cleaning,Eric Molina Escribano S.L.,447.53,748.26,Nazaret Elorza Millán S.L.,True,2022-09-15,2024-02-29 07:39:33
+PROD000305,SKU00000305,Don Cleaning,Home,Cleaning,Distribuciones Iberia S.Coop.,184.94,411.74,Desarrollo WWWY S.A.,False,2021-01-15,2024-11-19 11:31:54
+PROD000306,SKU00000306,Deja Beverages,Food,Beverages,Alcalá y asociados S.L.,41.31,81.1,Banca Privada Avanzadas S.L.,True,2025-07-17,2025-12-18 21:21:03
+PROD000307,SKU00000307,Espera Hygiene,Personal Care,Hygiene,Miguel & Asociados S.A.,161.96,203.76,Distribuciones Bas & Asociados S.Com.,False,2023-02-13,2024-01-30 11:47:49
+PROD000308,SKU00000308,Humanos Footwear,Clothing,Footwear,Roura & Asociados S.Com.,302.11,521.22,Plinio Fabra Cózar S.L.N.E,False,2023-06-23,2025-05-31 06:09:53
+PROD000309,SKU00000309,Mí Footwear,Clothing,Footwear,Desarrollo Ibérica S.L.,23.09,53.67,Consultoría Pazos S.L.,False,2024-06-07,2024-07-06 17:01:18
+PROD000310,SKU00000310,Pp Cosmetics,Personal Care,Cosmetics,Comercial Asensio & Asociados S.L.,138.73,343.08,Familia Carmona S.Com.,True,2021-04-27,2024-07-05 16:22:31
+PROD000311,SKU00000311,Importancia Beverages,Food,Beverages,Tecnologías Coronado & Asociados S.L.,182.93,408.2,Hermanos Rivero S.L.,True,2024-03-27,2024-10-04 23:57:28
+PROD000312,SKU00000312,Pueblo Bakery,Food,Bakery,Soluciones Calvo S.Coop.,424.64,877.06,Instalaciones OZ S.Coop.,False,2026-08-21,2026-11-30 00:49:00
+PROD000313,SKU00000313,Menor Bakery,Food,Bakery,Minería del Noroeste S.Com.,35.48,78.09,Hnos Galiano S.L.,False,2023-03-29,2026-10-10 16:31:22
+PROD000314,SKU00000314,San Footwear,Clothing,Footwear,Familia Borrell S.L.N.E,474.83,566.81,Eustaquio Bosch Vidal S.A.,True,2025-02-02,2025-10-16 18:53:53
+PROD000315,SKU00000315,Línea Decoration,Home,Decoration,Talleres Inteligentes S.C.P,187.26,408.26,Familia Díaz S.L.N.E,True,2021-11-11,2024-01-15 00:41:52
+PROD000316,SKU00000316,Informe Hygiene,Personal Care,Hygiene,Rojas & Asociados S.A.,200.22,405.83,Familia Chacón S.L.,True,2023-06-22,2025-01-01 13:46:33
+PROD000317,SKU00000317,México Dairy,Food,Dairy,Ester Ledesma Buendía S.Com.,368.37,671.8,España & Asociados S.Com.,False,2022-06-14,2025-03-31 02:43:39
+PROD000318,SKU00000318,Asunto Skincare,Personal Care,Skincare,Tejera y Robles S.L.,132.36,198.72,Consultoría Cazorla S.L.,False,2024-11-19,2025-06-18 03:20:09
+PROD000319,SKU00000319,Forma Accessories,Electronics,Accessories,Tolosa y Ríos S.A.,347.6,868.36,Palmer y Andres S.L.L.,True,2021-07-02,2022-11-09 05:22:57
+PROD000320,SKU00000320,Tipos Bakery,Food,Bakery,Daniel Reina Saez S.A.,426.71,751.12,Logística Alberola & Asociados S.L.N.E,False,2022-02-10,2026-03-21 21:01:46
+PROD000321,SKU00000321,Esas Meat,Food,Meat,Suministros LZIH S.A.,334.58,705.25,Familia Crespo S.Coop.,False,2026-09-13,2026-12-06 18:34:19
+PROD000322,SKU00000322,Universidad Women,Clothing,Women,Comercializadora Tur S.Com.,356.48,856.23,Lobo & Asociados S.Coop.,True,2024-12-29,2026-10-21 16:01:45
+PROD000323,SKU00000323,Barcelona Women,Clothing,Women,Compañía del Norte S.Com.,62.44,88.75,Chus Valentín Salvador S.Com.,True,2025-09-07,2026-06-28 02:18:58
+PROD000324,SKU00000324,Grande Televisions,Electronics,Televisions,Familia Quintanilla S.Com.,15.09,28.64,Familia Mayo S.L.N.E,False,2025-03-26,2026-10-25 20:15:40
+PROD000325,SKU00000325,América Kitchen,Home,Kitchen,Néstor Parra Ballester S.L.L.,306.75,388.47,Natanael Suárez Parra S.L.,False,2025-10-14,2026-03-23 15:59:12
+PROD000326,SKU00000326,Diferencia Cleaning,Home,Cleaning,Alimentación Internacionales S.Com.,263.8,577.29,Promociones Camino & Asociados S.L.N.E,True,2021-12-21,2022-10-19 17:25:50
+PROD000327,SKU00000327,Pese Accessories,Electronics,Accessories,Campo y Izquierdo S.Coop.,321.88,565.69,Consultoría del Mediterráneo S.A.T.,False,2025-03-10,2025-06-27 02:09:45
+PROD000328,SKU00000328,General Audio,Electronics,Audio,Artigas y Casal S.L.,384.36,508.97,Zacarías Varela Cañizares S.L.N.E,True,2022-08-16,2025-06-30 22:09:07
+PROD000329,SKU00000329,Texto Snacks,Food,Snacks,Hnos Tomas S.L.N.E,78.2,107.31,Farmaceútica Castellanos S.A.,False,2021-01-14,2025-07-19 18:49:54
+PROD000330,SKU00000330,Posición Accessories,Electronics,Accessories,Varela y asociados S.Com.,473.85,876.87,Inmobiliaria del Mediterráneo S.L.N.E,False,2026-08-05,2026-11-29 14:44:50
+PROD000331,SKU00000331,Tales Meat,Food,Meat,Desarrollo Rey S.Coop.,99.76,243.52,Logística Gelabert & Asociados S.A.T.,False,2023-07-03,2025-06-05 11:18:41
+PROD000332,SKU00000332,Libro Accessories,Electronics,Accessories,Farmaceútica Vara S.Coop.,307.99,393.03,Carlos y asociados S.Coop.,True,2023-06-22,2026-05-23 14:43:28
+PROD000333,SKU00000333,Piel Haircare,Personal Care,Haircare,Macias y Rocamora S.L.L.,87.26,173.91,Banca Privada HIK S.L.,False,2025-12-16,2026-07-25 14:44:00
+PROD000334,SKU00000334,I Skincare,Personal Care,Skincare,Despacho Barrios y asociados S.A.D,412.97,490.73,Hermanos Santamaria S.A.,True,2022-05-16,2024-10-22 11:36:15
+PROD000335,SKU00000335,Tendrá Hygiene,Personal Care,Hygiene,Restauración Ibéricos S.Coop.,326.26,713.01,Comercial Pizarro y asociados S.Com.,False,2026-09-30,2026-11-23 13:17:12
+PROD000336,SKU00000336,Torno Skincare,Personal Care,Skincare,Familia Iglesias S.A.D,250.02,499.21,Paula Gomis Pedro S.L.,False,2026-10-30,2026-11-14 04:16:05
+PROD000337,SKU00000337,Dice Footwear,Clothing,Footwear,Instalaciones del Norte S.A.,123.95,277.64,Farmaceútica MG S.A.,False,2025-08-26,2026-12-07 15:56:54
+PROD000338,SKU00000338,Meses Footwear,Clothing,Footwear,Distribuciones Jara S.A.,38.34,47.19,Leire Cortina Ariño S.A.,False,2023-05-18,2025-09-28 15:30:02
+PROD000339,SKU00000339,Qué Cleaning,Home,Cleaning,Transportes Palma & Asociados S.L.,233.29,375.42,Zaragoza & Asociados S.L.N.E,True,2023-09-30,2026-04-14 05:18:42
+PROD000340,SKU00000340,Fuego Children,Clothing,Children,Soluciones Quintanilla S.A.,367.63,849.98,Fábrica Internacionales S.Com.,False,2025-06-06,2025-07-28 22:54:05
+PROD000341,SKU00000341,Animales Accessories,Electronics,Accessories,Chelo Agullo Carbó S.L.,258.46,334.28,Jose Angel Hervás Ariño S.L.,True,2023-07-02,2024-06-05 08:13:49
+PROD000342,SKU00000342,Diversos Furniture,Home,Furniture,Restauración COV S.L.L.,135.2,200.73,Vilar y asociados S.Coop.,True,2023-09-25,2025-05-09 10:36:04
+PROD000343,SKU00000343,Cuatro Meat,Food,Meat,Vilaplana & Asociados S.L.N.E,472.8,1095.3,Alimentación Bastida S.A.T.,False,2023-07-10,2026-04-17 02:43:54
+PROD000344,SKU00000344,Tendrá Audio,Electronics,Audio,Calleja y Fuster S.Coop.,407.11,981.36,Bello y Corral S.A.,False,2026-05-10,2026-07-31 18:56:10
+PROD000345,SKU00000345,Día Audio,Electronics,Audio,Comercial PD S.Coop.,250.14,461.48,Infraestructuras del Noroeste S.Com.,False,2023-10-28,2023-12-25 20:30:15
+PROD000346,SKU00000346,Sector Footwear,Clothing,Footwear,Alegria y asociados S.L.,13.54,32.85,Familia Arroyo S.L.,False,2026-05-13,2026-10-17 01:43:43
+PROD000347,SKU00000347,Marzo Audio,Electronics,Audio,Instalaciones PENW S.Com.,292.51,355.6,Hnos Crespi S.Coop.,False,2021-08-14,2024-08-29 08:03:18
+PROD000348,SKU00000348,Cámara Cleaning,Home,Cleaning,Despacho Martí y asociados S.L.N.E,144.3,167.54,Grupo Casal S.A.,True,2022-02-28,2025-06-26 18:31:07
+PROD000349,SKU00000349,Causa Kitchen,Home,Kitchen,Inversiones MU S.Com.,441.46,941.25,Vila y Cisneros S.A.,False,2025-11-15,2026-09-17 02:12:55
+PROD000350,SKU00000350,Ciencia Men,Clothing,Men,Finanzas Carbó & Asociados S.L.,201.49,386.84,Hnos Beltran S.C.P,True,2022-11-17,2025-07-02 07:08:12
+PROD000351,SKU00000351,Mundo Children,Clothing,Children,Transportes Internacionales S.Com.,38.62,70.7,Construcción Inteligentes S.Coop.,False,2021-07-29,2023-09-15 20:37:25
+PROD000352,SKU00000352,Organización Skincare,Personal Care,Skincare,Nando Maza Corominas S.Coop.,66.07,84.6,Molina y asociados S.A.,False,2022-08-25,2025-05-08 07:50:12
+PROD000353,SKU00000353,Puerto Children,Clothing,Children,Suministros Integrales S.L.L.,377.97,536.24,Manufacturas Tena S.Coop.,False,2023-09-01,2024-09-17 10:04:27
+PROD000354,SKU00000354,Nuevas Skincare,Personal Care,Skincare,Farmaceútica FRSH S.Coop.,24.56,32.79,Comercializadora Benet & Asociados S.L.L.,False,2024-01-20,2025-05-08 12:48:50
+PROD000355,SKU00000355,Volvió Cleaning,Home,Cleaning,Garcia y Arco S.Coop.,76.17,179.44,Francisca Comas Paz S.Com.,True,2026-05-17,2026-05-29 02:45:04
+PROD000356,SKU00000356,Sectores Children,Clothing,Children,Desarrollo Sobrino & Asociados S.Com.,82.93,206.27,Grupo Daza S.L.,False,2026-01-06,2026-10-17 18:10:09
+PROD000357,SKU00000357,Tenía Hygiene,Personal Care,Hygiene,Despacho Tomás S.L.N.E,254.64,468.06,Grupo Torrent S.A.T.,False,2022-03-13,2025-12-28 08:36:29
+PROD000358,SKU00000358,Estar Hygiene,Personal Care,Hygiene,Grupo Villaverde S.L.N.E,238.5,279.63,Pons y asociados S.L.N.E,False,2023-04-02,2024-10-26 21:32:31
+PROD000359,SKU00000359,Partes Beverages,Food,Beverages,Calderón y asociados S.L.L.,292.68,651.39,Farmaceútica Peñas y asociados S.Com.,True,2021-05-25,2021-09-25 23:30:34
+PROD000360,SKU00000360,Popular Cosmetics,Personal Care,Cosmetics,Restauración Gisbert y asociados S.Com.,134.23,273.16,Torrens y asociados S.L.N.E,True,2026-07-23,2026-08-07 02:44:56
+PROD000361,SKU00000361,López Snacks,Food,Snacks,Supermercados Daza S.A.T.,241.26,448.19,Fábrica Conesa & Asociados S.A.,False,2021-01-21,2025-04-29 03:40:38
+PROD000362,SKU00000362,Democracia Audio,Electronics,Audio,Hotel QLZ S.Coop.,17.72,43.06,Distribuciones del Noroeste S.A.,True,2026-02-14,2026-11-19 13:44:44
+PROD000363,SKU00000363,Energía Computers,Electronics,Computers,Desarrollo Vila S.A.,221.64,380.19,Comercial Delgado S.C.P,False,2021-05-15,2022-06-16 07:48:18
+PROD000364,SKU00000364,Noviembre Televisions,Electronics,Televisions,Alfonso y Luque S.L.N.E,251.91,497.65,Supermercados del Sur S.L.N.E,False,2022-07-14,2026-12-05 03:31:18
+PROD000365,SKU00000365,Ocasión Bakery,Food,Bakery,Clavero y Espada S.L.,260.3,496.44,Distribuciones Noriega y asociados S.Coop.,False,2022-06-14,2024-04-25 12:57:04
+PROD000366,SKU00000366,Obras Cosmetics,Personal Care,Cosmetics,Catalán y Camps S.A.,158.25,218.99,Conde y Bárcena S.A.,False,2021-08-02,2023-07-17 00:09:28
+PROD000367,SKU00000367,Son Hygiene,Personal Care,Hygiene,Compañía IUC S.A.,338.58,785.96,Yuste y Rivero S.Com.,False,2026-03-25,2026-11-12 22:40:11
+PROD000368,SKU00000368,Mediante Cosmetics,Personal Care,Cosmetics,Tecnologías del Mediterráneo S.Com.,97.75,144.94,Suministros NN S.L.N.E,False,2021-05-15,2025-11-16 01:58:58
+PROD000369,SKU00000369,Decía Accessories,Electronics,Accessories,Jiménez y Fajardo S.A.,386.04,811.31,Familia Vizcaíno S.A.,False,2021-09-18,2024-02-15 01:53:37
+PROD000370,SKU00000370,Ejército Footwear,Clothing,Footwear,Rebollo y asociados S.A.,175.7,423.52,Izaguirre y Jurado S.L.L.,False,2026-07-27,2026-09-04 21:19:13
+PROD000371,SKU00000371,Formas Men,Clothing,Men,Servicios Frías y asociados S.Coop.,287.59,541.62,Gastón Pellicer Tomás S.C.P,False,2024-08-08,2026-02-27 00:11:59
+PROD000372,SKU00000372,M Women,Clothing,Women,Cervera y Carrera S.L.,146.65,225.59,Micaela Cáceres Cabrera S.A.T.,True,2023-08-11,2026-01-24 08:23:45
+PROD000373,SKU00000373,Informe Footwear,Clothing,Footwear,Grupo Porcel S.L.N.E,328.67,709.57,Familia Codina S.Coop.,True,2024-05-29,2025-11-05 17:52:38
+PROD000374,SKU00000374,Tanto Accessories,Electronics,Accessories,Infraestructuras TF S.L.,466.65,975.22,Vázquez y Macías S.L.,True,2026-02-08,2026-07-27 02:00:42
+PROD000375,SKU00000375,Septiembre Snacks,Food,Snacks,Transportes Saavedra S.A.,370.96,546.44,Finanzas Aragonés & Asociados S.Coop.,True,2026-01-31,2026-02-22 07:35:39
+PROD000376,SKU00000376,Solo Haircare,Personal Care,Haircare,Alimentación Iberia S.A.,319.7,390.31,Servicios Osuna y asociados S.Com.,False,2026-09-26,2026-09-29 12:01:42
+PROD000377,SKU00000377,Una Footwear,Clothing,Footwear,Compañía ORVS S.L.N.E,52.07,114.06,Hotel Ferreras y asociados S.L.N.E,True,2022-09-15,2024-11-27 06:50:49
+PROD000378,SKU00000378,Mujeres Haircare,Personal Care,Haircare,Soluciones Velasco S.A.,204.64,493.65,Instalaciones XPX S.L.N.E,False,2025-11-22,2025-11-23 19:21:16
+PROD000379,SKU00000379,Espera Kitchen,Home,Kitchen,René Tomás Hervia S.L.,378.44,581.96,Isa Serna Amorós S.Coop.,False,2025-11-22,2026-02-27 03:29:15
+PROD000380,SKU00000380,Presencia Dairy,Food,Dairy,Hotel Internacionales S.Com.,326.84,478.33,Villalonga & Asociados S.L.,True,2023-03-13,2023-06-25 22:36:19
+PROD000381,SKU00000381,Tierra Televisions,Electronics,Televisions,Servicios MRCJ S.Com.,441.36,612.31,Inmobiliaria Iberia S.L.N.E,True,2023-03-30,2024-04-18 15:42:52
+PROD000382,SKU00000382,Hermano Cleaning,Home,Cleaning,Transportes Ibérica S.A.U,94.78,204.83,Infraestructuras Ibérica S.A.T.,False,2026-10-24,2026-12-08 03:49:33
+PROD000383,SKU00000383,Económico Dairy,Food,Dairy,Costa & Asociados S.A.,150.6,295.74,Transportes ASXS S.Com.,False,2023-02-15,2026-09-06 04:49:04
+PROD000384,SKU00000384,Toma Footwear,Clothing,Footwear,Transportes España y asociados S.Com.,494.57,931.5,Comercial Zaragoza S.L.,False,2023-09-07,2025-10-10 19:46:46
+PROD000385,SKU00000385,Ya Televisions,Electronics,Televisions,Prada & Asociados S.Coop.,137.87,309.09,Talleres JAK S.Coop.,False,2025-01-26,2026-03-22 00:38:42
+PROD000386,SKU00000386,Única Televisions,Electronics,Televisions,Farmaceútica Jódar & Asociados S.C.P,324.85,688.72,Paz & Asociados S.Coop.,True,2023-10-09,2025-04-22 17:30:42
+PROD000387,SKU00000387,Formación Children,Clothing,Children,Patiño y asociados S.C.P,284.76,618.59,Desarrollo Granados S.L.L.,True,2022-10-17,2024-07-29 00:55:02
+PROD000388,SKU00000388,Número Cosmetics,Personal Care,Cosmetics,Piquer y Ferrández S.A.,413.84,763.8,Tecnologías Agustí S.A.,True,2023-04-19,2026-09-19 02:33:28
+PROD000389,SKU00000389,Centros Furniture,Home,Furniture,Torrecilla y asociados S.C.P,94.02,125.97,Hnos Cabeza S.L.,False,2025-04-02,2025-07-15 10:44:01
+PROD000390,SKU00000390,Período Computers,Electronics,Computers,Tecnologías Bárcena y asociados S.L.,131.87,193.58,Promociones Palomino y asociados S.Com.,False,2021-07-06,2023-05-06 10:24:28
+PROD000391,SKU00000391,Total Children,Clothing,Children,Farmaceútica Inteligentes S.Com.,292.07,561.76,Matilde Salvador Bermudez S.Com.,False,2024-07-03,2025-01-07 08:03:40
+PROD000392,SKU00000392,Reunión Women,Clothing,Women,Distribuciones Navas S.Com.,32.94,43.14,Bellido y Bernad S.A.,False,2023-06-10,2025-05-30 09:55:50
+PROD000393,SKU00000393,Voz Televisions,Electronics,Televisions,Inmobiliaria Prats y asociados S.L.N.E,343.66,823.48,Viñas y asociados S.Com.,False,2022-12-11,2024-04-10 23:27:30
+PROD000394,SKU00000394,Además Meat,Food,Meat,Infraestructuras Española S.A.T.,185.04,267.97,Calderon y Bustos S.A.,True,2022-07-26,2022-10-05 18:32:32
+PROD000395,SKU00000395,Yo Kitchen,Home,Kitchen,Hnos Zamora S.L.,228.58,568.01,Construcción GEW S.Com.,False,2025-01-10,2026-03-11 23:32:45
+PROD000396,SKU00000396,Estuvo Cleaning,Home,Cleaning,Supermercados Cases & Asociados S.Coop.,379.16,846.55,Banca Privada Arana S.L.,True,2022-12-14,2024-01-02 07:36:38
+PROD000397,SKU00000397,Posibilidad Computers,Electronics,Computers,Supermercados Cepeda & Asociados S.Coop.,263.7,491.28,Evangelina Royo Zabaleta S.L.,False,2023-10-08,2025-10-16 16:20:07
+PROD000398,SKU00000398,Reforma Snacks,Food,Snacks,Tirado & Asociados S.L.,57.88,131.32,Mario Paz Revilla S.C.P,True,2025-07-17,2026-03-14 12:30:19
+PROD000399,SKU00000399,De Haircare,Personal Care,Haircare,Minería Madrid S.Coop.,83.94,193.36,Hnos Tejada S.Com.,False,2023-08-02,2023-08-18 09:32:58
+PROD000400,SKU00000400,P Bakery,Food,Bakery,Alimentación del Levante S.A.,359.03,649.81,Prat y Iborra S.A.,False,2024-08-30,2025-11-28 00:56:47
+PROD000401,SKU00000401,París Beverages,Food,Beverages,Giménez y Jódar S.A.,67.71,115.84,Inmobiliaria Inteligentes S.L.,True,2026-07-01,2026-09-14 16:14:31
+PROD000402,SKU00000402,Relaciones Cosmetics,Personal Care,Cosmetics,Comercializadora Iberia S.A.,337.04,527.81,Talleres XKZQ S.A.,True,2025-07-11,2026-02-04 19:12:20
+PROD000403,SKU00000403,Tener Decoration,Home,Decoration,Instalaciones GWA S.A.,408.59,881.26,Hnos Gaya S.Com.,True,2025-07-21,2025-08-07 04:32:58
+PROD000404,SKU00000404,Música Beverages,Food,Beverages,Josefina Angulo Murillo S.A.,173.58,214.56,Comercial Larrea S.L.,True,2023-08-27,2025-10-09 05:32:25
+PROD000405,SKU00000405,Resultados Beverages,Food,Beverages,Finanzas Ibáñez S.L.L.,17.8,30.3,Familia Ibarra S.Com.,True,2021-08-10,2026-03-24 15:19:39
+PROD000406,SKU00000406,Estuvo Decoration,Home,Decoration,Grupo Serna S.L.,496.44,827.24,Fábrica UXW S.A.,False,2024-10-08,2025-10-26 22:52:27
+PROD000407,SKU00000407,Banco Furniture,Home,Furniture,Infraestructuras HKU S.L.N.E,342.0,698.85,Consultoría Ibéricos S.L.,True,2021-05-12,2026-01-13 11:39:03
+PROD000408,SKU00000408,Personas Men,Clothing,Men,Consultoría Priego & Asociados S.A.,90.88,170.43,Hnos Cortina S.Com.,True,2023-10-06,2023-10-29 09:45:53
+PROD000409,SKU00000409,Estas Computers,Electronics,Computers,Ciriaco Nevado Barreda S.A.,378.58,935.46,Construcción Casas S.Coop.,False,2021-10-06,2023-11-17 18:04:33
+PROD000410,SKU00000410,Pasó Cosmetics,Personal Care,Cosmetics,Ródenas & Asociados S.A.,266.9,603.6,Palma y Cañizares S.C.P,True,2023-09-12,2026-01-26 08:48:47
+PROD000411,SKU00000411,Éxito Decoration,Home,Decoration,Celia Mariño Trillo S.A.,79.25,111.3,Minería Morales S.L.,True,2021-05-03,2025-06-18 18:44:59
+PROD000412,SKU00000412,Cuyo Beverages,Food,Beverages,Comercializadora Cortina S.Coop.,308.23,744.04,Promociones Santiago & Asociados S.L.,True,2023-05-06,2026-11-17 10:57:33
+PROD000413,SKU00000413,Llevar Audio,Electronics,Audio,Banca Privada Pascual S.L.,35.51,69.31,Logística Española S.L.,False,2025-04-21,2026-02-09 09:53:03
+PROD000414,SKU00000414,Muchos Skincare,Personal Care,Skincare,María Dolores Correa Luna S.Com.,123.88,149.86,Cano & Asociados S.Coop.,False,2025-08-02,2026-05-29 23:21:10
+PROD000415,SKU00000415,Asunto Audio,Electronics,Audio,Farmaceútica Angulo S.A.D,377.68,830.02,Gregorio Cabeza Antón S.Coop.,True,2021-07-27,2021-12-10 00:16:08
+PROD000416,SKU00000416,Resultado Hygiene,Personal Care,Hygiene,Comercial Pazos & Asociados S.Coop.,118.61,283.14,Alimentación IW S.L.L.,False,2024-04-22,2026-05-23 01:09:18
+PROD000417,SKU00000417,Bastante Hygiene,Personal Care,Hygiene,Hermanos Ricart S.L.L.,119.98,279.91,Hermanos Ángel S.A.,True,2024-12-25,2026-09-08 04:05:38
+PROD000418,SKU00000418,Otros Decoration,Home,Decoration,Construcción Españolas S.L.,139.03,264.38,Falcó y Ferrando S.Coop.,True,2021-08-07,2024-03-08 04:45:57
+PROD000419,SKU00000419,República Cleaning,Home,Cleaning,Soluciones Camacho S.L.,25.35,40.94,Segarra y asociados S.L.N.E,False,2023-02-12,2025-07-16 12:10:18
+PROD000420,SKU00000420,Manuel Hygiene,Personal Care,Hygiene,Vargas y Nebot S.L.,348.76,593.29,Pastor Miró Morata S.L.L.,False,2022-06-03,2023-12-15 11:20:26
+PROD000421,SKU00000421,U Kitchen,Home,Kitchen,Hernandez & Asociados S.Com.,377.7,675.8,Promociones Santamaria y asociados S.L.N.E,True,2024-07-05,2026-05-04 21:29:12
+PROD000422,SKU00000422,Aquel Women,Clothing,Women,Grupo Matas S.A.,403.28,961.78,Fábrica Internacionales S.A.,False,2021-01-01,2021-04-18 16:39:11
+PROD000423,SKU00000423,Semanas Kitchen,Home,Kitchen,Construcción Arellano S.Coop.,195.43,292.02,Desarrollo Landa S.Com.,False,2026-11-13,2026-11-26 09:30:48
+PROD000424,SKU00000424,Eran Beverages,Food,Beverages,Inversiones Briones y asociados S.Coop.,423.87,540.36,Comercializadora Internacionales S.L.,True,2025-12-14,2026-03-21 00:50:06
+PROD000425,SKU00000425,U Meat,Food,Meat,Inversiones MD S.A.,189.83,373.34,Hermanos Oliveras S.L.N.E,True,2022-06-22,2026-08-17 00:31:37
+PROD000426,SKU00000426,Jamás Bakery,Food,Bakery,Hotel HFAO S.Com.,402.72,782.58,Banco Montaña & Asociados S.Com.,True,2024-09-11,2026-06-20 01:03:17
+PROD000427,SKU00000427,Luego Kitchen,Home,Kitchen,Hnos Salinas S.L.,435.0,695.78,Hotel PUG S.A.,True,2026-12-08,2026-12-08 16:04:40
+PROD000428,SKU00000428,Cuales Audio,Electronics,Audio,Jáuregui y Blázquez S.Com.,481.11,629.47,Castrillo y Cepeda S.Coop.,False,2025-11-11,2025-12-19 07:13:31
+PROD000429,SKU00000429,Producción Audio,Electronics,Audio,Industrias Ibéricos S.A.,199.52,293.91,Morales y Borrás S.A.,False,2022-09-08,2026-11-01 17:33:36
+PROD000430,SKU00000430,Pesar Footwear,Clothing,Footwear,Farré y asociados S.Com.,234.19,474.42,Hermanos Dominguez S.L.U.,False,2024-07-08,2026-04-26 22:44:17
+PROD000431,SKU00000431,Buenos Children,Clothing,Children,Supermercados Arribas S.L.N.E,257.38,468.77,Finanzas del Levante S.A.,True,2026-03-30,2026-09-17 17:41:48
+PROD000432,SKU00000432,Acerca Decoration,Home,Decoration,Grupo Coloma S.L.N.E,457.34,754.82,Alimentación Nuñez & Asociados S.Com.,False,2021-09-24,2022-09-08 03:02:38
+PROD000433,SKU00000433,Buena Snacks,Food,Snacks,Fábrica Ibérica S.Coop.,432.31,929.77,Tecnologías Cid & Asociados S.Com.,True,2025-01-03,2025-01-20 16:03:20
+PROD000434,SKU00000434,Era Footwear,Clothing,Footwear,Distribuciones Barrena y asociados S.A.D,149.01,210.83,Comercial Sola & Asociados S.A.,True,2026-08-24,2026-12-04 07:03:42
+PROD000435,SKU00000435,Permite Kitchen,Home,Kitchen,Campos & Asociados S.Com.,250.65,509.75,Guardia y Pintor S.Coop.,False,2026-08-14,2026-10-05 16:23:52
+PROD000436,SKU00000436,Serie Footwear,Clothing,Footwear,Farmaceútica AX S.L.N.E,483.32,974.51,Familia Huertas S.L.N.E,False,2021-11-06,2024-07-13 02:06:07
+PROD000437,SKU00000437,Carácter Kitchen,Home,Kitchen,Crespo y Alfaro S.Com.,366.92,596.41,Padilla y asociados S.A.U,True,2023-08-06,2025-01-05 04:22:38
+PROD000438,SKU00000438,Octubre Cosmetics,Personal Care,Cosmetics,Hermanos Pombo S.L.N.E,93.66,220.16,Hermanos Gomis S.A.,True,2025-04-07,2025-11-07 06:44:37
+PROD000439,SKU00000439,Día Skincare,Personal Care,Skincare,Viñas y Gordillo S.Com.,419.86,524.97,Suministros Miguel S.L.N.E,True,2024-05-05,2024-12-04 05:26:56
+PROD000440,SKU00000440,Cuya Beverages,Food,Beverages,Fábrica Chacón S.Coop.,70.47,141.04,Desarrollo Inteligentes S.L.,True,2023-10-21,2025-09-17 18:14:27
+PROD000441,SKU00000441,Primeros Computers,Electronics,Computers,Distribuciones Moll S.A.,110.92,195.84,Farmaceútica RHB S.Com.,True,2025-06-16,2025-09-29 01:17:21
+PROD000442,SKU00000442,Ministro Cosmetics,Personal Care,Cosmetics,Marcia Llanos Cornejo S.L.,330.32,386.88,Desarrollo BZ S.Coop.,False,2024-07-10,2026-04-09 20:34:37
+PROD000443,SKU00000443,Única Dairy,Food,Dairy,Hotel Ibéricos S.L.,265.65,404.03,Bernad y asociados S.A.,False,2026-02-25,2026-10-03 05:13:28
+PROD000444,SKU00000444,Marcha Snacks,Food,Snacks,Espejo y asociados S.Coop.,406.95,838.29,Distribuciones Ferrando S.A.T.,True,2026-02-22,2026-08-23 01:11:32
+PROD000445,SKU00000445,Siguientes Dairy,Food,Dairy,Soluciones Girón & Asociados S.L.,263.14,388.21,Farmaceútica TZQ S.Coop.,False,2024-06-23,2024-07-16 07:46:19
+PROD000446,SKU00000446,Especial Children,Clothing,Children,Hnos Milla S.Com.,397.88,500.01,Familia Sanmiguel S.Coop.,False,2023-02-06,2024-12-01 04:25:52
+PROD000447,SKU00000447,Apenas Kitchen,Home,Kitchen,Ariza y Ponce S.Coop.,495.14,720.38,Grupo Manuel S.Com.,True,2021-05-12,2023-06-14 10:20:03
+PROD000448,SKU00000448,Sueño Dairy,Food,Dairy,Talleres Delgado y asociados S.Com.,203.83,338.19,Grupo Silva S.L.L.,False,2023-08-05,2026-11-18 20:46:10
+PROD000449,SKU00000449,Carta Dairy,Food,Dairy,Farmaceútica WKHV S.Coop.,352.02,444.12,Talleres Franch S.L.N.E,False,2024-11-04,2025-01-13 05:56:19
+PROD000450,SKU00000450,Mayoría Men,Clothing,Men,Consultoría Bou S.A.,447.61,1070.17,Fabiana Parejo Blázquez S.Coop.,True,2021-10-08,2023-11-23 23:29:15
+PROD000451,SKU00000451,Formas Televisions,Electronics,Televisions,Restauración Pintor S.A.,137.01,328.5,Manufacturas Conesa S.A.,False,2024-04-08,2026-06-11 20:18:28
+PROD000452,SKU00000452,Expresión Skincare,Personal Care,Skincare,Hnos Mena S.Com.,91.32,209.86,Luis Escrivá Carpio S.L.N.E,True,2022-03-26,2023-10-02 17:16:21
+PROD000453,SKU00000453,Silencio Audio,Electronics,Audio,Alimentación Segarra y asociados S.L.L.,376.62,795.48,Hnos Gárate S.A.T.,False,2022-09-23,2022-09-28 11:42:57
+PROD000454,SKU00000454,Bueno Meat,Food,Meat,Sala y Bernad S.Coop.,82.9,122.25,Grupo Lobo S.Coop.,False,2026-08-11,2026-11-11 08:58:42
+PROD000455,SKU00000455,Mi Hygiene,Personal Care,Hygiene,Despacho Ballesteros S.L.,193.16,415.03,Grupo Antúnez S.L.,True,2025-09-29,2026-03-09 06:38:43
+PROD000456,SKU00000456,Buena Hygiene,Personal Care,Hygiene,Comercial VJ S.L.,28.74,50.01,Talleres Palomino S.L.N.E,True,2026-02-18,2026-06-13 21:40:36
+PROD000457,SKU00000457,Mercado Footwear,Clothing,Footwear,Pinilla & Asociados S.L.,484.52,770.68,Instalaciones GKO S.Coop.,False,2021-10-17,2024-05-03 21:00:51
+PROD000458,SKU00000458,Viaje Cleaning,Home,Cleaning,Comercial Españolas S.Coop.,115.61,219.27,Tecnologías JWZO S.Coop.,False,2025-06-19,2025-11-28 23:48:04
+PROD000459,SKU00000459,Resultado Kitchen,Home,Kitchen,Castilla y asociados S.Coop.,340.49,695.25,América Escolano Guerrero S.L.,True,2023-09-11,2024-10-18 08:49:40
+PROD000460,SKU00000460,Casa Hygiene,Personal Care,Hygiene,Hnos Carranza S.L.,399.43,843.87,Soluciones del Noroeste S.A.,True,2022-08-25,2022-08-29 21:52:54
+PROD000461,SKU00000461,Mira Women,Clothing,Women,Alimentación Ibérica S.L.,191.24,422.31,Comercializadora Mena y asociados S.Coop.,True,2023-12-23,2026-05-11 13:48:15
+PROD000462,SKU00000462,Ante Decoration,Home,Decoration,Noguera y asociados S.L.,181.63,231.32,Grupo Ferrera S.Com.,False,2023-10-04,2023-10-13 12:35:24
+PROD000463,SKU00000463,Investigación Decoration,Home,Decoration,Nayara Aranda Cerdán S.Coop.,381.15,490.93,Tecla Naranjo Sevillano S.L.,True,2023-11-16,2026-09-25 15:36:32
+PROD000464,SKU00000464,Asunto Televisions,Electronics,Televisions,Logística Alfonso & Asociados S.Coop.,225.52,428.24,Otero & Asociados S.L.N.E,False,2024-07-10,2024-10-05 00:39:43
+PROD000465,SKU00000465,Segunda Dairy,Food,Dairy,Daza y Porras S.A.,46.63,88.51,Inversiones SKOE S.L.N.E,False,2023-05-22,2023-07-09 10:13:11
+PROD000466,SKU00000466,Capaz Furniture,Home,Furniture,Fábrica Zapata y asociados S.A.,147.34,246.58,Arcos & Asociados S.L.N.E,True,2024-02-29,2026-01-31 00:17:20
+PROD000467,SKU00000467,Sus Haircare,Personal Care,Haircare,Verónica Vall Correa S.A.,286.84,395.53,Luz Zabaleta Menéndez S.L.,False,2024-10-10,2026-12-05 00:50:58
+PROD000468,SKU00000468,Pese Audio,Electronics,Audio,Fábrica Arce S.Coop.,135.92,205.56,Alimentación WJE S.A.,True,2022-03-22,2023-01-21 06:10:02
+PROD000469,SKU00000469,Hasta Bakery,Food,Bakery,Inversiones EQ S.L.N.E,218.47,375.44,Fonseca & Asociados S.C.P,False,2024-12-21,2026-11-11 15:37:34
+PROD000470,SKU00000470,Volver Meat,Food,Meat,Hilda Carpio Llamas S.A.,127.35,188.85,Consultoría Alcántara & Asociados S.A.D,False,2025-07-12,2026-03-16 21:22:59
+PROD000471,SKU00000471,Señor Haircare,Personal Care,Haircare,Despacho Luque & Asociados S.A.,230.02,306.6,Manufacturas Salcedo & Asociados S.A.,True,2023-12-25,2026-04-26 09:50:10
+PROD000472,SKU00000472,Autoridades Decoration,Home,Decoration,Familia Pla S.A.,421.12,700.26,Pou y Escamilla S.L.,False,2025-01-02,2026-12-04 14:35:27
+PROD000473,SKU00000473,Asociación Decoration,Home,Decoration,Encarnita Pagès Miguel S.Com.,216.45,489.56,Compañía del Norte S.Coop.,True,2026-01-16,2026-09-17 11:05:31
+PROD000474,SKU00000474,Menos Children,Clothing,Children,Martín Solana Sosa S.A.T.,302.4,631.61,Despacho Integrales S.L.N.E,False,2021-10-16,2025-10-09 21:10:56
+PROD000475,SKU00000475,Región Women,Clothing,Women,Morcillo y asociados S.Coop.,482.36,1185.53,Tecnologías SX S.A.,False,2024-05-03,2025-02-11 19:53:52
+PROD000476,SKU00000476,Izquierda Kitchen,Home,Kitchen,Construcción Ramirez S.L.L.,164.29,251.1,Logística HPBU S.Com.,False,2023-12-20,2026-07-15 23:09:54
+PROD000477,SKU00000477,Cuales Men,Clothing,Men,Tecnologías Plana S.A.,466.17,661.84,Suministros del Noroeste S.Coop.,True,2026-04-13,2026-07-16 15:21:55
+PROD000478,SKU00000478,Espera Skincare,Personal Care,Skincare,Farmaceútica Española S.L.,476.6,845.1,Darío Sierra Morell S.Coop.,True,2023-11-30,2026-03-24 21:26:00
+PROD000479,SKU00000479,Mal Decoration,Home,Decoration,Baños y Camps S.L.,415.98,517.21,Morán y Urrutia S.L.,False,2024-10-15,2025-07-15 16:14:34
+PROD000480,SKU00000480,Horas Kitchen,Home,Kitchen,Alimentación Collado S.L.,317.4,468.71,Bernardita Manuel Porta S.Coop.,True,2021-07-11,2022-04-18 06:37:49
+PROD000481,SKU00000481,Fuera Cleaning,Home,Cleaning,Marí y asociados S.L.N.E,38.83,96.59,Ocaña y Borrell S.Coop.,False,2024-10-21,2025-08-20 22:58:49
+PROD000482,SKU00000482,Idea Cosmetics,Personal Care,Cosmetics,Instalaciones Barrios S.Com.,268.11,642.58,Familia Palomar S.A.,False,2026-03-15,2026-09-29 05:29:43
+PROD000483,SKU00000483,San Skincare,Personal Care,Skincare,Prado y Monreal S.L.,395.78,647.24,Pizarro y Rozas S.Coop.,True,2023-05-27,2023-07-14 10:39:05
+PROD000484,SKU00000484,Efecto Bakery,Food,Bakery,Finanzas Planas S.L.L.,329.49,536.83,Rincón & Asociados S.C.P,True,2026-08-21,2026-09-23 16:08:58
+PROD000485,SKU00000485,Hoy Cosmetics,Personal Care,Cosmetics,Familia Alcázar S.A.,483.47,772.42,Gema Rueda Cerdán S.A.,False,2026-09-13,2026-09-25 04:33:02
+PROD000486,SKU00000486,Ir Dairy,Food,Dairy,Tere Roig Escolano S.Coop.,51.11,74.09,Sandoval y Planas S.Com.,True,2026-06-19,2026-11-22 11:57:36
+PROD000487,SKU00000487,Quizá Decoration,Home,Decoration,Hnos Guzmán S.L.,196.78,431.47,Soluciones Pedraza & Asociados S.L.U.,True,2022-08-01,2026-03-12 17:17:07
+PROD000488,SKU00000488,Quedó Men,Clothing,Men,Carbajo y asociados S.L.N.E,242.42,375.47,Despacho MZZO S.Coop.,True,2025-11-01,2026-11-11 08:46:15
+PROD000489,SKU00000489,Esfuerzo Bakery,Food,Bakery,Industrias GII S.L.,175.47,283.06,Comercial Nuñez & Asociados S.Coop.,True,2021-09-01,2026-02-13 00:18:38
+PROD000490,SKU00000490,Energía Cosmetics,Personal Care,Cosmetics,Robledo y asociados S.L.N.E,175.45,224.89,Instalaciones Diez & Asociados S.L.,False,2025-05-12,2026-05-11 11:07:32
+PROD000491,SKU00000491,Cosa Men,Clothing,Men,Comercial Sáenz & Asociados S.Coop.,151.53,340.0,Banca Privada Madrid y asociados S.A.,True,2026-01-31,2026-11-18 01:08:59
+PROD000492,SKU00000492,Tribunal Meat,Food,Meat,Infraestructuras Cazorla y asociados S.C.P,324.69,670.2,Alimentación Cantón & Asociados S.L.N.E,True,2025-04-20,2025-06-18 16:48:58
+PROD000493,SKU00000493,Interior Audio,Electronics,Audio,Infraestructuras Guzman S.Coop.,276.85,442.08,Hermanos Blasco S.L.N.E,False,2022-04-15,2026-01-31 16:52:27
+PROD000494,SKU00000494,Puso Kitchen,Home,Kitchen,Marina Rey Piñol S.A.U,399.28,798.63,Lucila Diego Galvez S.Coop.,True,2026-01-25,2026-03-25 20:47:05
+PROD000495,SKU00000495,Pudo Cleaning,Home,Cleaning,Consultoría Badía & Asociados S.Coop.,16.54,32.73,Marcial Tamayo Guillen S.Com.,True,2023-12-09,2024-03-02 09:24:43
+PROD000496,SKU00000496,Siglo Cleaning,Home,Cleaning,Suministros Albero S.C.P,195.64,411.12,Roberto Moles Armengol S.A.,True,2024-04-26,2026-05-03 05:58:55
+PROD000497,SKU00000497,Dios Men,Clothing,Men,Llamas y Naranjo S.C.P,289.52,645.44,Infraestructuras EXJM S.L.,True,2025-07-09,2026-11-16 02:26:50
+PROD000498,SKU00000498,Acciones Children,Clothing,Children,Logística Alarcón S.L.,100.14,130.57,Alimentación FFX S.A.T.,False,2022-08-29,2025-07-12 06:51:34
+PROD000499,SKU00000499,Cuatro Hygiene,Personal Care,Hygiene,Familia Briones S.A.,299.29,591.18,Consultoría Españolas S.A.,True,2023-05-31,2024-06-25 07:22:03
+PROD000500,SKU00000500,Buen Children,Clothing,Children,Consultoría Espinosa S.C.P,423.07,839.13,Gertrudis Benitez Santana S.L.N.E,False,2026-02-22,2026-04-13 10:49:24
+PROD000501,SKU00000501,Alto Skincare,Personal Care,Skincare,Jiménez & Asociados S.L.,336.71,529.58,Comercial Piñeiro y asociados S.Com.,True,2023-05-09,2026-08-16 03:47:14
+PROD000502,SKU00000502,Paciente Men,Clothing,Men,Farmaceútica Saez & Asociados S.Coop.,93.16,194.34,Servicios Iberia S.L.,False,2021-07-06,2023-09-16 07:39:56
+PROD000503,SKU00000503,Palabra Kitchen,Home,Kitchen,Gil y Camino S.L.N.E,288.25,496.11,Construcción Arana & Asociados S.A.,False,2021-12-03,2023-02-22 23:55:06
+PROD000504,SKU00000504,Cara Haircare,Personal Care,Haircare,Hnos Comas S.L.,278.35,504.1,Familia Portero S.C.P,True,2023-02-18,2026-06-09 09:30:06
+PROD000505,SKU00000505,Izquierda Accessories,Electronics,Accessories,Hnos Tejera S.Com.,421.31,836.81,Hotel TJ S.L.,False,2023-10-22,2025-06-20 21:51:12
+PROD000506,SKU00000506,Pasa Beverages,Food,Beverages,Mínguez y asociados S.Com.,69.99,157.52,Promociones SRRN S.C.P,False,2022-01-12,2026-11-09 08:46:11
+PROD000507,SKU00000507,Jóvenes Cleaning,Home,Cleaning,Hnos Feijoo S.Com.,208.98,477.28,Campillo y Palomar S.Coop.,False,2022-09-24,2023-06-25 08:48:27
+PROD000508,SKU00000508,Negro Computers,Electronics,Computers,Desarrollo Castellana S.A.,283.57,630.78,Transportes del Mediterráneo S.A.,True,2026-05-21,2026-11-07 02:18:15
+PROD000509,SKU00000509,Fuerzas Men,Clothing,Men,Alcides Arco Nicolau S.A.,138.88,260.51,Hnos Carrasco S.A.T.,True,2025-08-07,2026-04-03 00:31:09
+PROD000510,SKU00000510,Menor Cleaning,Home,Cleaning,Irene Company Guijarro S.L.N.E,275.76,359.27,Grupo Torrijos S.L.,True,2026-07-25,2026-12-01 13:55:11
+PROD000511,SKU00000511,Pacientes Children,Clothing,Children,Grupo Castrillo S.A.,271.94,590.56,Hermanos Cabanillas S.Coop.,False,2025-01-04,2026-12-09 15:02:23
+PROD000512,SKU00000512,Aumento Haircare,Personal Care,Haircare,Consultoría EGD S.A.D,494.91,637.57,Quesada y asociados S.A.,True,2022-06-15,2022-12-30 17:01:30
+PROD000513,SKU00000513,Estudios Men,Clothing,Men,Logística Garcés S.L.,225.97,366.2,Manufacturas Barroso S.A.,True,2026-10-27,2026-11-23 23:03:00
+PROD000514,SKU00000514,Grupo Furniture,Home,Furniture,Cózar y asociados S.A.U,388.26,570.69,Grupo Cabo S.L.,False,2022-03-15,2025-09-24 20:09:01
+PROD000515,SKU00000515,Conciencia Cosmetics,Personal Care,Cosmetics,Banca Privada Torrens S.A.,84.66,113.27,Grupo Borrell S.L.,True,2026-05-19,2026-10-12 01:47:43
+PROD000516,SKU00000516,Actual Computers,Electronics,Computers,Jesusa Castañeda Fábregas S.A.,285.9,534.23,Supermercados Requena & Asociados S.L.N.E,True,2026-01-19,2026-05-09 04:34:10
+PROD000517,SKU00000517,Ser Children,Clothing,Children,Transportes Borja S.L.,146.09,220.73,Minería Riquelme & Asociados S.Coop.,True,2026-03-12,2026-12-05 14:51:53
+PROD000518,SKU00000518,Ministerio Televisions,Electronics,Televisions,Promociones AYGK S.A.,459.55,1144.21,Despacho RVZI S.L.N.E,True,2022-08-20,2023-08-20 02:01:04
+PROD000519,SKU00000519,Aquel Audio,Electronics,Audio,Suministros Integrales S.Com.,74.83,118.59,Armando Calvet Badía S.L.N.E,True,2021-06-17,2024-07-22 12:12:13
+PROD000520,SKU00000520,Puerto Cleaning,Home,Cleaning,Hnos Villa S.A.,72.8,145.87,Supermercados Internacionales S.Com.,False,2022-07-01,2023-11-04 00:44:05
+PROD000521,SKU00000521,Cambio Cleaning,Home,Cleaning,Logística FM S.L.N.E,39.61,88.04,Giménez y Beltrán S.Coop.,True,2026-10-04,2026-11-04 14:54:03
+PROD000522,SKU00000522,Esfuerzo Decoration,Home,Decoration,Coca y Garzón S.L.N.E,347.96,812.27,Gaspar Ponce Perea S.A.,False,2025-02-14,2025-03-28 04:57:32
+PROD000523,SKU00000523,Premio Decoration,Home,Decoration,Finanzas Narváez & Asociados S.A.,291.81,677.88,Hermanos Cerezo S.A.,True,2022-08-27,2025-09-14 02:25:19
+PROD000524,SKU00000524,Empresas Decoration,Home,Decoration,Manufacturas Gimeno S.L.N.E,425.35,946.05,Distribuciones Gras S.A.,False,2024-12-17,2025-12-08 04:31:50
+PROD000525,SKU00000525,Juicio Televisions,Electronics,Televisions,Tecnologías del Norte S.C.P,412.77,750.36,Huerta y Huguet S.Com.,False,2025-06-10,2026-06-24 23:35:55
+PROD000526,SKU00000526,Posibilidades Children,Clothing,Children,Alimentación Rios S.L.U.,274.56,364.15,Hnos Varela S.A.,False,2025-12-06,2026-03-02 08:58:47
+PROD000527,SKU00000527,Investigación Men,Clothing,Men,Supermercados MDA S.L.,24.88,49.64,Desarrollo del Levante S.Com.,False,2025-07-09,2026-05-11 06:39:37
+PROD000528,SKU00000528,Su Dairy,Food,Dairy,Haydée Mayol Cáceres S.L.,464.86,633.73,Hnos Silva S.L.,False,2026-07-06,2026-07-23 14:49:48
+PROD000529,SKU00000529,Costa Beverages,Food,Beverages,Simó & Asociados S.L.L.,102.75,213.68,Restauración RBWO S.L.N.E,True,2024-06-13,2025-03-27 07:16:36
+PROD000530,SKU00000530,Cuba Women,Clothing,Women,Compañía Internacionales S.L.,437.46,1020.77,Hermanos Aznar S.A.,True,2025-08-13,2026-11-02 19:03:09
+PROD000531,SKU00000531,Económico Children,Clothing,Children,Hermanos Pazos S.A.,43.05,88.13,Fábrica ZM S.A.,True,2024-02-10,2026-02-01 21:36:45
+PROD000532,SKU00000532,Imposible Beverages,Food,Beverages,Hotel Internacionales S.Com.,313.55,667.89,Suministros Lluch & Asociados S.A.,True,2025-01-26,2026-08-21 17:45:38
+PROD000533,SKU00000533,Organización Furniture,Home,Furniture,Tecnologías BQUX S.Com.,352.44,405.82,Finanzas EUJ S.L.N.E,False,2023-12-09,2025-11-10 19:05:29
+PROD000534,SKU00000534,Veces Bakery,Food,Bakery,Consultoría Colomer y asociados S.A.,297.65,551.02,Banca Privada Inteligentes S.Com.,False,2021-08-28,2022-08-02 18:50:23
+PROD000535,SKU00000535,Capacidad Dairy,Food,Dairy,Rivera y asociados S.L.,348.41,785.0,Hermanos Fajardo S.A.,False,2026-10-22,2026-11-03 19:38:45
+PROD000536,SKU00000536,R Televisions,Electronics,Televisions,Requena y asociados S.L.,37.27,62.13,Torre y asociados S.Coop.,True,2022-12-23,2026-07-12 01:05:58
+PROD000537,SKU00000537,Toma Meat,Food,Meat,Distribuciones Juan & Asociados S.Coop.,185.05,287.57,Comercial Colomer y asociados S.C.P,False,2025-10-29,2026-02-08 11:48:19
+PROD000538,SKU00000538,Metros Audio,Electronics,Audio,Farmaceútica Echevarría & Asociados S.A.,36.07,68.91,Banco DWT S.A.D,True,2022-06-01,2023-10-13 13:21:45
+PROD000539,SKU00000539,M Decoration,Home,Decoration,Promociones Sanabria S.Coop.,361.77,722.78,Inversiones Carrión S.L.N.E,True,2021-04-18,2023-12-28 17:02:23
+PROD000540,SKU00000540,Plazo Cleaning,Home,Cleaning,Talleres Montero S.A.,430.26,545.15,Marqués y asociados S.L.N.E,True,2024-06-10,2026-07-25 19:36:43
+PROD000541,SKU00000541,Debe Computers,Electronics,Computers,Nilo Capdevila Tejero S.L.N.E,295.61,493.21,Consultoría Mena S.A.,False,2025-11-18,2026-08-03 23:50:39
+PROD000542,SKU00000542,Cara Women,Clothing,Women,Bru y asociados S.A.,125.4,253.34,Hotel Integrales S.A.,True,2026-04-03,2026-06-27 13:56:55
+PROD000543,SKU00000543,Comercio Hygiene,Personal Care,Hygiene,Inés Bonet Vigil S.Com.,389.93,811.89,Maximino Vidal Barba S.L.N.E,False,2021-09-17,2026-04-16 18:55:49
+PROD000544,SKU00000544,Política Audio,Electronics,Audio,Pelayo y Polo S.Com.,374.43,579.99,Minería Ortega y asociados S.L.N.E,True,2024-01-27,2025-10-05 14:02:11
+PROD000545,SKU00000545,Nadie Televisions,Electronics,Televisions,Manuela Ricart Salas S.C.P,194.17,286.49,Ribas y Chaparro S.L.L.,True,2025-10-10,2025-12-17 00:57:24
+PROD000546,SKU00000546,Entonces Skincare,Personal Care,Skincare,Inversiones del Sur S.L.U.,493.47,1189.66,Batalla y asociados S.A.,True,2026-02-01,2026-03-06 10:18:17
+PROD000547,SKU00000547,Medios Cleaning,Home,Cleaning,Talleres Cerro S.A.D,183.98,381.2,Mancebo y Trujillo S.A.,False,2024-06-26,2025-08-24 14:26:18
+PROD000548,SKU00000548,Cosa Dairy,Food,Dairy,Celia Silva Gomez S.A.,294.51,344.17,Grupo Jáuregui S.Com.,True,2023-07-28,2026-01-22 02:08:42
+PROD000549,SKU00000549,Encima Dairy,Food,Dairy,Edelmiro Maestre Rincón S.A.,474.44,800.51,Banca Privada Españolas S.L.,False,2026-06-14,2026-11-22 23:51:16
+PROD000550,SKU00000550,Cuyo Cosmetics,Personal Care,Cosmetics,Terrón y asociados S.L.N.E,212.94,360.52,Joaquina Carreras Perea S.Coop.,True,2025-03-12,2025-05-02 19:50:27
+PROD000551,SKU00000551,Señaló Men,Clothing,Men,Distribuciones Barragán & Asociados S.Com.,156.33,287.69,Minería Cárdenas S.A.,True,2025-11-23,2025-11-29 19:31:55
+PROD000552,SKU00000552,Encima Accessories,Electronics,Accessories,Atienza y asociados S.Com.,196.58,394.4,Finanzas JENC S.L.N.E,True,2024-01-28,2025-11-09 16:36:56
+PROD000553,SKU00000553,Llegar Footwear,Clothing,Footwear,Promociones Báez y asociados S.L.L.,365.52,838.04,Grupo Villegas S.C.P,True,2026-10-30,2026-12-07 19:55:28
+PROD000554,SKU00000554,Empresa Computers,Electronics,Computers,Construcción Gibert S.A.,462.46,604.24,Finanzas Españolas S.Com.,True,2025-02-15,2026-01-01 00:08:03
+PROD000555,SKU00000555,Fútbol Women,Clothing,Women,Banca Privada Tena S.Com.,61.48,129.46,Chamorro y asociados S.L.N.E,True,2021-08-26,2022-08-23 03:45:53
+PROD000556,SKU00000556,Mayo Televisions,Electronics,Televisions,Dueñas y asociados S.A.,476.6,884.6,Hotel SH S.A.T.,False,2026-01-31,2026-08-22 03:50:31
+PROD000557,SKU00000557,España Accessories,Electronics,Accessories,Suministros NFAZ S.Com.,65.21,143.76,Construcción Castellana S.L.,False,2022-01-25,2023-11-07 22:52:46
+PROD000558,SKU00000558,Así Dairy,Food,Dairy,Diego Isern Aroca S.A.,168.84,292.02,Familia Casals S.L.N.E,True,2025-05-15,2026-08-18 17:36:19
+PROD000559,SKU00000559,Carne Men,Clothing,Men,Farmaceútica del Levante S.A.,249.08,458.2,Inmobiliaria Oliveras S.Com.,True,2022-10-01,2025-03-31 19:25:45
+PROD000560,SKU00000560,Sean Kitchen,Home,Kitchen,Comercializadora Españolas S.L.L.,185.11,276.63,Grupo Feliu S.L.N.E,True,2025-04-05,2026-12-02 11:12:24
+PROD000561,SKU00000561,Somos Skincare,Personal Care,Skincare,Fábrica SYKJ S.L.,115.75,212.62,Farmaceútica ZWA S.Com.,True,2022-06-18,2022-07-01 10:47:16
+PROD000562,SKU00000562,Estaban Bakery,Food,Bakery,Desarrollo NKC S.A.,24.9,40.87,Uribe & Asociados S.Com.,True,2023-09-04,2024-03-14 00:42:58
+PROD000563,SKU00000563,Texto Computers,Electronics,Computers,Supermercados Gonzalez y asociados S.C.P,277.33,661.11,Fabregat y Baños S.L.N.E,False,2024-11-20,2026-03-01 08:04:17
+PROD000564,SKU00000564,Sabe Accessories,Electronics,Accessories,Alimentación Tur S.L.,125.64,299.83,Ríos y Yáñez S.L.,False,2025-01-17,2026-06-28 11:55:17
+PROD000565,SKU00000565,Algunos Men,Clothing,Men,Pérez y Cal S.L.,286.62,375.81,Comercializadora Parra S.L.N.E,True,2021-09-22,2022-09-27 09:31:36
+PROD000566,SKU00000566,Actividades Audio,Electronics,Audio,Casado y Guerrero S.L.L.,402.56,996.3,León Llano Páez S.Com.,False,2023-11-19,2024-09-25 02:21:51
+PROD000567,SKU00000567,Serie Beverages,Food,Beverages,Despacho Sanz & Asociados S.A.,433.28,950.73,Anastasia Gual Cañizares S.A.,False,2026-09-03,2026-11-20 12:50:37
+PROD000568,SKU00000568,Diez Men,Clothing,Men,Grupo Piñeiro S.Coop.,277.44,322.04,Corominas y asociados S.L.,True,2021-06-14,2022-01-11 23:29:54
+PROD000569,SKU00000569,Existen Children,Clothing,Children,Mónica Solano Franch S.Com.,370.31,547.13,Amor Vargas Jurado S.Coop.,False,2021-10-27,2022-06-21 17:32:24
+PROD000570,SKU00000570,Es Cosmetics,Personal Care,Cosmetics,Hnos Carrera S.Com.,498.9,1096.31,Peñalver y asociados S.Coop.,True,2025-08-07,2026-10-05 13:44:09
+PROD000571,SKU00000571,Civil Computers,Electronics,Computers,Distribuciones Tur y asociados S.A.,466.33,551.33,Torrent y Canals S.Coop.,False,2021-04-13,2022-10-14 12:19:16
+PROD000572,SKU00000572,Jóvenes Meat,Food,Meat,Alba Crespi Velázquez S.A.,2.73,5.56,Transportes Pina y asociados S.L.,False,2025-03-05,2026-07-30 16:45:24
+PROD000573,SKU00000573,Ni Bakery,Food,Bakery,Familia Castellanos S.L.L.,265.85,391.21,Amores y asociados S.Com.,False,2023-06-03,2024-10-12 20:27:51
+PROD000574,SKU00000574,Condiciones Bakery,Food,Bakery,Ortega y Barbero S.L.,356.4,454.62,Industrias Inteligentes S.Coop.,True,2024-08-23,2026-02-10 03:51:52
+PROD000575,SKU00000575,Recuerdo Cosmetics,Personal Care,Cosmetics,Consultoría Nebot & Asociados S.A.,351.02,580.19,Arcos y asociados S.L.,True,2026-11-08,2026-11-11 04:18:47
+PROD000576,SKU00000576,Llama Skincare,Personal Care,Skincare,Lasa y Almagro S.L.,253.7,510.0,Hermanos Pina S.Coop.,False,2024-08-05,2026-10-13 15:38:13
+PROD000577,SKU00000577,Mundo Snacks,Food,Snacks,Cornelio Fuster Navarrete S.Coop.,284.77,494.71,Diaz y asociados S.Com.,True,2023-09-29,2026-03-06 09:47:16
+PROD000578,SKU00000578,Militar Accessories,Electronics,Accessories,Fábrica NPD S.L.,131.97,207.89,Construcción RDPY S.A.T.,False,2024-09-16,2025-07-26 10:06:24
+PROD000579,SKU00000579,Mundial Children,Clothing,Children,Suministros Millán & Asociados S.Com.,227.47,333.33,Talleres Escribano & Asociados S.L.,True,2021-08-27,2024-03-21 19:20:40
+PROD000580,SKU00000580,Principal Computers,Electronics,Computers,Ignacio Solsona Leal S.L.N.E,79.39,108.92,Barreda y Yuste S.A.D,False,2025-05-23,2025-10-14 21:20:16
+PROD000581,SKU00000581,Gente Footwear,Clothing,Footwear,Inversiones Rozas S.Com.,62.13,101.5,Fábrica NOI S.L.,True,2024-12-07,2025-03-31 18:08:31
+PROD000582,SKU00000582,Centro Decoration,Home,Decoration,Despacho BP S.Com.,232.75,535.52,Charo Rubio Roca S.L.,True,2023-01-04,2024-09-25 11:46:44
+PROD000583,SKU00000583,Tenía Accessories,Electronics,Accessories,Desarrollo Andres y asociados S.L.,413.54,864.62,Farmaceútica Arnal y asociados S.L.,True,2021-04-25,2023-01-12 13:30:14
+PROD000584,SKU00000584,Varios Accessories,Electronics,Accessories,Comercializadora Ramírez y asociados S.L.,75.87,160.09,Servicios RMDA S.A.,False,2021-06-21,2022-03-08 18:14:25
+PROD000585,SKU00000585,Problemas Furniture,Home,Furniture,Soledad Bosch Gárate S.Coop.,339.24,509.28,Mur y asociados S.L.L.,True,2026-08-26,2026-12-05 23:53:22
+PROD000586,SKU00000586,Posible Beverages,Food,Beverages,Construcción Díez S.A.T.,427.59,812.65,Supermercados Real y asociados S.L.L.,True,2023-01-04,2024-10-21 21:41:56
+PROD000587,SKU00000587,Queda Beverages,Food,Beverages,Carbajo y asociados S.Coop.,52.75,117.19,Isabela Hoz Lobato S.L.N.E,True,2021-06-23,2025-08-24 11:47:09
+PROD000588,SKU00000588,Efecto Dairy,Food,Dairy,Mendez & Asociados S.L.,415.53,1029.05,Familia Heras S.C.P,True,2022-03-27,2025-04-27 19:05:37
+PROD000589,SKU00000589,Bastante Televisions,Electronics,Televisions,Carro & Asociados S.L.L.,187.38,374.93,Aguiló y Pozo S.L.N.E,True,2024-04-10,2025-08-03 10:21:55
+PROD000590,SKU00000590,Tres Hygiene,Personal Care,Hygiene,Inversiones Ibérica S.L.L.,458.88,574.17,Supermercados Molins S.L.N.E,True,2023-03-05,2024-06-14 09:55:24
+PROD000591,SKU00000591,Costa Televisions,Electronics,Televisions,Hermanos Bernat S.L.L.,405.03,516.08,Adriana Rey Méndez S.L.,False,2026-06-26,2026-09-12 21:26:35
+PROD000592,SKU00000592,Vivir Dairy,Food,Dairy,Comercializadora Ortiz y asociados S.Coop.,471.26,574.16,Santana & Asociados S.L.,False,2021-11-08,2023-03-21 04:03:59
+PROD000593,SKU00000593,Social Cleaning,Home,Cleaning,Máxima Cerdán Acero S.Com.,16.68,34.57,Logística Blanca & Asociados S.A.,True,2026-06-16,2026-10-18 14:02:16
+PROD000594,SKU00000594,Niveles Women,Clothing,Women,Soluciones Montenegro S.Coop.,454.34,691.15,Infraestructuras Durán S.L.,False,2025-05-24,2026-11-29 05:47:45
+PROD000595,SKU00000595,Cualquier Computers,Electronics,Computers,Soluciones JTX S.L.N.E,307.83,610.4,Banca Privada Avanzadas S.L.N.E,False,2023-10-15,2024-12-25 18:09:57
+PROD000596,SKU00000596,Dónde Cleaning,Home,Cleaning,Compañía del Norte S.A.,441.62,793.46,Comercial Quero S.Coop.,True,2026-07-04,2026-10-30 20:08:29
+PROD000597,SKU00000597,Cómo Footwear,Clothing,Footwear,Promociones XG S.L.,70.34,99.83,Santiago y Urrutia S.A.,True,2026-02-09,2026-05-21 00:50:46
+PROD000598,SKU00000598,Septiembre Skincare,Personal Care,Skincare,Instalaciones Urrutia y asociados S.A.,494.72,1091.15,Fábrica Inteligentes S.L.,False,2022-09-24,2023-07-17 00:00:04
+PROD000599,SKU00000599,Cosas Cleaning,Home,Cleaning,Coello y Andrade S.C.P,173.33,331.69,Industrias Sanmartín & Asociados S.Com.,False,2022-08-12,2026-03-03 17:01:11
+PROD000600,SKU00000600,Futuro Decoration,Home,Decoration,Alimentación GQK S.L.,91.55,144.69,Rocha y Jaén S.A.,True,2026-10-27,2026-11-27 10:05:02
+PROD000601,SKU00000601,Sólo Meat,Food,Meat,Guitart y asociados S.L.N.E,31.18,77.59,Familia Izaguirre S.Coop.,False,2025-09-27,2025-11-11 15:13:21
+PROD000602,SKU00000602,Producción Haircare,Personal Care,Haircare,Catalán & Asociados S.Coop.,487.04,625.93,Distribuciones Vara y asociados S.L.N.E,True,2024-03-29,2025-07-11 22:17:29
+PROD000603,SKU00000603,Ella Men,Clothing,Men,Roselló & Asociados S.C.P,382.5,929.3,Arregui & Asociados S.Coop.,False,2024-12-25,2025-04-06 11:09:30
+PROD000604,SKU00000604,Único Women,Clothing,Women,Luna y Lago S.Coop.,89.7,174.91,Logística Ruano & Asociados S.Com.,False,2023-05-24,2026-07-28 16:52:33
+PROD000605,SKU00000605,Teoría Skincare,Personal Care,Skincare,Supermercados Baena S.A.,352.32,572.44,Grupo Español S.A.,True,2025-03-07,2026-10-21 03:56:29
+PROD000606,SKU00000606,Participación Haircare,Personal Care,Haircare,Tristán Carmona Uría S.A.,418.68,939.54,Toro y asociados S.Coop.,False,2023-03-20,2023-11-29 01:46:14
+PROD000607,SKU00000607,Últimos Hygiene,Personal Care,Hygiene,Fábrica JIA S.C.P,89.43,107.43,Alimentación Iberia S.Com.,True,2022-04-05,2023-04-24 04:19:41
+PROD000608,SKU00000608,Plazo Audio,Electronics,Audio,Inés Busquets Mulet S.A.,11.92,21.4,Servicios EXR S.A.,False,2021-08-27,2023-09-30 18:49:43
+PROD000609,SKU00000609,Ocasión Haircare,Personal Care,Haircare,Wilfredo Leon Adán S.Com.,403.61,649.82,Hnos Morcillo S.L.N.E,True,2021-09-09,2025-08-08 21:28:23
+PROD000610,SKU00000610,Habían Men,Clothing,Men,Hermanos Moraleda S.L.,12.91,25.07,Restauración UJ S.L.N.E,True,2025-11-04,2026-02-12 10:42:11
+PROD000611,SKU00000611,Como Snacks,Food,Snacks,Distribuciones del Mediterráneo S.L.,430.61,1053.6,Despacho Carreño y asociados S.Coop.,False,2024-05-24,2024-10-09 13:10:52
+PROD000612,SKU00000612,Jorge Furniture,Home,Furniture,Minería Báez S.L.L.,169.61,268.92,Transportes del Norte S.L.N.E,True,2024-09-05,2025-12-30 17:24:52
+PROD000613,SKU00000613,Administración Cleaning,Home,Cleaning,Bosch y Rocamora S.L.L.,325.29,450.58,Suministros Rojas S.A.,False,2025-01-20,2025-08-16 12:49:07
+PROD000614,SKU00000614,Somos Audio,Electronics,Audio,Inmaculada Gomez Cortina S.L.N.E,190.44,407.71,Instalaciones WVY S.A.,False,2025-05-14,2026-02-03 10:35:08
+PROD000615,SKU00000615,Pregunta Audio,Electronics,Audio,Suministros Inteligentes S.Coop.,364.96,887.17,Banco FWEI S.Coop.,False,2022-02-02,2024-08-23 08:05:33
+PROD000616,SKU00000616,Hombres Skincare,Personal Care,Skincare,Banca Privada MY S.L.,92.68,146.4,Arrieta y Blanco S.Com.,True,2023-02-27,2024-09-01 04:25:16
+PROD000617,SKU00000617,Clase Skincare,Personal Care,Skincare,Marita Sandoval Landa S.Com.,468.47,627.69,Fábrica Esteve S.A.,True,2023-07-14,2024-11-12 16:46:06
+PROD000618,SKU00000618,Aparece Accessories,Electronics,Accessories,Suministros AUAI S.Coop.,491.23,676.25,Torrecilla y Mateo S.Coop.,True,2026-02-20,2026-05-31 17:00:57
+PROD000619,SKU00000619,Río Footwear,Clothing,Footwear,Mate y Bonilla S.A.,7.68,11.01,Grupo Caparrós S.L.L.,True,2026-04-01,2026-08-19 02:14:09
+PROD000620,SKU00000620,Aspecto Children,Clothing,Children,Grupo Teruel S.L.,393.94,836.16,Suministros Ibérica S.A.,True,2026-12-03,2026-12-05 06:49:24
+PROD000621,SKU00000621,Capacidad Cleaning,Home,Cleaning,Almeida y Carnero S.A.,366.83,901.77,Supermercados Toro S.Coop.,False,2024-12-10,2025-04-04 02:00:28
+PROD000622,SKU00000622,Relación Cleaning,Home,Cleaning,Instalaciones del Mediterráneo S.A.,176.91,293.09,Familia Rosales S.L.U.,False,2024-10-28,2026-01-25 13:24:30
+PROD000623,SKU00000623,Naturaleza Haircare,Personal Care,Haircare,Banco Torrent y asociados S.Coop.,83.0,103.71,Jesús Barrera Álvarez S.A.,True,2025-03-21,2026-10-14 12:08:08
+PROD000624,SKU00000624,Sol Men,Clothing,Men,Inmobiliaria VYZW S.Com.,160.72,391.31,Almansa y Cuéllar S.C.P,True,2025-11-26,2026-03-28 15:56:12
+PROD000625,SKU00000625,M Women,Clothing,Women,Jesús Vera Gimenez S.Coop.,444.19,607.31,Solís & Asociados S.L.N.E,True,2022-08-21,2026-08-17 21:06:10
+PROD000626,SKU00000626,Salida Skincare,Personal Care,Skincare,Sureda & Asociados S.Coop.,170.3,422.36,Compañía Tolosa & Asociados S.A.,False,2024-04-27,2026-02-03 13:42:26
+PROD000627,SKU00000627,Estado Beverages,Food,Beverages,Uribe y Mateos S.A.U,471.34,647.03,Familia Palmer S.L.N.E,False,2022-05-01,2026-07-08 04:01:43
+PROD000628,SKU00000628,Sea Computers,Electronics,Computers,Banco Bartolomé S.Com.,52.43,74.84,Hotel DZ S.L.U.,True,2024-01-15,2026-12-01 13:41:59
+PROD000629,SKU00000629,Diciembre Decoration,Home,Decoration,Despacho Villalba & Asociados S.L.,330.98,513.51,Nerea Sebastián Cantero S.L.N.E,True,2024-01-09,2024-03-21 12:13:14
+PROD000630,SKU00000630,Creación Beverages,Food,Beverages,Banco FGTV S.A.,286.74,654.86,Supermercados Velasco y asociados S.L.,True,2026-03-12,2026-11-03 18:24:15
+PROD000631,SKU00000631,Medidas Meat,Food,Meat,Nadal & Asociados S.A.,3.9,4.95,Supermercados del Noroeste S.L.,False,2021-11-05,2023-02-27 09:07:24
+PROD000632,SKU00000632,Ciencia Computers,Electronics,Computers,Néstor Madrid Vazquez S.A.,14.82,20.46,Promociones Ribera y asociados S.L.,False,2021-01-21,2023-02-22 04:05:28
+PROD000633,SKU00000633,Psoe Beverages,Food,Beverages,Gracia y Cervera S.L.,422.2,661.28,Recio y Segarra S.L.N.E,False,2023-02-02,2023-09-25 12:28:32
+PROD000634,SKU00000634,Acción Cleaning,Home,Cleaning,Hnos Coello S.L.,447.65,674.95,Compañía QZI S.A.,False,2025-05-23,2026-11-03 21:06:15
+PROD000635,SKU00000635,Deseo Accessories,Electronics,Accessories,Comercial Vizcaíno S.L.N.E,442.98,730.34,Quesada y Mayo S.L.,False,2021-04-26,2026-12-07 02:18:11
+PROD000636,SKU00000636,Se Meat,Food,Meat,Despacho Quintero y asociados S.L.,220.99,332.72,José Ojeda Quiroga S.L.,False,2023-09-02,2025-02-17 15:06:59
+PROD000637,SKU00000637,Esta Skincare,Personal Care,Skincare,Porta & Asociados S.Coop.,77.26,161.49,Fábrica Buendía y asociados S.Coop.,True,2023-07-26,2023-12-03 22:13:14
+PROD000638,SKU00000638,O Meat,Food,Meat,Hermanos Hernández S.L.L.,404.47,691.19,Suministros Vazquez & Asociados S.L.,True,2026-05-30,2026-06-30 01:46:53
+PROD000639,SKU00000639,Sangre Skincare,Personal Care,Skincare,Casals & Asociados S.L.,420.72,948.66,Supermercados DAR S.A.U,False,2024-03-04,2025-04-11 12:25:21
+PROD000640,SKU00000640,Consecuencia Cosmetics,Personal Care,Cosmetics,Minería Inteligentes S.C.P,287.21,421.66,Restauración Vizcaíno S.L.,False,2025-12-12,2026-07-19 15:44:53
+PROD000641,SKU00000641,Varias Beverages,Food,Beverages,Promociones del Norte S.A.,451.58,954.78,Requena y Bilbao S.A.,True,2021-11-23,2024-09-06 14:02:28
+PROD000642,SKU00000642,Necesario Beverages,Food,Beverages,Supermercados Española S.Com.,88.09,218.37,Villena y Prat S.L.N.E,True,2024-08-13,2025-03-03 01:06:43
+PROD000643,SKU00000643,Encima Audio,Electronics,Audio,Sacristán y Tovar S.L.,23.25,29.2,Cánovas y Cobos S.Coop.,False,2025-12-21,2026-07-02 17:24:26
+PROD000644,SKU00000644,Joven Audio,Electronics,Audio,Consultoría Garcia S.Coop.,417.39,625.31,Grupo Peiró S.L.N.E,True,2025-02-15,2026-08-21 08:48:26
+PROD000645,SKU00000645,Poco Beverages,Food,Beverages,Promociones PBGP S.Com.,279.07,528.91,Transportes Anaya & Asociados S.A.,False,2022-01-04,2025-06-26 12:54:19
+PROD000646,SKU00000646,Está Cosmetics,Personal Care,Cosmetics,Instalaciones Garriga & Asociados S.L.L.,458.75,535.22,Abilio Carvajal Oller S.A.,False,2026-01-06,2026-06-18 19:03:35
+PROD000647,SKU00000647,Figura Beverages,Food,Beverages,Supermercados Nebot y asociados S.Coop.,76.52,146.53,Desarrollo Vargas S.L.,True,2021-05-19,2024-12-06 08:39:36
+PROD000648,SKU00000648,Movimiento Snacks,Food,Snacks,Logística Borrell S.L.,390.21,862.66,Ponce y Guerrero S.L.N.E,False,2024-10-29,2026-03-31 05:53:46
+PROD000649,SKU00000649,Años Decoration,Home,Decoration,Magdalena Lobato Borrego S.L.N.E,192.76,348.04,Hermanos Casals S.L.,False,2023-11-20,2026-03-09 09:44:06
+PROD000650,SKU00000650,Paciente Bakery,Food,Bakery,Grupo Tamarit S.Coop.,139.16,187.06,Familia Escolano S.L.N.E,False,2021-09-22,2023-05-12 20:22:36
+PROD000651,SKU00000651,Fuera Beverages,Food,Beverages,Supermercados Española S.L.L.,445.01,710.91,Querol & Asociados S.Coop.,True,2023-05-05,2026-09-08 04:25:43
+PROD000652,SKU00000652,Datos Beverages,Food,Beverages,Soluciones Amador S.L.L.,460.58,1087.43,Piña y asociados S.A.,True,2021-03-14,2024-02-03 04:59:53
+PROD000653,SKU00000653,Grupo Children,Clothing,Children,Despacho España y asociados S.L.,156.85,358.85,Inversiones Ramón S.L.,True,2021-11-05,2026-06-15 05:59:27
+PROD000654,SKU00000654,Hospital Audio,Electronics,Audio,Escudero & Asociados S.L.,151.64,326.64,Restauración Cabeza y asociados S.A.,False,2021-07-03,2026-09-24 02:36:31
+PROD000655,SKU00000655,Buen Footwear,Clothing,Footwear,Comercial MF S.A.U,303.28,385.33,Cardona y Leon S.A.,False,2023-10-05,2024-11-08 16:29:14
+PROD000656,SKU00000656,Dado Televisions,Electronics,Televisions,Tecnologías VM S.L.N.E,370.99,807.02,Construcción Hoz & Asociados S.Com.,False,2024-12-15,2026-02-17 14:55:27
+PROD000657,SKU00000657,Gobierno Snacks,Food,Snacks,Despacho del Levante S.Coop.,396.16,490.68,Industrias Roda S.L.N.E,False,2024-06-17,2026-05-10 19:25:25
+PROD000658,SKU00000658,Fue Computers,Electronics,Computers,Hnos Mancebo S.L.,88.52,206.38,Alimentación Barrena S.L.N.E,True,2025-09-21,2026-09-06 21:04:52
+PROD000659,SKU00000659,Decía Bakery,Food,Bakery,Restauración Ortega & Asociados S.Coop.,18.47,22.5,Banco Cuéllar & Asociados S.Com.,False,2025-02-07,2025-09-07 06:44:09
+PROD000660,SKU00000660,Ocasión Accessories,Electronics,Accessories,Inmobiliaria Rosales S.A.T.,185.44,329.47,Noriega y asociados S.L.U.,False,2024-05-13,2024-11-20 00:54:48
+PROD000661,SKU00000661,Incluso Dairy,Food,Dairy,Noguera & Asociados S.Coop.,122.49,221.69,Alcázar & Asociados S.L.,False,2024-11-07,2025-06-07 01:20:01
+PROD000662,SKU00000662,Necesario Televisions,Electronics,Televisions,Familia Durán S.Com.,294.27,477.36,María Belén Pozo Bertrán S.L.,True,2021-01-07,2026-03-13 10:25:48
+PROD000663,SKU00000663,Otros Men,Clothing,Men,Hnos Casal S.Com.,143.96,240.68,Palma y Pombo S.A.,True,2026-07-10,2026-11-13 11:07:18
+PROD000664,SKU00000664,Mientras Haircare,Personal Care,Haircare,Raimundo Ferrando Sales S.A.,428.84,867.96,Hermanos Pallarès S.A.,True,2026-12-06,2026-12-06 01:13:40
+PROD000665,SKU00000665,Ministro Footwear,Clothing,Footwear,Hotel del Sur S.L.N.E,257.61,596.95,Hermanos Ureña S.L.N.E,True,2026-03-21,2026-11-18 19:37:37
+PROD000666,SKU00000666,Los Kitchen,Home,Kitchen,Servicios Españolas S.L.N.E,324.39,636.3,Francisco Ferrer Echevarría S.A.,True,2026-02-26,2026-05-18 04:49:32
+PROD000667,SKU00000667,Momento Accessories,Electronics,Accessories,Hotel Zabala y asociados S.A.,304.96,738.94,Hermanos Santiago S.A.,False,2022-02-03,2022-08-24 02:25:45
+PROD000668,SKU00000668,Militares Cleaning,Home,Cleaning,Rosell y asociados S.C.P,426.09,754.03,Ana Sofía Pardo Villar S.L.,True,2024-08-19,2024-11-07 13:35:06
+PROD000669,SKU00000669,Verdad Decoration,Home,Decoration,Sanchez y Molina S.A.,339.24,767.64,Manufacturas Española S.L.N.E,False,2022-11-29,2023-02-09 22:58:08
+PROD000670,SKU00000670,Cambios Skincare,Personal Care,Skincare,Benavente y Iborra S.A.,5.66,14.15,Mercader & Asociados S.L.,False,2021-03-20,2023-02-19 00:02:34
+PROD000671,SKU00000671,Siguiente Hygiene,Personal Care,Hygiene,Amador y Múñiz S.L.L.,150.64,195.22,Construcción del Sur S.A.U,True,2021-10-28,2022-01-22 14:20:35
+PROD000672,SKU00000672,Pese Children,Clothing,Children,Vizcaíno & Asociados S.L.N.E,321.02,742.52,María Cristina Bustos Salom S.Coop.,False,2023-11-25,2024-02-17 13:24:14
+PROD000673,SKU00000673,Visita Women,Clothing,Women,Hnos Millán S.L.N.E,76.66,167.38,Desarrollo VW S.Com.,True,2021-09-23,2022-03-30 13:08:47
+PROD000674,SKU00000674,Donde Cosmetics,Personal Care,Cosmetics,Comercial CSUG S.Com.,330.94,684.72,Hnos Plana S.Coop.,True,2026-04-30,2026-10-14 17:01:52
+PROD000675,SKU00000675,Segunda Decoration,Home,Decoration,Hnos Villar S.Com.,131.19,225.0,Construcción Españolas S.A.,False,2024-08-23,2025-01-27 07:54:53
+PROD000676,SKU00000676,Costa Snacks,Food,Snacks,Desarrollo Integrales S.Com.,354.62,681.67,Luciana Sales Estevez S.A.U,True,2021-07-29,2026-08-14 00:49:17
+PROD000677,SKU00000677,Momento Women,Clothing,Women,Suministros Vilalta y asociados S.Com.,343.79,691.61,Despacho Soria S.Com.,False,2021-05-17,2021-11-20 22:32:58
+PROD000678,SKU00000678,Calle Children,Clothing,Children,Grupo Barceló S.A.U,423.02,966.54,Hnos Núñez S.A.,True,2023-12-02,2025-02-26 03:39:01
+PROD000679,SKU00000679,Reforma Men,Clothing,Men,Comercializadora Internacionales S.A.,236.45,508.42,Jordana Solsona Muñoz S.L.L.,True,2022-09-15,2025-06-06 01:36:48
+PROD000680,SKU00000680,Blanco Men,Clothing,Men,Soluciones Mulet & Asociados S.A.,112.68,163.55,Hnos Gimenez S.L.N.E,False,2025-10-25,2026-07-12 17:09:53
+PROD000681,SKU00000681,Seguro Decoration,Home,Decoration,Talleres Ibérica S.A.U,187.1,363.07,Peña & Asociados S.Com.,False,2026-06-08,2026-07-21 07:22:20
+PROD000682,SKU00000682,Las Beverages,Food,Beverages,Minería CH S.Com.,28.73,57.64,Arranz & Asociados S.A.D,True,2021-01-21,2024-02-22 05:36:27
+PROD000683,SKU00000683,Tarde Kitchen,Home,Kitchen,Farmaceútica Nicolás & Asociados S.A.,251.24,583.16,Grupo Juárez S.L.N.E,False,2023-06-02,2024-02-27 12:39:22
+PROD000684,SKU00000684,Razón Hygiene,Personal Care,Hygiene,Manufacturas PM S.L.L.,207.73,483.11,Suministros Bas S.A.,True,2021-03-07,2022-05-07 09:37:10
+PROD000685,SKU00000685,Tipo Audio,Electronics,Audio,Perelló y Monreal S.Coop.,172.65,428.64,Banco Ibérica S.L.L.,False,2022-02-11,2023-09-23 04:40:03
+PROD000686,SKU00000686,Cómo Accessories,Electronics,Accessories,Huertas & Asociados S.L.,431.47,601.25,Desarrollo Verdejo y asociados S.A.T.,True,2023-07-03,2026-11-10 13:57:59
+PROD000687,SKU00000687,Supuesto Decoration,Home,Decoration,Distribuciones UTNT S.Coop.,316.25,439.18,Logística Pereira S.Coop.,True,2021-09-10,2025-09-11 07:29:49
+PROD000688,SKU00000688,Paciente Beverages,Food,Beverages,Ainoa Ledesma Quero S.L.,138.22,300.99,Grupo Gimenez S.L.N.E,True,2025-02-10,2026-08-19 20:40:49
+PROD000689,SKU00000689,San Haircare,Personal Care,Haircare,Gil y Maza S.Com.,245.81,536.07,Crespo y Perelló S.C.P,True,2024-11-05,2026-09-06 10:37:21
+PROD000690,SKU00000690,Cierta Televisions,Electronics,Televisions,Instalaciones ALC S.Coop.,317.48,538.0,Rojas y asociados S.Coop.,False,2021-09-21,2022-11-12 08:23:38
+PROD000691,SKU00000691,Suerte Furniture,Home,Furniture,Maximiliano Llano Piñeiro S.A.,20.79,29.51,Joaquín Lara Benitez S.Com.,False,2024-06-24,2026-01-15 21:50:17
+PROD000692,SKU00000692,Oposición Meat,Food,Meat,Inmobiliaria FD S.A.,378.91,707.39,Manufacturas Ibérica S.L.,True,2021-09-14,2024-03-17 00:50:25
+PROD000693,SKU00000693,Doctor Bakery,Food,Bakery,Finanzas Cervera y asociados S.A.,114.68,267.66,Instalaciones Olivares y asociados S.L.N.E,False,2023-02-16,2024-05-31 06:03:17
+PROD000694,SKU00000694,Boca Computers,Electronics,Computers,Hnos Vila S.L.U.,193.01,375.35,Servicios Goñi S.A.T.,True,2025-12-07,2026-09-27 07:15:52
+PROD000695,SKU00000695,Estar Dairy,Food,Dairy,Lorenza Serra Niño S.L.,150.5,232.16,Expósito y asociados S.L.,False,2022-10-15,2024-10-21 00:20:24
+PROD000696,SKU00000696,Personal Kitchen,Home,Kitchen,Reyna Andrés Perera S.A.,172.68,408.71,Inversiones Agustí S.Coop.,False,2024-07-21,2025-06-11 13:53:09
+PROD000697,SKU00000697,Segunda Audio,Electronics,Audio,Soluciones del Noroeste S.L.,474.15,1133.02,Marí y Moreno S.Coop.,False,2026-08-09,2026-10-16 20:50:48
+PROD000698,SKU00000698,Deseo Bakery,Food,Bakery,Despacho Murillo S.Coop.,113.71,281.95,Piquer y Fuente S.L.N.E,True,2025-10-30,2025-11-24 00:25:08
+PROD000699,SKU00000699,Antonio Snacks,Food,Snacks,Tecnologías Españolas S.Com.,253.31,333.42,Feliciana Mayo Buendía S.A.,True,2021-07-17,2026-02-01 14:30:23
+PROD000700,SKU00000700,Frente Decoration,Home,Decoration,Hnos Amor S.A.,386.08,768.77,Restauración KPB S.Coop.,True,2026-09-28,2026-11-20 16:21:58
+PROD000701,SKU00000701,Un Dairy,Food,Dairy,Logística Reig S.Com.,26.02,33.99,Desarrollo VMUU S.A.D,False,2024-02-20,2026-05-05 12:15:44
+PROD000702,SKU00000702,Paz Furniture,Home,Furniture,Federico Menéndez Franco S.Coop.,274.55,491.56,Leoncio Franch Aguilera S.L.U.,True,2022-10-02,2024-01-26 04:35:04
+PROD000703,SKU00000703,Solución Computers,Electronics,Computers,Huerta y Zaragoza S.Com.,151.96,310.49,Édgar Sevillano Ariza S.L.,False,2024-10-16,2025-01-23 08:58:33
+PROD000704,SKU00000704,Fiscal Haircare,Personal Care,Haircare,Ovidio Martorell Portillo S.Coop.,210.58,497.63,Soluciones Ibañez S.A.,True,2023-06-14,2026-03-13 23:46:41
+PROD000705,SKU00000705,Joven Men,Clothing,Men,Español y Bustos S.Com.,392.81,715.68,Grupo Cruz S.C.P,True,2026-04-04,2026-09-18 19:14:45
+PROD000706,SKU00000706,Dicho Women,Clothing,Women,Fábrica VNG S.Com.,180.25,307.0,Logística XNA S.Coop.,True,2026-05-06,2026-11-30 20:04:37
+PROD000707,SKU00000707,Niños Snacks,Food,Snacks,Pujol & Asociados S.Com.,249.18,356.42,Hermanos Carbó S.L.,False,2021-08-16,2025-07-21 02:03:22
+PROD000708,SKU00000708,Puedo Women,Clothing,Women,Amada Serra Bayo S.A.,3.36,6.91,Supermercados Globales S.Coop.,True,2022-03-01,2024-12-11 07:06:58
+PROD000709,SKU00000709,Pueden Cosmetics,Personal Care,Cosmetics,Familia Elorza S.Com.,76.27,96.99,Diéguez y Berenguer S.L.,True,2023-05-18,2024-01-23 16:10:49
+PROD000710,SKU00000710,Problema Meat,Food,Meat,Supermercados Palma S.A.,322.88,570.4,Grupo Salamanca S.L.,False,2021-02-04,2026-11-09 13:20:52
+PROD000711,SKU00000711,Ciento Footwear,Clothing,Footwear,Supermercados Badía & Asociados S.A.,26.94,60.56,Franch y Iborra S.Com.,True,2026-05-27,2026-07-05 22:06:10
+PROD000712,SKU00000712,Sí Children,Clothing,Children,Hnos Anaya S.L.U.,401.19,630.73,Fernandez & Asociados S.A.T.,True,2023-01-12,2023-11-18 16:00:25
+PROD000713,SKU00000713,Médico Dairy,Food,Dairy,Banco Ricart S.Coop.,6.82,9.12,Mora & Asociados S.L.,True,2021-10-28,2023-04-02 14:15:18
+PROD000714,SKU00000714,Imposible Children,Clothing,Children,Carrillo y Guerra S.A.T.,447.47,1091.55,Morales & Asociados S.A.,False,2025-08-11,2026-06-13 20:31:30
+PROD000715,SKU00000715,Por Meat,Food,Meat,Garcia y Segarra S.A.T.,407.85,569.71,Promociones Arranz & Asociados S.L.N.E,False,2026-07-25,2026-09-24 09:47:10
+PROD000716,SKU00000716,Llegado Cleaning,Home,Cleaning,Cristian Duarte Infante S.L.N.E,137.37,229.51,Pont & Asociados S.Com.,False,2024-07-01,2025-10-12 10:00:41
+PROD000717,SKU00000717,Tribunal Kitchen,Home,Kitchen,Borja Naranjo Alemán S.Coop.,58.3,121.84,Roberto Vicente Guerrero S.Coop.,True,2026-05-28,2026-09-28 11:40:01
+PROD000718,SKU00000718,Como Computers,Electronics,Computers,Inversiones MN S.Coop.,209.18,407.38,Grupo Perera S.Coop.,False,2021-02-11,2023-02-03 16:21:12
+PROD000719,SKU00000719,Buen Televisions,Electronics,Televisions,Banco Ibéricos S.L.N.E,390.02,770.42,Mamen Mulet Cañete S.C.P,True,2022-09-20,2023-05-13 14:41:21
+PROD000720,SKU00000720,Cultural Cleaning,Home,Cleaning,Hnos Maldonado S.L.,58.24,99.31,Manufacturas Internacionales S.A.U,True,2026-06-23,2026-11-22 19:33:00
+PROD000721,SKU00000721,Muerto Meat,Food,Meat,Hotel del Mediterráneo S.Coop.,328.18,382.88,Supermercados Aguado S.A.,True,2025-08-03,2025-09-14 00:00:43
+PROD000722,SKU00000722,Perdido Men,Clothing,Men,Comercial Globales S.L.N.E,217.56,463.62,Compañía Durán S.Coop.,False,2025-03-08,2025-05-01 08:36:48
+PROD000723,SKU00000723,Económica Footwear,Clothing,Footwear,Suministros YIKW S.Coop.,76.03,172.26,Instalaciones Sanabria & Asociados S.C.P,True,2022-09-27,2023-09-29 02:16:48
+PROD000724,SKU00000724,Animales Bakery,Food,Bakery,Puig y asociados S.A.,253.77,452.61,Telmo Vazquez Rosselló S.L.,False,2025-02-03,2025-04-06 03:36:20
+PROD000725,SKU00000725,Práctica Computers,Electronics,Computers,Roma y Blanco S.L.,376.21,595.49,Despacho Echevarría y asociados S.Com.,False,2025-02-06,2025-02-21 09:18:18
+PROD000726,SKU00000726,Cabeza Men,Clothing,Men,Terrón y Bello S.Com.,254.45,481.72,Gustavo Cortes Falcó S.A.,False,2023-08-09,2025-07-13 15:32:58
+PROD000727,SKU00000727,Miedo Kitchen,Home,Kitchen,Tur y asociados S.L.N.E,41.26,72.19,Perea y Plana S.Coop.,False,2025-04-05,2026-10-24 07:03:29
+PROD000728,SKU00000728,Ahora Beverages,Food,Beverages,Arias y Casanova S.Com.,224.64,294.34,Finanzas Rubio S.L.N.E,False,2026-06-15,2026-10-07 05:43:07
+PROD000729,SKU00000729,Principales Dairy,Food,Dairy,Fabiola Pedrosa Barco S.L.,202.91,243.16,Huerta y Herrera S.Coop.,True,2023-12-19,2026-02-17 15:34:36
+PROD000730,SKU00000730,Éxito Snacks,Food,Snacks,Grupo Jurado S.Coop.,481.66,968.46,Infraestructuras Huertas S.Coop.,True,2024-01-28,2026-10-04 03:37:19
+PROD000731,SKU00000731,Por Decoration,Home,Decoration,Compañía LTKY S.A.,182.94,223.79,Suministros Iberia S.L.L.,True,2026-08-21,2026-09-21 08:18:22
+PROD000732,SKU00000732,Propio Decoration,Home,Decoration,Mena y Reina S.L.,280.96,558.18,Construcción DPQN S.A.T.,False,2023-02-25,2026-02-03 17:32:43
+PROD000733,SKU00000733,A Footwear,Clothing,Footwear,Transportes Abellán S.A.,58.78,127.85,Zapata y Riera S.L.,True,2024-05-21,2025-09-11 14:48:48
+PROD000734,SKU00000734,Mujer Meat,Food,Meat,Estrada & Asociados S.A.,178.86,358.69,Consultoría Sanjuan S.Coop.,False,2024-08-31,2025-05-23 01:42:22
+PROD000735,SKU00000735,Aún Hygiene,Personal Care,Hygiene,Grupo Feliu S.C.P,351.64,426.12,Saez y Canales S.L.N.E,True,2022-10-23,2023-08-07 09:05:16
+PROD000736,SKU00000736,Casos Kitchen,Home,Kitchen,Restauración OR S.Coop.,411.28,885.23,Amada Cabrero Agustí S.A.,False,2022-06-01,2023-02-03 23:03:00
+PROD000737,SKU00000737,Rey Meat,Food,Meat,Familia Galván S.Coop.,306.2,429.65,Hnos Viña S.L.U.,False,2021-01-23,2026-09-21 02:01:28
+PROD000738,SKU00000738,González Televisions,Electronics,Televisions,Román y asociados S.Com.,412.63,580.69,Miró & Asociados S.L.N.E,False,2023-04-06,2025-04-29 20:38:24
+PROD000739,SKU00000739,Obras Beverages,Food,Beverages,Hermanos Murillo S.L.L.,25.16,50.44,Hnos Querol S.L.,True,2026-08-29,2026-11-14 09:00:39
+PROD000740,SKU00000740,Francisco Cleaning,Home,Cleaning,Inmobiliaria NMXJ S.L.N.E,329.91,805.26,Expósito y Acero S.L.U.,True,2022-03-08,2022-05-26 18:52:16
+PROD000741,SKU00000741,Suelo Furniture,Home,Furniture,Arroyo y asociados S.L.,266.12,323.49,Transportes del Mediterráneo S.L.,False,2023-09-28,2023-10-23 20:01:21
+PROD000742,SKU00000742,Media Cosmetics,Personal Care,Cosmetics,Genoveva Cabrera Plaza S.Com.,462.34,1019.21,Despacho Castellana S.A.,True,2021-09-10,2024-08-27 05:39:44
+PROD000743,SKU00000743,Adelante Haircare,Personal Care,Haircare,Florentino Salmerón Carlos S.Coop.,365.79,484.06,Industrias Ibérica S.A.,False,2021-09-28,2024-04-21 06:09:28
+PROD000744,SKU00000744,Nada Hygiene,Personal Care,Hygiene,Andres y Cueto S.L.N.E,253.05,422.41,Pla y asociados S.A.T.,True,2026-08-12,2026-08-29 08:46:56
+PROD000745,SKU00000745,Necesario Footwear,Clothing,Footwear,Desarrollo GZPR S.A.T.,481.87,1185.48,Manufacturas VML S.L.,False,2023-03-12,2026-01-09 11:46:11
+PROD000746,SKU00000746,Técnica Audio,Electronics,Audio,Hotel Integrales S.A.,207.55,434.82,Consultoría RE S.A.,False,2025-10-12,2026-09-16 09:34:00
+PROD000747,SKU00000747,Sabe Hygiene,Personal Care,Hygiene,Logística Pinto S.Coop.,356.51,860.24,Hermanos Barrio S.Coop.,True,2021-12-27,2026-11-10 17:58:20
+PROD000748,SKU00000748,Principio Audio,Electronics,Audio,Patiño & Asociados S.Coop.,312.84,482.49,Construcción del Mediterráneo S.A.,False,2022-08-13,2025-11-30 22:13:41
+PROD000749,SKU00000749,Todas Audio,Electronics,Audio,Hotel Valero y asociados S.A.,252.94,527.97,Despacho Aramburu y asociados S.Com.,False,2024-12-02,2025-08-04 09:17:30
+PROD000750,SKU00000750,Don Meat,Food,Meat,Evangelina Garriga Uría S.C.P,282.02,546.21,Barral y Mínguez S.A.,False,2026-11-10,2026-11-15 23:50:45
+PROD000751,SKU00000751,D Hygiene,Personal Care,Hygiene,Comercial Iberia S.L.L.,438.98,755.14,Martínez y Cuervo S.L.U.,True,2022-10-17,2026-05-26 10:20:21
+PROD000752,SKU00000752,Van Skincare,Personal Care,Skincare,Sáenz y Olivé S.L.,14.59,19.64,Bello y Álvarez S.L.,True,2025-08-30,2026-06-30 16:43:59
+PROD000753,SKU00000753,Sistemas Accessories,Electronics,Accessories,Servicios Españolas S.A.,375.59,513.53,Hermanos Seco S.L.,False,2023-05-28,2026-05-13 18:47:26
+PROD000754,SKU00000754,Grupos Women,Clothing,Women,Lupe Coca Gallego S.A.T.,420.01,874.59,Alimentación del Levante S.L.,False,2025-11-29,2026-01-21 10:09:39
+PROD000755,SKU00000755,Padres Computers,Electronics,Computers,Restauración Roldán S.L.,180.62,318.07,Comercial Báez S.Com.,True,2025-11-24,2026-01-02 14:13:21
+PROD000756,SKU00000756,Generales Cosmetics,Personal Care,Cosmetics,Familia Villalba S.L.,120.32,265.76,Comas y Quintero S.A.U,False,2025-01-12,2025-05-31 12:35:58
+PROD000757,SKU00000757,Seis Beverages,Food,Beverages,Marciano Duque Perez S.L.,195.0,476.1,Talleres TGXA S.A.,False,2022-01-05,2024-01-23 07:28:55
+PROD000758,SKU00000758,Lucha Skincare,Personal Care,Skincare,Banca Privada del Sur S.C.P,8.46,12.6,Farmaceútica ZHW S.Coop.,False,2022-01-15,2026-03-14 22:46:15
+PROD000759,SKU00000759,Él Accessories,Electronics,Accessories,Servicios Aller S.Com.,378.04,713.71,Bernardo Villena Casanova S.L.,True,2021-11-05,2024-08-11 10:49:48
+PROD000760,SKU00000760,Trabajadores Accessories,Electronics,Accessories,Farmaceútica KAXQ S.A.,225.51,558.74,Distribuciones Española S.Coop.,True,2022-10-07,2026-11-15 03:11:55
+PROD000761,SKU00000761,Mientras Audio,Electronics,Audio,Promociones Duarte y asociados S.L.N.E,368.07,482.59,Grupo Mas S.A.,True,2021-04-19,2022-01-06 21:00:11
+PROD000762,SKU00000762,Trabajadores Decoration,Home,Decoration,Enrique Trujillo Milla S.Coop.,279.19,370.09,Vicens & Asociados S.L.,False,2025-06-02,2026-01-15 21:18:47
+PROD000763,SKU00000763,Sociedad Meat,Food,Meat,Grupo Cifuentes S.Com.,234.23,565.81,Desarrollo Ibérica S.Coop.,True,2026-08-21,2026-08-29 16:28:58
+PROD000764,SKU00000764,Sean Accessories,Electronics,Accessories,Benavente y Jara S.C.P,299.25,656.69,Servicios Sastre S.A.,False,2023-05-12,2023-11-27 14:31:59
+PROD000765,SKU00000765,Cultura Decoration,Home,Decoration,Fábrica Bejarano S.L.,38.29,80.61,Finanzas Perales & Asociados S.Com.,True,2023-03-01,2026-01-14 22:42:18
+PROD000766,SKU00000766,Cuestión Computers,Electronics,Computers,Pinilla y Amo S.L.N.E,393.56,537.27,Comercializadora Integrales S.A.,False,2022-04-22,2024-12-29 21:32:10
+PROD000767,SKU00000767,Dado Meat,Food,Meat,Manufacturas EVOH S.L.,112.16,161.29,Alimentación Cabañas y asociados S.L.U.,False,2021-12-08,2026-08-07 17:20:25
+PROD000768,SKU00000768,Hicieron Children,Clothing,Children,Consultoría BT S.Coop.,148.2,360.56,Claudio Ángel Oller S.L.,False,2022-11-22,2024-07-02 04:26:13
+PROD000769,SKU00000769,Alguna Skincare,Personal Care,Skincare,Comercial QN S.A.,59.13,95.62,Tapia y Castell S.C.P,True,2023-05-27,2025-09-29 18:59:05
+PROD000770,SKU00000770,Régimen Haircare,Personal Care,Haircare,Desarrollo Clavero S.Com.,479.53,993.32,Comercial Pellicer & Asociados S.L.,False,2026-11-04,2026-11-28 22:20:49
+PROD000771,SKU00000771,He Furniture,Home,Furniture,Paulino Solís Vallés S.C.P,194.17,364.91,Viñas y Granados S.Com.,False,2024-07-23,2026-07-04 03:31:16
+PROD000772,SKU00000772,Dado Snacks,Food,Snacks,Bosch & Asociados S.A.,411.41,681.37,Compañía Iberia S.Coop.,False,2021-09-28,2024-05-04 15:46:24
+PROD000773,SKU00000773,Jóvenes Furniture,Home,Furniture,Nuria Alarcón Rodrigo S.L.,149.62,303.66,Tecnologías Valenciano S.Coop.,False,2021-09-20,2024-02-25 02:35:06
+PROD000774,SKU00000774,Ocho Skincare,Personal Care,Skincare,Servicios GV S.L.,474.21,652.5,Ochoa y Hidalgo S.L.U.,True,2026-10-04,2026-11-24 16:36:13
+PROD000775,SKU00000775,Habrá Bakery,Food,Bakery,Hnos Domingo S.L.,335.83,736.92,Farmaceútica Española S.Com.,False,2026-08-17,2026-11-27 13:10:39
+PROD000776,SKU00000776,Tengo Bakery,Food,Bakery,Hnos Valbuena S.Com.,269.8,566.23,Carbajo y asociados S.L.N.E,False,2022-02-19,2026-07-03 23:05:29
+PROD000777,SKU00000777,Allá Bakery,Food,Bakery,Instalaciones ZNA S.L.,13.83,29.29,Gelabert y Mayol S.L.N.E,True,2023-02-15,2026-08-30 01:00:28
+PROD000778,SKU00000778,U Dairy,Food,Dairy,Hnos Torrents S.A.,29.03,64.51,Hnos Moya S.Com.,True,2026-06-21,2026-09-29 02:32:21
+PROD000779,SKU00000779,Ellas Haircare,Personal Care,Haircare,Servicios Pacheco S.A.,455.67,774.78,Téllez y Figueroa S.A.,False,2021-11-29,2021-12-15 00:20:27
+PROD000780,SKU00000780,Europa Cleaning,Home,Cleaning,Transportes II S.A.T.,159.57,267.41,Perelló y Martínez S.Com.,True,2025-05-17,2025-09-13 09:22:28
+PROD000781,SKU00000781,Estaba Skincare,Personal Care,Skincare,Gala Saavedra Cáceres S.A.,321.43,637.97,Adán y Palomar S.L.N.E,True,2022-07-21,2024-11-04 06:00:37
+PROD000782,SKU00000782,Muchos Meat,Food,Meat,Banco Cañellas y asociados S.Com.,464.17,600.3,Angulo & Asociados S.L.,False,2022-09-09,2023-02-27 21:54:51
+PROD000783,SKU00000783,Esos Skincare,Personal Care,Skincare,Soluciones CPL S.Com.,142.2,341.43,Valls y Porcel S.A.,False,2025-01-29,2026-06-29 17:01:34
+PROD000784,SKU00000784,Quien Furniture,Home,Furniture,Minería Vall S.A.,238.05,445.2,Comercial Internacionales S.Com.,True,2021-12-02,2022-02-05 17:13:22
+PROD000785,SKU00000785,Se Decoration,Home,Decoration,Tenorio y Mancebo S.C.P,480.15,645.56,Suministros GL S.A.,False,2026-01-30,2026-11-12 09:21:37
+PROD000786,SKU00000786,Unos Snacks,Food,Snacks,Industrias Romeu & Asociados S.Coop.,437.63,586.8,Farmaceútica ZE S.L.,True,2023-05-24,2026-08-27 01:40:37
+PROD000787,SKU00000787,Están Snacks,Food,Snacks,Arenas y Llanos S.L.U.,299.13,560.92,Suministros Alemán S.Coop.,True,2022-12-14,2023-06-19 03:07:07
+PROD000788,SKU00000788,Ex Women,Clothing,Women,Zapata y Medina S.L.,374.65,887.84,Hotel Internacionales S.Com.,False,2021-10-10,2022-03-17 07:30:26
+PROD000789,SKU00000789,Alto Televisions,Electronics,Televisions,Hermanos Canet S.C.P,453.0,1041.66,Minería Ripoll & Asociados S.Com.,True,2021-07-10,2025-11-10 02:11:32
+PROD000790,SKU00000790,También Audio,Electronics,Audio,Familia Montoya S.A.T.,111.95,254.9,Lino Cabrero Rosa S.A.,True,2021-05-28,2022-12-13 16:23:01
+PROD000791,SKU00000791,Programa Bakery,Food,Bakery,Consultoría Caballero & Asociados S.L.,336.15,644.01,Manufacturas Palomo S.L.,True,2025-03-07,2025-12-14 09:38:44
+PROD000792,SKU00000792,Gracias Cosmetics,Personal Care,Cosmetics,Gárate y asociados S.A.T.,323.05,403.41,Bonet y Camino S.A.,True,2024-01-28,2026-07-30 20:11:46
+PROD000793,SKU00000793,Fue Men,Clothing,Men,Finanzas del Norte S.L.N.E,100.31,193.98,Manufacturas LZK S.L.,False,2026-02-13,2026-03-31 17:47:01
+PROD000794,SKU00000794,Tipo Women,Clothing,Women,Iriarte y Olivera S.L.N.E,336.31,493.24,Eva Carpio Rubio S.A.,False,2021-05-17,2022-06-18 03:50:27
+PROD000795,SKU00000795,Dan Skincare,Personal Care,Skincare,Grupo Lledó S.L.,450.26,710.97,Instalaciones Arroyo S.L.N.E,False,2024-07-25,2026-10-16 15:17:27
+PROD000796,SKU00000796,Peso Children,Clothing,Children,Uría y Vilanova S.L.N.E,347.34,470.9,Supermercados Vergara S.Com.,False,2021-07-08,2023-02-18 21:39:44
+PROD000797,SKU00000797,Parecía Footwear,Clothing,Footwear,Fábrica Espejo & Asociados S.A.,85.98,135.23,Alimentación del Norte S.Coop.,True,2024-04-27,2026-01-09 16:43:56
+PROD000798,SKU00000798,Ministro Decoration,Home,Decoration,Instalaciones Integrales S.Coop.,420.37,559.64,Hotel Arroyo S.Coop.,False,2025-06-20,2026-01-07 01:01:37
+PROD000799,SKU00000799,Bastante Cleaning,Home,Cleaning,Inmobiliaria Cañas S.C.P,223.79,491.43,Grupo Gallo S.Coop.,False,2023-06-26,2023-08-25 17:24:21
+PROD000800,SKU00000800,Político Skincare,Personal Care,Skincare,Morata & Asociados S.L.N.E,89.53,176.28,Desarrollo Real y asociados S.Com.,False,2021-01-05,2026-07-13 06:30:50
+PROD000801,SKU00000801,Encontrar Audio,Electronics,Audio,Hermanos Gimenez S.L.,133.09,312.3,Farmaceútica Jaén & Asociados S.Coop.,True,2021-06-27,2026-10-23 18:36:37
+PROD000802,SKU00000802,Carta Dairy,Food,Dairy,Jiménez y Fábregas S.L.L.,425.09,851.33,Logística Integrales S.A.D,False,2025-12-18,2026-01-28 08:07:05
+PROD000803,SKU00000803,Medio Haircare,Personal Care,Haircare,Jesús Roura Pedrosa S.A.,453.34,858.92,Ciro Valcárcel Escudero S.Coop.,False,2026-05-11,2026-10-11 13:59:10
+PROD000804,SKU00000804,Experiencia Accessories,Electronics,Accessories,Luisina Escribano Luján S.A.,197.46,464.71,Farmaceútica Prado S.L.,False,2022-07-02,2024-02-08 18:24:59
+PROD000805,SKU00000805,Algunos Televisions,Electronics,Televisions,Suministros XH S.Com.,251.56,320.05,Alimentación Cabo S.Com.,False,2022-08-07,2023-03-10 18:52:28
+PROD000806,SKU00000806,Hija Skincare,Personal Care,Skincare,Familia Catalán S.C.P,332.01,761.89,Inmobiliaria WF S.L.,True,2021-03-06,2022-02-10 20:50:32
+PROD000807,SKU00000807,Cuya Haircare,Personal Care,Haircare,Blázquez & Asociados S.A.,224.22,312.08,Olalla Cárdenas Meléndez S.Com.,True,2021-01-30,2021-12-26 09:12:23
+PROD000808,SKU00000808,Vez Decoration,Home,Decoration,Consultoría Almazán & Asociados S.A.,22.13,48.2,Construcción Vidal y asociados S.A.,True,2022-04-26,2024-05-22 11:42:23
+PROD000809,SKU00000809,Lado Meat,Food,Meat,Pol y Colom S.Com.,185.98,224.63,Hotel Planas & Asociados S.Coop.,True,2022-11-28,2023-01-04 06:49:02
+PROD000810,SKU00000810,Contra Hygiene,Personal Care,Hygiene,Minería Benito y asociados S.A.,195.27,466.53,Banco HWRJ S.Com.,True,2021-12-09,2023-11-06 13:36:28
+PROD000811,SKU00000811,Llegar Meat,Food,Meat,Minería Calleja y asociados S.L.N.E,53.41,131.25,Lara & Asociados S.L.,False,2026-09-05,2026-11-10 17:12:01
+PROD000812,SKU00000812,Mil Women,Clothing,Women,Restauración Salom S.L.,189.58,314.89,Ofelia Bautista Carbajo S.Coop.,True,2022-04-07,2023-07-06 10:28:29
+PROD000813,SKU00000813,Tres Hygiene,Personal Care,Hygiene,Castell & Asociados S.L.,189.41,449.81,Montaña y asociados S.Com.,False,2023-05-16,2023-12-26 17:36:26
+PROD000814,SKU00000814,Francisco Children,Clothing,Children,Chacón & Asociados S.Com.,244.46,440.24,Bárbara Ugarte Grau S.Com.,True,2026-11-25,2026-12-05 01:08:24
+PROD000815,SKU00000815,Servicios Haircare,Personal Care,Haircare,Compañía Ibéricos S.Com.,221.07,322.87,Banca Privada del Levante S.Coop.,False,2025-12-10,2026-09-13 15:32:49
+PROD000816,SKU00000816,Nos Audio,Electronics,Audio,Paniagua & Asociados S.Com.,95.08,155.84,Soluciones Herrera S.A.T.,True,2022-02-20,2023-01-28 05:51:01
+PROD000817,SKU00000817,Ideas Televisions,Electronics,Televisions,Consultoría Clemente S.Com.,405.96,861.59,Hnos Peral S.A.,False,2022-11-29,2023-02-23 18:49:22
+PROD000818,SKU00000818,Vida Cleaning,Home,Cleaning,Pilar Cruz Andrés S.A.,106.93,146.25,Compañía Hierro S.A.,False,2021-11-26,2026-11-06 23:46:01
+PROD000819,SKU00000819,Casi Bakery,Food,Bakery,Tecnologías Chaves S.L.,23.49,45.2,Tecnologías Reina y asociados S.Com.,True,2025-11-04,2026-09-23 12:01:37
+PROD000820,SKU00000820,Con Computers,Electronics,Computers,Consultoría Costa & Asociados S.L.N.E,445.62,600.82,Grupo Vaquero S.A.,True,2026-06-27,2026-11-09 00:05:09
+PROD000821,SKU00000821,Ve Women,Clothing,Women,Casandra Jordá Valls S.Com.,259.29,440.11,Suministros Iberia S.C.P,True,2024-05-16,2026-03-05 01:43:36
+PROD000822,SKU00000822,Saber Men,Clothing,Men,Fábrica Pérez S.Coop.,109.86,216.29,Servicios Iberia S.L.L.,False,2021-10-13,2026-03-21 05:56:10
+PROD000823,SKU00000823,Democracia Kitchen,Home,Kitchen,Albina Millán Quirós S.L.L.,111.24,189.61,Comercial Pera S.L.,True,2025-10-04,2025-12-02 23:17:04
+PROD000824,SKU00000824,Estaba Haircare,Personal Care,Haircare,Comercializadora FSB S.C.P,312.36,574.61,Comercializadora FN S.Com.,True,2022-08-29,2024-12-14 14:39:40
+PROD000825,SKU00000825,Tomar Footwear,Clothing,Footwear,Grupo Leon S.A.,299.07,371.73,Hnos Arroyo S.A.,False,2025-09-11,2026-02-14 16:26:37
+PROD000826,SKU00000826,Se Kitchen,Home,Kitchen,Lumbreras y asociados S.Coop.,56.07,79.8,Portillo y asociados S.L.N.E,False,2021-10-17,2024-06-01 19:14:46
+PROD000827,SKU00000827,Buena Computers,Electronics,Computers,Vara y Cabrero S.Coop.,90.36,213.9,Banca Privada Piña S.Coop.,True,2026-09-28,2026-10-07 10:54:41
+PROD000828,SKU00000828,Poder Skincare,Personal Care,Skincare,Talleres Bermúdez S.L.N.E,48.41,98.77,Hotel PI S.L.,True,2021-04-27,2023-10-15 08:52:09
+PROD000829,SKU00000829,Varias Cleaning,Home,Cleaning,Salvà & Asociados S.Com.,186.45,225.35,Rosa & Asociados S.L.N.E,False,2022-05-16,2026-08-21 11:29:30
+PROD000830,SKU00000830,Centro Televisions,Electronics,Televisions,Comercializadora Globales S.Coop.,395.2,657.88,Cleto Alcolea Clavero S.L.,True,2026-10-23,2026-11-10 19:37:35
+PROD000831,SKU00000831,Dicen Kitchen,Home,Kitchen,Transportes XI S.Com.,128.75,281.18,Inmobiliaria SEJO S.C.P,True,2023-08-20,2025-12-16 22:42:37
+PROD000832,SKU00000832,Mayo Footwear,Clothing,Footwear,Florentina Checa Casals S.L.N.E,130.39,150.91,Aníbal Parra Madrid S.Com.,True,2025-01-10,2025-07-27 20:40:34
+PROD000833,SKU00000833,Julio Skincare,Personal Care,Skincare,Vila y asociados S.Com.,260.84,432.03,Velasco y Sandoval S.C.P,True,2026-04-10,2026-05-30 02:13:12
+PROD000834,SKU00000834,Ayuda Footwear,Clothing,Footwear,Grupo Aguiló S.A.,182.41,247.89,Instalaciones IUD S.Com.,False,2026-10-22,2026-10-26 03:26:28
+PROD000835,SKU00000835,Sido Footwear,Clothing,Footwear,Solano y asociados S.L.,283.21,559.63,César Boada Escribano S.L.,False,2024-12-07,2026-05-10 17:52:14
+PROD000836,SKU00000836,Noche Televisions,Electronics,Televisions,Mulet y Barón S.Com.,276.95,526.96,Ibán Tamayo Carbó S.C.P,True,2024-05-18,2026-03-21 19:40:30
+PROD000837,SKU00000837,Medio Footwear,Clothing,Footwear,Esteban García Montero S.Coop.,128.38,200.78,Barrios y Pardo S.L.,False,2021-04-29,2025-12-17 12:12:06
+PROD000838,SKU00000838,Yo Kitchen,Home,Kitchen,Banca Privada del Noroeste S.C.P,427.79,872.71,Compañía Cifuentes S.A.,True,2025-01-10,2025-06-24 18:27:09
+PROD000839,SKU00000839,Largo Kitchen,Home,Kitchen,Salomé Rivas Zamorano S.A.T.,51.94,95.38,Farmaceútica Balaguer & Asociados S.L.N.E,False,2024-06-12,2024-10-16 22:20:11
+PROD000840,SKU00000840,Rafael Skincare,Personal Care,Skincare,Distribuciones Fiol y asociados S.L.N.E,82.05,201.2,Aitana Cuevas Rueda S.Com.,True,2024-08-24,2026-02-06 07:23:52
+PROD000841,SKU00000841,Última Bakery,Food,Bakery,Grupo Bermejo S.L.,236.89,464.38,Logística Moliner S.A.,True,2026-11-23,2026-12-06 20:14:01
+PROD000842,SKU00000842,Política Meat,Food,Meat,Rosaura Moliner Carballo S.L.,112.44,141.46,Jódar y Viñas S.L.,True,2024-11-26,2026-11-21 07:39:19
+PROD000843,SKU00000843,Adelante Cleaning,Home,Cleaning,Supermercados Cabanillas S.A.,307.75,570.37,Soluciones Iberia S.Coop.,True,2024-10-31,2026-11-02 16:49:44
+PROD000844,SKU00000844,Ejemplo Televisions,Electronics,Televisions,Alimentación del Levante S.L.L.,220.61,313.77,Hermanos Melero S.Coop.,False,2022-11-03,2024-04-26 17:34:12
+PROD000845,SKU00000845,Partes Computers,Electronics,Computers,Severiano Reguera Ortiz S.Com.,392.41,721.74,Zabala y Narváez S.A.,True,2022-01-23,2026-04-22 17:52:47
+PROD000846,SKU00000846,Media Haircare,Personal Care,Haircare,Elorza & Asociados S.Coop.,337.66,552.29,López y Ruiz S.L.,True,2022-07-01,2026-05-26 12:21:52
+PROD000847,SKU00000847,Día Computers,Electronics,Computers,Compañía AWFM S.L.,498.41,1097.78,Supermercados EBPV S.A.T.,False,2026-04-12,2026-05-20 12:50:40
+PROD000848,SKU00000848,Niños Cleaning,Home,Cleaning,Finanzas XSP S.Coop.,293.87,543.35,Aguilera y Perera S.L.,True,2024-11-13,2026-01-15 10:20:38
+PROD000849,SKU00000849,Hora Snacks,Food,Snacks,Inversiones Ribera & Asociados S.A.,143.68,326.18,Antúnez y Alcántara S.A.,False,2025-04-26,2025-12-02 06:46:10
+PROD000850,SKU00000850,Prueba Children,Clothing,Children,Naranjo & Asociados S.L.N.E,114.7,281.03,Herranz y Posada S.A.,False,2024-03-09,2026-05-24 04:21:07
+PROD000851,SKU00000851,París Furniture,Home,Furniture,Hnos Castells S.L.N.E,132.03,224.4,Durán y Quintana S.L.N.E,True,2026-06-26,2026-09-10 08:59:36
+PROD000852,SKU00000852,Datos Skincare,Personal Care,Skincare,Construcción Globales S.Coop.,252.58,406.39,Juan y Cuenca S.L.N.E,True,2025-05-27,2025-09-27 01:36:13
+PROD000853,SKU00000853,Sido Hygiene,Personal Care,Hygiene,Hnos Alberdi S.L.,438.3,985.19,Banca Privada Bermúdez S.Coop.,False,2022-09-26,2023-02-17 20:46:37
+PROD000854,SKU00000854,Bueno Cleaning,Home,Cleaning,Estévez & Asociados S.L.,282.46,618.43,Inversiones Ibérica S.Coop.,False,2021-03-20,2022-04-29 14:21:55
+PROD000855,SKU00000855,Atrás Cleaning,Home,Cleaning,Juliá y Aznar S.C.P,448.47,1037.64,Banca Privada Calderón S.A.,False,2023-02-01,2026-03-05 06:53:49
+PROD000856,SKU00000856,Hacer Meat,Food,Meat,Instalaciones Juárez S.L.N.E,35.64,71.47,Comercializadora RVK S.A.,True,2026-01-26,2026-03-14 15:30:02
+PROD000857,SKU00000857,Vida Accessories,Electronics,Accessories,Eufemia Benito Gallo S.L.,207.39,337.36,Mir y Sanmartín S.L.L.,True,2021-03-10,2024-09-15 11:04:23
+PROD000858,SKU00000858,Las Women,Clothing,Women,Banco Carpio S.L.N.E,145.07,244.96,Tomé & Asociados S.A.,False,2022-07-13,2025-01-26 04:47:10
+PROD000859,SKU00000859,Cuatro Snacks,Food,Snacks,Familia Villaverde S.Coop.,465.84,835.41,Fábrica Patiño S.A.,False,2023-03-02,2023-09-06 21:20:18
+PROD000860,SKU00000860,Éste Accessories,Electronics,Accessories,Hotel Blanco S.L.,93.03,200.69,Inmobiliaria Llanos S.Coop.,True,2022-11-06,2022-12-21 19:45:03
+PROD000861,SKU00000861,Artículo Kitchen,Home,Kitchen,Talleres Valcárcel y asociados S.Coop.,118.96,175.68,Ferrando y Ibáñez S.A.,False,2021-10-13,2024-09-29 22:01:25
+PROD000862,SKU00000862,Podría Audio,Electronics,Audio,Calderon y Mesa S.A.,102.98,153.14,Transportes del Noroeste S.L.N.E,False,2026-11-05,2026-12-09 19:49:37
+PROD000863,SKU00000863,Encontrar Computers,Electronics,Computers,Campos y asociados S.Com.,61.7,77.49,Pereira & Asociados S.Coop.,False,2024-08-09,2025-10-05 00:44:16
+PROD000864,SKU00000864,Carlos Skincare,Personal Care,Skincare,Marin y Ortuño S.Com.,382.59,719.65,Farmaceútica WJM S.A.T.,True,2021-04-15,2025-08-20 17:31:38
+PROD000865,SKU00000865,Todas Decoration,Home,Decoration,Carvajal & Asociados S.Com.,311.09,564.52,Hermanos García S.Coop.,False,2024-02-29,2025-09-28 19:50:01
+PROD000866,SKU00000866,Fuentes Kitchen,Home,Kitchen,Restauración FBF S.C.P,492.23,1174.76,Soluciones NQQK S.L.,False,2023-09-27,2024-09-22 09:46:25
+PROD000867,SKU00000867,Da Kitchen,Home,Kitchen,Carreras y Casanova S.Coop.,375.58,496.94,Piñol & Asociados S.Coop.,False,2025-03-30,2025-05-05 08:15:47
+PROD000868,SKU00000868,Línea Furniture,Home,Furniture,Hnos Luís S.A.,252.23,424.13,Arco y Álamo S.A.,True,2023-06-05,2023-07-02 16:59:07
+PROD000869,SKU00000869,Ese Furniture,Home,Furniture,Claudio Ribes Mascaró S.C.P,349.73,619.41,Páez & Asociados S.Coop.,True,2026-06-27,2026-06-30 03:50:03
+PROD000870,SKU00000870,Única Bakery,Food,Bakery,Hnos Martín S.L.,190.96,245.58,Ana Carrión Pereira S.L.N.E,False,2023-08-31,2025-10-06 02:53:30
+PROD000871,SKU00000871,Proceso Hygiene,Personal Care,Hygiene,Familia Chamorro S.A.,95.2,143.26,Ruano & Asociados S.A.,False,2021-11-16,2022-02-14 23:53:07
+PROD000872,SKU00000872,Encontrar Decoration,Home,Decoration,Familia Jover S.L.N.E,184.23,335.91,Familia Asensio S.L.N.E,True,2022-08-17,2025-10-06 01:39:05
+PROD000873,SKU00000873,Orden Decoration,Home,Decoration,Lerma y Domínguez S.L.N.E,183.81,310.79,Dimas Cases Montaña S.L.L.,False,2021-08-22,2023-11-19 08:55:13
+PROD000874,SKU00000874,Operación Audio,Electronics,Audio,Salvador y Carvajal S.Coop.,489.68,1016.63,Tecnologías del Sur S.L.N.E,True,2025-12-20,2026-11-29 18:52:51
+PROD000875,SKU00000875,Comunidad Women,Clothing,Women,Compañía Integrales S.L.,278.56,642.36,Minería RMHS S.L.,True,2023-09-28,2026-11-06 08:36:23
+PROD000876,SKU00000876,Nos Audio,Electronics,Audio,Alimentación Ibérica S.Coop.,237.55,276.31,Expósito y Torrent S.A.,False,2021-08-22,2025-11-05 16:28:40
+PROD000877,SKU00000877,Conocer Kitchen,Home,Kitchen,Mesa y asociados S.L.,497.79,1143.26,Desarrollo VU S.Coop.,False,2022-10-11,2026-03-28 11:56:55
+PROD000878,SKU00000878,Parece Decoration,Home,Decoration,Expósito y Bayona S.C.P,126.99,293.22,Inversiones Calatayud S.A.,True,2026-04-12,2026-10-28 09:49:54
+PROD000879,SKU00000879,Gente Furniture,Home,Furniture,Hnos Exposito S.C.P,345.89,425.81,Gisela Santamaría Ortiz S.C.P,False,2021-11-29,2022-11-06 09:02:46
+PROD000880,SKU00000880,Dios Furniture,Home,Furniture,Garay y Contreras S.Com.,226.03,362.05,Verdejo y Múgica S.A.,False,2025-09-06,2025-11-10 07:07:05
+PROD000881,SKU00000881,Mundo Children,Clothing,Children,Hnos Rocamora S.A.,173.38,295.76,Servicios Iberia S.Coop.,False,2023-04-27,2024-11-21 10:25:22
+PROD000882,SKU00000882,Control Haircare,Personal Care,Haircare,Canales y Ayllón S.L.,289.27,586.44,Hotel CB S.C.P,True,2025-07-04,2026-10-18 19:39:14
+PROD000883,SKU00000883,Estado Children,Clothing,Children,Hotel Quiroga y asociados S.Com.,163.89,301.41,Inmobiliaria del Sur S.A.D,False,2021-07-24,2026-02-01 06:37:02
+PROD000884,SKU00000884,Resulta Beverages,Food,Beverages,Instalaciones Acero & Asociados S.A.,307.6,546.32,Mamen Mayoral Gómez S.A.,True,2022-09-25,2024-03-18 00:42:06
+PROD000885,SKU00000885,Partido Accessories,Electronics,Accessories,Manufacturas Sarabia S.A.,212.06,419.16,Hnos Roman S.Com.,False,2026-10-19,2026-10-25 17:50:27
+PROD000886,SKU00000886,Fiscal Dairy,Food,Dairy,Distribuciones NASY S.A.,82.68,120.56,Tecnologías Españolas S.A.,False,2022-07-06,2024-10-02 16:45:13
+PROD000887,SKU00000887,Ve Children,Clothing,Children,Hotel Zapata & Asociados S.L.,303.48,511.02,Construcción PRZ S.Com.,False,2021-02-24,2025-12-22 10:28:23
+PROD000888,SKU00000888,Análisis Footwear,Clothing,Footwear,José Luis Pastor Segarra S.A.,208.17,291.07,Mascaró y asociados S.L.N.E,True,2025-08-23,2026-03-10 21:09:22
+PROD000889,SKU00000889,Mayor Audio,Electronics,Audio,Banca Privada Coloma y asociados S.L.L.,331.69,802.55,Minería Valenciano S.A.,True,2026-08-25,2026-11-27 01:15:25
+PROD000890,SKU00000890,Viaje Audio,Electronics,Audio,Palomares y Fábregas S.L.,199.73,255.45,Restauración Españolas S.L.N.E,False,2025-11-30,2026-09-13 18:44:11
+PROD000891,SKU00000891,Distintas Skincare,Personal Care,Skincare,Sarita Águila Díez S.C.P,15.13,25.51,Muñoz y asociados S.Coop.,True,2026-05-02,2026-11-29 14:59:20
+PROD000892,SKU00000892,Juan Meat,Food,Meat,Hermanos Casado S.Com.,309.81,391.54,Claudia Oliver Maldonado S.A.,False,2023-05-09,2024-08-31 12:24:30
+PROD000893,SKU00000893,Suficiente Women,Clothing,Women,Talleres Conesa S.Coop.,125.2,192.01,Distribuciones Mateos y asociados S.C.P,True,2021-01-26,2025-04-25 02:41:40
+PROD000894,SKU00000894,Bueno Audio,Electronics,Audio,Grupo Luna S.L.L.,16.23,33.2,Comercial PWI S.A.,False,2023-07-05,2023-07-29 05:19:36
+PROD000895,SKU00000895,Ellas Cleaning,Home,Cleaning,Despacho Boix y asociados S.A.,487.54,916.47,Suministros Española S.C.P,False,2023-02-21,2023-09-22 22:31:42
+PROD000896,SKU00000896,Instituto Cosmetics,Personal Care,Cosmetics,Ibarra y asociados S.Com.,69.29,168.41,Infraestructuras FJW S.L.N.E,True,2021-04-10,2025-04-19 02:41:28
+PROD000897,SKU00000897,I Cosmetics,Personal Care,Cosmetics,Infraestructuras Globales S.Com.,316.26,635.18,Inversiones Inteligentes S.A.,False,2025-12-02,2026-01-25 01:13:03
+PROD000898,SKU00000898,Estudios Hygiene,Personal Care,Hygiene,Restauración Rueda S.A.,454.64,818.46,Joaquina Millán Vara S.L.N.E,True,2025-10-27,2026-10-20 04:32:26
+PROD000899,SKU00000899,Dios Beverages,Food,Beverages,Soler y Rivero S.L.N.E,155.32,265.05,Amaro Amor Robledo S.A.,True,2024-01-16,2026-01-12 14:25:48
+PROD000900,SKU00000900,Fuego Men,Clothing,Men,Promociones Globales S.Coop.,2.05,4.61,Comercial Pozo & Asociados S.Com.,True,2022-03-13,2024-10-07 11:49:53
+PROD000901,SKU00000901,Llamado Children,Clothing,Children,Primitiva Ballester Blazquez S.A.,235.66,273.66,Manufacturas FPZR S.A.,False,2021-01-19,2024-12-26 21:27:07
+PROD000902,SKU00000902,Pública Decoration,Home,Decoration,Grupo Villalonga S.A.,6.55,11.34,Elías Godoy Cortes S.Com.,False,2025-12-22,2026-09-09 21:59:05
+PROD000903,SKU00000903,Estilo Haircare,Personal Care,Haircare,Hnos Font S.A.,398.79,753.75,Grupo Carrillo S.Coop.,True,2023-08-24,2026-09-14 03:33:30
+PROD000904,SKU00000904,Forma Cleaning,Home,Cleaning,Amador Vega Salcedo S.Com.,198.59,272.15,Inversiones ZJM S.L.L.,False,2023-02-08,2023-12-22 08:37:10
+PROD000905,SKU00000905,Única Kitchen,Home,Kitchen,Rosa María Casal Rosell S.A.,132.96,228.69,Grupo Cifuentes S.L.L.,True,2023-03-20,2026-09-16 10:41:29
+PROD000906,SKU00000906,Pueden Hygiene,Personal Care,Hygiene,Tecnologías del Sur S.C.P,143.77,309.53,Transportes IUK S.A.,False,2026-08-05,2026-09-20 17:39:32
+PROD000907,SKU00000907,Política Kitchen,Home,Kitchen,Hermanos Sebastián S.A.,427.03,596.24,Alba y Mateo S.A.,False,2024-07-19,2026-05-09 22:55:14
+PROD000908,SKU00000908,Opinión Beverages,Food,Beverages,Aristides Pacheco Chaparro S.Coop.,309.63,469.83,Leonel Agullo Cuadrado S.Com.,False,2026-07-14,2026-11-18 14:44:02
+PROD000909,SKU00000909,Últimos Accessories,Electronics,Accessories,Vilalta y Barros S.A.,11.66,14.19,Minería Nicolau S.Coop.,True,2025-04-13,2025-09-23 17:13:35
+PROD000910,SKU00000910,Película Computers,Electronics,Computers,Servicios Bayo y asociados S.Com.,142.49,187.92,Eloísa Escribano Vendrell S.L.,False,2022-03-12,2024-07-23 18:32:42
+PROD000911,SKU00000911,Esto Bakery,Food,Bakery,Oliveras y asociados S.A.,46.92,54.89,Grupo Guardiola S.A.,True,2025-06-21,2026-01-08 08:19:23
+PROD000912,SKU00000912,Constitución Footwear,Clothing,Footwear,Moisés Guardiola Guzmán S.A.,157.17,350.38,Restauración Rivera S.L.N.E,False,2021-11-27,2026-02-25 16:29:26
+PROD000913,SKU00000913,Modo Furniture,Home,Furniture,Banco DNFR S.L.N.E,166.46,380.99,Campos y asociados S.Com.,True,2021-07-12,2026-09-25 02:50:28
+PROD000914,SKU00000914,Habría Meat,Food,Meat,Finanzas Integrales S.Coop.,388.28,483.94,Hotel Fortuny & Asociados S.Com.,False,2026-06-04,2026-09-23 10:00:25
+PROD000915,SKU00000915,Siempre Audio,Electronics,Audio,Familia Frutos S.A.,448.06,666.54,Alimentación Palomares S.L.,False,2025-07-01,2025-11-27 08:39:13
+PROD000916,SKU00000916,Empresa Dairy,Food,Dairy,Transportes Falcón S.L.L.,487.35,1030.66,Angelita Ortuño Palacios S.Coop.,False,2025-11-01,2025-12-26 21:31:37
+PROD000917,SKU00000917,Informe Kitchen,Home,Kitchen,Supermercados GTD S.A.,369.33,441.44,Construcción Carranza y asociados S.A.T.,False,2025-10-02,2026-01-17 02:08:56
+PROD000918,SKU00000918,Español Snacks,Food,Snacks,Grupo Manjón S.L.N.E,333.67,477.62,Restauración Pallarès & Asociados S.L.N.E,False,2026-02-12,2026-09-09 22:10:46
+PROD000919,SKU00000919,Otro Children,Clothing,Children,Inversiones del Mediterráneo S.Coop.,80.99,172.76,Tecnologías HBV S.A.D,True,2022-05-06,2024-10-16 23:58:53
+PROD000920,SKU00000920,Situación Footwear,Clothing,Footwear,Barrios & Asociados S.Coop.,319.98,453.82,Hermanos Bejarano S.L.N.E,True,2021-07-04,2022-09-09 18:06:46
+PROD000921,SKU00000921,Única Computers,Electronics,Computers,Tecnologías OC S.A.,119.51,207.48,Minería del Noroeste S.Coop.,True,2026-02-02,2026-11-16 02:40:35
+PROD000922,SKU00000922,Dan Accessories,Electronics,Accessories,Familia Ferrández S.Coop.,293.18,493.82,Alfaro y Toledo S.A.,True,2022-12-09,2023-01-11 07:27:45
+PROD000923,SKU00000923,Primeros Dairy,Food,Dairy,Cervera y Carlos S.Com.,291.38,606.8,Ortiz & Asociados S.Com.,True,2024-03-18,2024-09-28 13:11:18
+PROD000924,SKU00000924,Mano Men,Clothing,Men,Alimentación VN S.L.L.,125.86,229.68,Familia Iborra S.L.L.,False,2021-06-29,2023-07-08 23:15:29
+PROD000925,SKU00000925,Quien Dairy,Food,Dairy,Geraldo Lumbreras Arranz S.Com.,179.05,243.11,Instalaciones Globales S.Coop.,True,2021-08-27,2022-02-19 00:28:20
+PROD000926,SKU00000926,Primera Televisions,Electronics,Televisions,Comercializadora WKK S.L.L.,117.87,291.76,Supermercados Inteligentes S.L.N.E,False,2025-01-27,2026-06-21 18:13:56
+PROD000927,SKU00000927,Recuerdo Kitchen,Home,Kitchen,Inmobiliaria Internacionales S.L.,12.63,20.97,Comercial UKG S.C.P,True,2025-09-10,2026-04-25 08:00:51
+PROD000928,SKU00000928,Nacional Men,Clothing,Men,Inversiones Ibérica S.A.,243.68,424.16,Banco Gutierrez S.L.,False,2022-09-25,2026-08-11 19:39:33
+PROD000929,SKU00000929,Bueno Cosmetics,Personal Care,Cosmetics,Banca Privada ROE S.Com.,96.51,135.3,Comercial STA S.Com.,False,2026-07-13,2026-12-08 09:23:33
+PROD000930,SKU00000930,Proceso Footwear,Clothing,Footwear,Restauración Iberia S.L.,139.11,316.1,Hermanos Angulo S.Coop.,True,2024-10-11,2024-12-18 23:55:54
+PROD000931,SKU00000931,Hermano Snacks,Food,Snacks,Jáuregui & Asociados S.L.,79.2,122.69,Roura y asociados S.L.,False,2023-12-17,2024-01-26 09:03:20
+PROD000932,SKU00000932,Sol Hygiene,Personal Care,Hygiene,Madrigal y Silva S.Com.,228.13,501.31,Distribuciones Piquer y asociados S.L.,False,2021-06-27,2022-06-01 07:18:11
+PROD000933,SKU00000933,Precios Computers,Electronics,Computers,Hermanos Lledó S.A.,310.63,509.9,Instalaciones Internacionales S.Coop.,True,2023-01-11,2023-08-03 20:34:15
+PROD000934,SKU00000934,Don Men,Clothing,Men,Leiva y asociados S.L.,329.83,619.29,Familia Melero S.Coop.,False,2021-04-30,2026-07-25 10:31:47
+PROD000935,SKU00000935,Dolor Televisions,Electronics,Televisions,Supermercados Sevillano S.A.,383.34,520.61,Hnos Arco S.L.N.E,False,2023-09-25,2024-11-08 21:55:43
+PROD000936,SKU00000936,Señora Footwear,Clothing,Footwear,Soluciones Castellana S.Coop.,321.17,417.24,Inmobiliaria CXWN S.L.,True,2025-01-31,2026-06-10 08:23:34
+PROD000937,SKU00000937,Sociales Bakery,Food,Bakery,Hotel Díaz S.A.,90.96,108.44,Grupo Carbó S.L.,True,2023-03-18,2026-11-27 00:43:57
+PROD000938,SKU00000938,Contenido Kitchen,Home,Kitchen,Cruz Molins Arnaiz S.Coop.,51.18,98.31,Comercial Integrales S.L.N.E,False,2022-07-27,2026-11-17 07:43:15
+PROD000939,SKU00000939,Señaló Decoration,Home,Decoration,Arribas & Asociados S.Com.,26.44,38.28,Supermercados AM S.Com.,True,2021-02-20,2026-11-28 16:15:43
+PROD000940,SKU00000940,Cada Bakery,Food,Bakery,Luna y Clemente S.A.,328.56,789.64,Naranjo y asociados S.L.N.E,True,2024-02-28,2025-12-05 04:28:24
+PROD000941,SKU00000941,Piel Furniture,Home,Furniture,Banca Privada Cueto y asociados S.A.,181.74,391.41,Banca Privada Camino S.Coop.,False,2024-03-10,2026-03-11 04:24:35
+PROD000942,SKU00000942,Conocimiento Men,Clothing,Men,Garrido y asociados S.L.L.,412.17,621.9,Grupo Piquer S.L.,True,2023-08-31,2025-11-01 11:51:37
+PROD000943,SKU00000943,Paciente Meat,Food,Meat,Hotel ADCV S.L.,40.81,58.83,Hnos Zamorano S.Coop.,True,2026-07-11,2026-07-26 05:34:48
+PROD000944,SKU00000944,Nuestro Bakery,Food,Bakery,Industrias Mulet & Asociados S.L.,266.77,375.02,Gual y asociados S.Com.,True,2023-09-12,2024-11-03 03:51:33
+PROD000945,SKU00000945,Existe Haircare,Personal Care,Haircare,Paredes y Bernal S.Com.,280.09,533.15,Promociones ZLOL S.L.L.,True,2021-12-25,2024-01-12 21:43:40
+PROD000946,SKU00000946,Obra Hygiene,Personal Care,Hygiene,Cervera y Juliá S.L.,337.9,709.06,Mir & Asociados S.A.,False,2022-01-25,2026-08-22 07:32:49
+PROD000947,SKU00000947,Política Bakery,Food,Bakery,Evelia Figuerola Escolano S.L.N.E,396.65,750.64,Grupo Carrillo S.Com.,False,2024-08-01,2026-09-24 12:43:53
+PROD000948,SKU00000948,Pequeño Televisions,Electronics,Televisions,Desarrollo RB S.A.,466.89,1105.76,Desarrollo TVVS S.Com.,False,2025-09-20,2026-09-19 22:49:48
+PROD000949,SKU00000949,Marcha Footwear,Clothing,Footwear,Consultoría Navarro y asociados S.Coop.,382.56,662.32,Banco MS S.Coop.,False,2025-09-27,2026-04-02 12:40:22
+PROD000950,SKU00000950,Peso Haircare,Personal Care,Haircare,Mancebo y Tejada S.L.,282.45,406.39,Compañía Cornejo S.L.N.E,False,2024-06-24,2026-05-23 16:02:01
+PROD000951,SKU00000951,Interior Footwear,Clothing,Footwear,Reynaldo Montes Ródenas S.A.,224.85,379.11,Construcción Guerra y asociados S.Coop.,True,2026-01-19,2026-09-06 07:36:38
+PROD000952,SKU00000952,Tenido Men,Clothing,Men,Machado y Moraleda S.Com.,259.77,647.11,Despacho Arnaiz S.L.L.,False,2021-05-31,2026-03-18 16:40:53
+PROD000953,SKU00000953,Apenas Meat,Food,Meat,Logística Cabezas y asociados S.C.P,492.23,708.82,Instalaciones ZLI S.L.N.E,False,2022-10-17,2024-08-15 19:36:25
+PROD000954,SKU00000954,Psoe Meat,Food,Meat,Hotel OECA S.A.,459.72,845.98,Grupo Agudo S.Coop.,True,2023-03-18,2025-10-14 15:39:44
+PROD000955,SKU00000955,Haber Dairy,Food,Dairy,Suministros Salgado & Asociados S.L.L.,231.26,314.69,Consultoría Carretero y asociados S.L.N.E,False,2021-03-22,2024-05-13 02:56:28
+PROD000956,SKU00000956,Siempre Women,Clothing,Women,Inmobiliaria Carnero S.L.N.E,118.03,264.97,Hotel DIRX S.L.,True,2025-03-13,2025-10-03 07:43:45
+PROD000957,SKU00000957,Vida Cosmetics,Personal Care,Cosmetics,Arenas y asociados S.A.,285.39,411.97,Falcón & Asociados S.L.N.E,True,2026-09-20,2026-12-04 10:38:50
+PROD000958,SKU00000958,Incluso Footwear,Clothing,Footwear,Restauración Gimeno S.L.,88.11,199.54,Tecnologías Cordero y asociados S.L.L.,True,2026-05-03,2026-05-06 02:17:28
+PROD000959,SKU00000959,Hombre Hygiene,Personal Care,Hygiene,Compañía Ibérica S.A.,20.61,46.19,Transportes FKCJ S.Coop.,False,2025-03-24,2025-10-29 12:02:23
+PROD000960,SKU00000960,Tomar Dairy,Food,Dairy,Tomé & Asociados S.L.N.E,461.09,738.4,Instalaciones del Sur S.Coop.,False,2026-05-15,2026-08-14 03:42:34
+PROD000961,SKU00000961,Decía Furniture,Home,Furniture,Teruel y asociados S.A.,435.15,633.61,Instalaciones YQI S.A.,True,2026-05-12,2026-10-11 07:39:45
+PROD000962,SKU00000962,Existen Furniture,Home,Furniture,Minería UGTR S.L.N.E,153.78,185.4,Guitart y Andres S.C.P,True,2024-12-14,2025-08-18 16:50:16
+PROD000963,SKU00000963,Esfuerzo Women,Clothing,Women,Barrera y Moraleda S.C.P,78.29,161.23,Reina y asociados S.L.L.,False,2025-04-26,2025-10-10 01:52:10
+PROD000964,SKU00000964,Público Furniture,Home,Furniture,Hermanos Torralba S.L.,112.6,173.54,Arroyo y asociados S.Com.,False,2024-08-14,2026-04-25 07:50:58
+PROD000965,SKU00000965,Presenta Audio,Electronics,Audio,Fábrica Canet S.L.N.E,169.41,303.65,Castelló & Asociados S.L.N.E,True,2022-11-19,2025-04-26 08:33:33
+PROD000966,SKU00000966,Tres Cosmetics,Personal Care,Cosmetics,Osorio & Asociados S.L.,132.75,224.08,Promociones Ibérica S.L.U.,False,2021-03-07,2024-05-28 02:18:58
+PROD000967,SKU00000967,Razones Audio,Electronics,Audio,Instalaciones Iberia S.L.N.E,241.5,342.31,Reyes & Asociados S.Coop.,False,2025-07-23,2026-05-26 05:08:39
+PROD000968,SKU00000968,Todo Haircare,Personal Care,Haircare,Familia Valls S.Com.,281.46,702.54,Aristides Crespo Luna S.Com.,True,2023-02-12,2023-03-05 04:34:09
+PROD000969,SKU00000969,Enero Computers,Electronics,Computers,Banco Integrales S.L.,134.6,232.94,Pérez y Castro S.L.L.,True,2022-12-16,2025-08-23 02:05:44
+PROD000970,SKU00000970,Te Beverages,Food,Beverages,Soluciones AR S.Coop.,212.92,344.98,Construcción Posada S.A.,False,2023-04-19,2023-08-28 21:55:17
+PROD000971,SKU00000971,Película Men,Clothing,Men,Rodríguez & Asociados S.Com.,385.3,531.13,Hermenegildo Cabo Lamas S.L.N.E,False,2026-02-25,2026-06-26 05:49:08
+PROD000972,SKU00000972,Hubiera Cosmetics,Personal Care,Cosmetics,Suministros Buendía & Asociados S.L.N.E,312.34,544.92,Tecnologías Luís & Asociados S.Com.,True,2025-11-26,2026-05-28 01:46:11
+PROD000973,SKU00000973,Minutos Accessories,Electronics,Accessories,Campoy y asociados S.A.T.,79.68,169.99,Hnos Guerra S.Com.,True,2025-03-25,2026-10-11 02:39:14
+PROD000974,SKU00000974,Estaba Dairy,Food,Dairy,Manufacturas Cobo & Asociados S.A.,123.04,244.65,Fábrica Trillo S.Coop.,True,2025-01-21,2026-04-03 09:56:16
+PROD000975,SKU00000975,Barcelona Men,Clothing,Men,Azeneth Guerrero Barral S.L.,172.95,386.68,Soluciones Merino y asociados S.L.L.,False,2021-09-18,2022-12-01 02:22:15
+PROD000976,SKU00000976,Santa Cleaning,Home,Cleaning,Adán y Ledesma S.L.,13.33,19.09,Caridad Valero Millán S.L.N.E,True,2021-04-24,2024-01-17 16:31:33
+PROD000977,SKU00000977,Pronto Accessories,Electronics,Accessories,Aroa Bertrán Calzada S.Com.,275.3,548.15,Restauración NI S.L.,True,2023-01-03,2024-05-16 22:59:19
+PROD000978,SKU00000978,Consejo Beverages,Food,Beverages,Banco ZGB S.A.,292.34,598.06,Pujol y Agullo S.Com.,True,2022-06-01,2024-02-04 04:47:44
+PROD000979,SKU00000979,Finalmente Women,Clothing,Women,Logística Peral & Asociados S.A.,31.93,45.37,Promociones Integrales S.Coop.,False,2024-09-14,2025-12-15 01:27:10
+PROD000980,SKU00000980,Español Beverages,Food,Beverages,Distribuciones Zamora S.L.,328.07,380.97,Agustín Moll Rico S.A.,False,2022-10-17,2026-10-10 08:09:32
+PROD000981,SKU00000981,Y Children,Clothing,Children,Finanzas Flores & Asociados S.Coop.,432.41,508.41,Busquets & Asociados S.L.,False,2025-01-01,2025-02-22 01:51:55
+PROD000982,SKU00000982,Bien Televisions,Electronics,Televisions,Gonzalez y asociados S.L.,255.25,538.09,Inmobiliaria Inteligentes S.L.L.,False,2026-01-21,2026-03-22 18:14:52
+PROD000983,SKU00000983,Sabe Furniture,Home,Furniture,Iñiguez y Francisco S.A.,94.84,173.17,Construcción Gascón S.C.P,False,2024-08-17,2025-12-04 23:11:53
+PROD000984,SKU00000984,Contra Skincare,Personal Care,Skincare,Restauración Murillo S.Coop.,21.8,52.21,Tecnologías Gallart & Asociados S.A.,False,2023-03-28,2025-08-19 14:45:33
+PROD000985,SKU00000985,Sí Footwear,Clothing,Footwear,Despacho Cózar S.Coop.,197.91,269.54,Hermanos Bermejo S.L.N.E,False,2022-12-22,2023-11-23 05:35:49
+PROD000986,SKU00000986,Pública Children,Clothing,Children,Teodoro Suarez Morillo S.Com.,313.37,460.3,Industrias UOKS S.L.L.,False,2021-06-12,2022-08-11 13:35:27
+PROD000987,SKU00000987,Aunque Meat,Food,Meat,Distribuciones Integrales S.L.,439.58,1033.91,Sala y Trillo S.L.,True,2023-09-12,2025-12-14 09:23:23
+PROD000988,SKU00000988,Ayer Hygiene,Personal Care,Hygiene,Olivé y Enríquez S.A.,114.34,184.25,Solano y asociados S.L.,False,2023-02-18,2026-01-17 16:21:20
+PROD000989,SKU00000989,Partidos Computers,Electronics,Computers,Restauración del Levante S.A.,365.49,677.24,Grupo Salamanca S.Com.,True,2022-10-27,2025-06-11 10:27:54
+PROD000990,SKU00000990,Elecciones Kitchen,Home,Kitchen,Manufacturas Burgos y asociados S.L.N.E,287.3,495.8,Hermanos Aragonés S.L.,False,2022-08-29,2022-09-15 10:39:00
+PROD000991,SKU00000991,Quién Hygiene,Personal Care,Hygiene,Hermanos Lledó S.L.,225.69,299.69,Hnos Santos S.Coop.,True,2026-06-17,2026-09-17 23:03:58
+PROD000992,SKU00000992,Aun Haircare,Personal Care,Haircare,Banco BUH S.L.,431.57,676.33,Compañía Rivas S.L.L.,True,2025-01-10,2026-08-15 11:49:12
+PROD000993,SKU00000993,Ninguna Kitchen,Home,Kitchen,Hermanos Cabanillas S.L.L.,328.8,628.84,Finanzas Alegria y asociados S.L.L.,True,2022-01-07,2022-06-30 03:14:28
+PROD000994,SKU00000994,Cuenta Men,Clothing,Men,Villalonga & Asociados S.L.N.E,279.56,679.5,Rico y Barriga S.A.,True,2023-09-11,2026-09-16 20:57:16
+PROD000995,SKU00000995,Sean Accessories,Electronics,Accessories,Compañía Duque y asociados S.A.,420.08,565.62,Soluciones Iberia S.L.,True,2025-04-08,2025-07-31 13:51:33
+PROD000996,SKU00000996,Don Footwear,Clothing,Footwear,Carranza y asociados S.Coop.,480.68,749.63,Talleres GE S.L.,False,2021-01-11,2023-09-04 18:06:30
+PROD000997,SKU00000997,Teatro Audio,Electronics,Audio,Grupo Alarcón S.A.T.,55.17,77.21,Seguí & Asociados S.L.N.E,False,2022-07-31,2025-04-12 10:36:43
+PROD000998,SKU00000998,Puso Haircare,Personal Care,Haircare,Desarrollo Inteligentes S.A.,298.99,437.04,Farmaceútica Lorenzo & Asociados S.Coop.,True,2023-02-06,2024-05-29 02:57:23
+PROD000999,SKU00000999,Asunto Men,Clothing,Men,Inmobiliaria Ibérica S.A.,344.69,618.17,Infraestructuras Sabater y asociados S.A.,False,2024-07-10,2025-06-26 00:24:48
+PROD001000,SKU00001000,Policía Women,Clothing,Women,Zabala y asociados S.L.L.,426.36,773.18,Banco Pol S.A.,True,2024-01-09,2026-06-25 23:21:24

@@ -1,0 +1,21 @@
+store_id,store_name,store_type,city,state,country,postal_code,opening_date,square_meters,manager_name,is_active
+STORE0001,RetailMart Lima 001,Convenience,Lima,Lima,Peru,24592,2020-11-17,509,Albano Llopis Hierro,False
+STORE0002,RetailMart Arequipa 002,Supermarket,Arequipa,Arequipa,Peru,39256,2013-10-18,2386,Rafa Calatayud Bonet,True
+STORE0003,RetailMart Trujillo 003,Convenience,Trujillo,La Libertad,Peru,81482,2020-01-18,1524,Alejandra Andrés Bueno,False
+STORE0004,RetailMart Chiclayo 004,Supermarket,Chiclayo,Lambayeque,Peru,13905,2013-09-20,1635,José Antonio de Flor,True
+STORE0005,RetailMart Piura 005,Supermarket,Piura,Piura,Peru,76237,2022-03-08,9963,Hortensia de Sanchez,True
+STORE0006,RetailMart Cusco 006,Convenience,Cusco,Cusco,Peru,36062,2020-01-10,9028,Sandalio Agudo-Cuervo,False
+STORE0007,RetailMart Huancayo 007,Supermarket,Huancayo,Junin,Peru,68878,2021-11-17,9754,Evita Lobo Cortés,False
+STORE0008,RetailMart Iquitos 008,Supermarket,Iquitos,Loreto,Peru,30926,2013-08-30,7024,Aroa Bru Pinto,False
+STORE0009,RetailMart Tacna 009,Hypermarket,Tacna,Tacna,Peru,30379,2011-08-24,3627,Soraya Núñez Lamas,False
+STORE0010,RetailMart Puno 010,Supermarket,Puno,Puno,Peru,22156,2023-09-25,6324,Pánfilo Segovia Casanovas,True
+STORE0011,RetailMart Chimbote 011,Hypermarket,Chimbote,Ancash,Peru,55082,2026-07-22,9991,Ani Marcos Pardo,False
+STORE0012,RetailMart Ica 012,Supermarket,Ica,Ica,Peru,70217,2019-10-28,8885,Pastor Baños,True
+STORE0013,RetailMart Cajamarca 013,Hypermarket,Cajamarca,Cajamarca,Peru,20328,2010-10-12,9144,Rolando del Bernal,False
+STORE0014,RetailMart Ayacucho 014,Convenience,Ayacucho,Ayacucho,Peru,91070,2024-07-20,6025,Toribio de Pinto,True
+STORE0015,RetailMart Pucallpa 015,Convenience,Pucallpa,Ucayali,Peru,19116,2014-09-24,850,Mercedes Patiño Cánovas,True
+STORE0016,RetailMart Tarapoto 016,Hypermarket,Tarapoto,San Martin,Peru,20458,2016-04-19,3914,Clementina Lasa Bellido,True
+STORE0017,RetailMart Huaraz 017,Hypermarket,Huaraz,Ancash,Peru,46434,2020-05-13,7528,Juanito Hierro Cárdenas,False
+STORE0018,RetailMart Moquegua 018,Supermarket,Moquegua,Moquegua,Peru,58520,2017-11-12,5920,Elba Gimenez Morata,True
+STORE0019,RetailMart Tumbes 019,Convenience,Tumbes,Tumbes,Peru,44993,2024-05-04,1269,Darío Antón Moles,True
+STORE0020,RetailMart Huanuco 020,Convenience,Huanuco,Huanuco,Peru,42087,2016-10-28,2777,Anacleto Galván-Miranda,False
