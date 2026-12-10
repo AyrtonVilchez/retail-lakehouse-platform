@@ -1,0 +1,101 @@
+customer_id,first_name,last_name,email,phone,gender,birth_date,city,state,country,registration_date,customer_segment,is_active,updated_at
+CUST010001,Feliciana,Cantón,llopisjose-ignacio@example.org,+34823 96 00 13,Other,1961-06-09,Burgos,Alicante,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010002,Joan,Vazquez,florlilia@example.net,+34948 379 402,Male,1999-09-01,Córdoba,Cádiz,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010003,José,Rocamora,leopoldo23@example.com,+34941 15 59 40,Other,1958-11-24,Barcelona,Teruel,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010004,Luna,Segovia,pinedocayetano@example.net,+34927931034,Other,1971-11-22,Baleares,Salamanca,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010005,Cebrián,Guerrero,pintoleopoldo@example.com,+34847553419,Female,1995-03-15,Alicante,Baleares,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010006,Fabiola,Donoso,angela83@example.net,+34 878 056 413,Female,1974-01-04,Málaga,Santa Cruz de Tenerife,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010007,Xiomara,Miranda,gabrielavalera@example.com,+34 844 42 38 84,Other,1995-09-09,Cuenca,Valencia,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010008,Margarita,Romero,oparedes@example.org,+34824 012 269,Other,1986-08-13,Ourense,León,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010009,Bernardo,Plaza,hsole@example.com,+34828 845 146,Male,1989-08-03,Salamanca,Granada,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010010,Fausto,Santiago,lagoangelita@example.org,+34900 89 32 52,Female,1986-06-28,Toledo,Lleida,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010011,Calista,Abascal,amaya01@example.com,+34879 03 91 17,Male,2008-07-15,Castellón,Cáceres,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010012,Olalla,Bayón,eduardotalavera@example.net,+34 986 963 834,Female,1963-03-07,Baleares,La Rioja,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010013,Sabas,Perea,cvillar@example.org,+34815 09 83 93,Male,1968-10-23,Jaén,Santa Cruz de Tenerife,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010014,Adrián,Belda,granadosborja@example.org,+34983347382,Female,1974-06-05,Valladolid,Madrid,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010015,Loreto,Suárez,milagrossuarez@example.com,+34825 656 670,Female,1964-11-24,La Rioja,Baleares,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010016,Ignacia,Cabello,quevedoluisa@example.com,+34 881 33 87 26,Male,2006-06-03,Sevilla,Segovia,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010017,Gervasio,Lopez,eiborra@example.com,+34825080132,Other,2006-12-05,Cuenca,Valencia,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010018,Santos,Torralba,reynaldoabril@example.com,+34887687234,Female,1969-12-27,Tarragona,Cádiz,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010019,Isaac,Barragán,mirbaudelio@example.org,+34981820812,Female,1991-09-11,Cádiz,Barcelona,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010020,Bruno,Bayo,sanchocarretero@example.net,+34800916998,Male,1968-09-11,Madrid,Sevilla,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010021,Maximiano,Julián,ruy24@example.com,+34707 991 183,Female,1973-06-16,La Coruña,Jaén,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010022,Antonia,Lara,pacobayona@example.org,+34846 78 49 80,Other,1977-02-01,Granada,Toledo,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010023,Guadalupe,Marí,canizaresjuan-luis@example.org,+34846 449 353,Other,1959-03-24,Badajoz,Santa Cruz de Tenerife,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010024,Jacinta,Laguna,diglesias@example.org,+34 886005242,Female,1995-02-08,Ourense,Valladolid,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010025,Manuela,Sala,hagusti@example.org,+34 800 598 262,Female,1998-12-19,Madrid,La Rioja,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010026,Ariel,Mendez,trini05@example.org,+34826 586 923,Other,1998-05-10,Toledo,Palencia,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010027,Rosaura,Cámara,socorrorevilla@example.org,+34 947342160,Other,1964-02-24,Huelva,Zaragoza,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010028,Rosa María,Sosa,heracliosegui@example.com,+34 877 036 541,Female,1972-09-16,Almería,Ávila,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010029,María Teresa,Lorenzo,felipa86@example.net,+34731429401,Male,1988-06-06,Granada,Badajoz,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010030,Débora,Rovira,luisina56@example.net,+34942934060,Other,1986-09-29,Valencia,Huelva,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010031,Aurora,Figueras,tomas15@example.net,+34 901846564,Other,1973-04-21,Murcia,Las Palmas,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010032,Casandra,Castejón,sosimopinilla@example.net,+34 901 68 04 43,Male,2002-11-07,Castellón,Girona,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010033,Tito,Montserrat,csala@example.net,+34976214895,Female,1966-06-26,Vizcaya,Palencia,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010034,Ciro,Gutierrez,jafet32@example.org,+34 977 917 693,Male,1955-02-01,Vizcaya,Salamanca,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010035,Lina,Plana,ppulido@example.org,+34 827632870,Other,1996-08-02,Las Palmas,La Coruña,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010036,Cecilia,Ibañez,sastreeliseo@example.com,+34 920 798 687,Female,1997-05-15,Málaga,Murcia,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010037,Teófila,Cuenca,qsandoval@example.org,+34984 73 47 14,Female,1995-05-03,Burgos,Castellón,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010038,Joel,Llabrés,miguel81@example.org,+34 942 23 16 65,Female,1962-03-17,Álava,Teruel,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010039,Candela,Solano,nbarrios@example.com,+34 729 67 05 46,Other,1978-06-12,Badajoz,La Rioja,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010040,Reyna,Rius,amarilisgimenez@example.com,+34736 56 27 29,Other,1981-08-07,Madrid,Navarra,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010041,Bibiana,Amores,famores@example.net,+34974204653,Other,1981-02-09,Albacete,Teruel,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010042,Wálter,Morillo,maria64@example.com,+34 976080531,Female,1969-02-09,Teruel,Ourense,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010043,Mercedes,Arjona,huertasheraclio@example.org,+34879271937,Other,1994-03-23,Huesca,Burgos,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010044,Juana,Jaén,cespedesmaria@example.org,+34 919663193,Male,1991-04-28,Ceuta,Madrid,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010045,Cristian,Mata,armengolovidio@example.net,+34820850671,Other,1981-02-03,Valladolid,Girona,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010046,Toribio,Paredes,encarnacion87@example.com,+34884531473,Female,1981-08-01,Málaga,Barcelona,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010047,Maricela,Sobrino,bnavarrete@example.com,+34 979354549,Male,1974-01-22,Sevilla,Málaga,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010048,Judith,Llorente,lolaramos@example.com,+34 977770143,Female,1989-09-20,Castellón,La Coruña,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010049,Sandalio,Hervia,teodoro85@example.com,+34 885443135,Other,1999-10-09,Zaragoza,Navarra,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010050,Dimas,Esteve,inocenciotome@example.com,+34985 941 343,Other,2001-04-01,Huelva,Murcia,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010051,Poncio,Escobar,alberto82@example.com,+34888 27 10 94,Female,1955-01-15,La Coruña,Ávila,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010052,Adora,Tejero,lnino@example.org,+34 828 16 71 90,Female,1969-02-14,Asturias,Córdoba,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010053,Evaristo,Company,che31@example.net,+34877 867 749,Female,2003-12-18,Baleares,Valladolid,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010054,Timoteo,Mayoral,cabezasmaria-carmen@example.org,+34 884 123 281,Female,1994-07-05,Zamora,Ourense,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010055,Faustino,Acedo,ssanjuan@example.net,+34743 447 134,Female,1983-12-02,Tarragona,Melilla,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010056,Mirta,Figuerola,icardona@example.org,+34 884 21 02 49,Female,1996-01-06,Girona,Navarra,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010057,Marianela,Malo,dcasanova@example.net,+34 885 88 77 19,Male,1972-08-20,Cáceres,Ourense,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010058,Aníbal,Rosales,elisabet40@example.org,+34724 902 787,Other,1967-07-10,Cuenca,Valencia,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010059,Yésica,Lobo,delfinaruano@example.net,+34824 756 551,Male,2007-05-09,Tarragona,Soria,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010060,Rosa,Cuevas,sergio74@example.net,+34 800715451,Male,1979-03-12,Navarra,Lugo,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010061,María Teresa,Quintero,sevillaseveriano@example.org,+34927977034,Female,1964-09-15,Cádiz,Badajoz,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010062,Carmela,Castro,urbano71@example.org,+34879 24 80 86,Female,1994-10-25,Salamanca,Palencia,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010063,Ciro,Gomila,serranodesiderio@example.net,+34 981 484 677,Other,2008-07-27,Cádiz,Albacete,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010064,Jose Francisco,Saura,rodolfofarre@example.net,+34820 46 58 40,Other,1986-07-12,Sevilla,Asturias,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010065,Lorenzo,Martín,ccomas@example.net,+34922886753,Female,1984-11-25,Almería,Huesca,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010066,José,Haro,xguillen@example.com,+34976662702,Other,1954-11-30,Córdoba,Granada,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010067,Ani,Mármol,sacristancornelio@example.net,+34844 621 745,Male,1983-01-14,Cáceres,Ourense,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010068,Estrella,Puga,moyareyes@example.net,+34 920 780 913,Other,1988-04-03,Pontevedra,Pontevedra,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010069,Evangelina,Madrigal,margaritabotella@example.com,+34 826 724 005,Female,1958-08-23,Álava,Melilla,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010070,Natividad,Barba,plinio56@example.org,+34 947922219,Female,1968-07-23,Barcelona,Barcelona,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010071,Sabina,Piñeiro,anastasiaclemente@example.org,+34 882 74 07 48,Male,1983-04-28,Jaén,Lleida,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010072,Fausto,Benavent,lojeda@example.com,+34881743671,Male,1995-06-03,Valladolid,Asturias,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010073,Jordi,Pizarro,consuelo44@example.org,+34944 409 097,Other,2008-06-04,Soria,Barcelona,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010074,Pepita,Macías,elviraortuno@example.org,+34881210470,Male,1995-04-07,Valladolid,Huesca,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010075,Cruz,Patiño,ciprianomarquez@example.com,+34849 32 85 88,Female,2002-10-22,Cuenca,Cuenca,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010076,Xiomara,Llamas,jose-angeltirado@example.com,+34828 712 368,Male,2002-09-29,Cantabria,Lleida,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010077,Pío,Bosch,qalcala@example.net,+34928 49 65 13,Male,1960-05-09,Madrid,Córdoba,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010078,Adriana,Amaya,yolanda93@example.net,+34 975461200,Male,1956-03-30,Ávila,Palencia,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010079,Marco,Ugarte,cabanillasjoel@example.net,+34 973 58 69 26,Female,1961-03-05,Soria,Ourense,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010080,Fátima,Cabeza,rraya@example.org,+34 876 773 515,Female,1998-12-01,Zamora,Córdoba,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010081,Candelas,Palmer,puigleoncio@example.org,+34824 390 053,Male,1960-04-03,Murcia,Melilla,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010082,Edgardo,Fuertes,galandelia@example.org,+34 922 290 422,Male,2007-04-09,Asturias,Ceuta,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010083,Calixta,Iglesia,damianamigo@example.org,+34879 950 240,Female,1952-12-14,La Rioja,Girona,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010084,Edmundo,Robledo,bartolomealba@example.com,+34983 917 839,Male,2004-11-19,Lleida,Toledo,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010085,Armando,Vázquez,rroldan@example.org,+34821 159 212,Other,1985-04-21,Tarragona,Valencia,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010086,Leonardo,Morcillo,ycabezas@example.net,+34875673657,Female,1959-09-23,Cuenca,Guadalajara,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010087,Sabas,Ricart,millateofilo@example.com,+34932 71 11 16,Female,1997-03-15,Salamanca,Vizcaya,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010088,Clemente,Peralta,cayetanabarreda@example.net,+34 922165604,Female,1990-02-27,Vizcaya,Huelva,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010089,Eli,Miguel,cristobal98@example.org,+34 978315851,Female,1962-06-22,Salamanca,Melilla,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010090,María Belén,Lopez,noemiromeu@example.net,+34 739 40 24 45,Other,2004-03-01,Ceuta,Asturias,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010091,Pascual,Aguado,jbanos@example.net,+34824 836 675,Female,1995-01-11,Ciudad,Badajoz,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010092,Fausto,Pelayo,lorena59@example.net,+34846 290 147,Female,1957-09-21,Teruel,Córdoba,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010093,Gisela,Rodrigo,asalamanca@example.com,+34 828 56 14 97,Female,1966-08-12,Pontevedra,Córdoba,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010094,Belen,Mendez,gimenezruperto@example.net,+34873 43 24 45,Other,1955-09-02,Almería,Segovia,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010095,Dimas,Aguilera,lros@example.org,+34 878885160,Male,1977-10-25,Tarragona,Salamanca,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010096,Tristán,Alfonso,tquiroga@example.net,+34828 605 297,Other,1980-05-13,Huelva,Girona,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010097,Paz,Paredes,ruedarafaela@example.org,+34 945 81 64 53,Other,1968-07-01,Valencia,Huelva,Peru,2026-12-09,Premium,True,2026-12-10 21:14:08
+CUST010098,Nazario,Diéguez,vicensevita@example.org,+34 872 552 312,Male,1988-01-19,Las Palmas,Cantabria,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
+CUST010099,José María,Figueroa,eligiacoronado@example.net,+34 980799799,Other,1957-01-26,Guipúzcoa,Madrid,Peru,2026-12-09,Regular,True,2026-12-10 21:14:08
+CUST010100,Mohamed,Molina,valeriobayo@example.com,+34901490581,Female,1982-01-13,Albacete,Madrid,Peru,2026-12-09,VIP,True,2026-12-10 21:14:08
