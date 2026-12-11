@@ -1,0 +1,2 @@
+customer_id,first_name,last_name,email,phone,gender,birth_date,city,state,country,registration_date,customer_segment,is_active,updated_at
+CUST_RESCUED_001,Juan Manuel,Álamo,leyremesa@example.com,+34937871331,Female,INVALID_DATE,Albacete,Palencia,Peru,2025-02-27,Premium,True,2025-08-10 12:12:16
