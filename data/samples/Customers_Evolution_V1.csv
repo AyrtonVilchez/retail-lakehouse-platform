@@ -1,0 +1,6 @@
+customer_id,first_name,last_name,email,phone,gender,birth_date,city,state,country,registration_date,customer_segment,is_active,updated_at
+CUST000001,Feliciana,Cantón,jacintochaparro@example.net,+34 826 81 96 00,Other,1991-05-28,Castellón,Ceuta,Peru,2020-03-18,Regular,True,2022-07-20 11:40:21
+CUST000002,Anselma,Amor,vidallobo@example.org,+34 847654235,Other,1954-06-22,Ávila,Jaén,Peru,2024-10-09,Premium,True,2026-07-22 16:49:57
+CUST000003,Cleto,Palomar,segoviabrunilda@example.org,+34941 184 959,Male,1982-01-09,Teruel,Asturias,Peru,2022-12-04,Regular,True,2024-01-18 22:03:09
+CUST000004,Artemio,Goñi,roxanacabrero@example.com,+34 886 75 25 53,Other,1960-08-19,Tarragona,Soria,Peru,2026-07-29,VIP,True,2026-08-13 11:51:27
+CUST000005,Flora,Bellido,fernandosevilla@example.com,+34 885 835 030,Other,1984-02-25,La Coruña,Cuenca,Peru,2025-03-07,Premium,True,2025-07-17 22:15:20
