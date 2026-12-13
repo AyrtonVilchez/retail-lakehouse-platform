@@ -4,11 +4,15 @@
 from pyspark.sql import SparkSession
 from pyspark.sql import functions as F
 
+# COMMAND ----------
+
 from src.pipelines.silver.quality_rules import (
     QUALITY_RULES,
     VALID_RECORD_CONDITION,
 )
 
+print(f"Total quality rules: {len(QUALITY_RULES)}")
+print(VALID_RECORD_CONDITION)
 
 # ---------------------------------------------------------
 # Spark session
