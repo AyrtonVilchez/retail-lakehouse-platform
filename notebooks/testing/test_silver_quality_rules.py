@@ -1,4 +1,6 @@
+# Databricks notebook source
 
+# COMMAND ----------
 from pyspark.sql import SparkSession
 from pyspark.sql import functions as F
 
