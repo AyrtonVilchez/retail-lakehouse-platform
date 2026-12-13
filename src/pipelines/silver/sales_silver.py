@@ -36,11 +36,35 @@ def sales_quarantine():
     return source_df.filter(~valid_condition)
 
 
-def _get_sales_with_dimensions():
-    sales = spark.read.table("retail.silver.sales_silver").alias("s")
-    customers = spark.read.table("retail.bronze.customers").alias("c")
-    products = spark.read.table("retail.bronze.products").alias("p")
-    stores = spark.read.table("retail.bronze.stores").alias("st")
+def _get_sales_with_dimensions(
+    sales_df=None,
+    customers_df=None,
+    products_df=None,
+    stores_df=None
+):
+    sales = (
+        sales_df
+        if sales_df is not None
+        else spark.read.table("retail.silver.sales_silver")
+    ).alias("s")
+
+    customers = (
+        customers_df
+        if customers_df is not None
+        else spark.read.table("retail.bronze.customers")
+    ).alias("c")
+
+    products = (
+        products_df
+        if products_df is not None
+        else spark.read.table("retail.bronze.products")
+    ).alias("p")
+
+    stores = (
+        stores_df
+        if stores_df is not None
+        else spark.read.table("retail.bronze.stores")
+    ).alias("st")
 
     df = (
         sales
