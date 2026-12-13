@@ -7,6 +7,9 @@ from src.pipelines.silver.quality_rules import (
     VALID_RECORD_CONDITION,
 )
 
+from src.pipelines.silver.transformations import (
+    get_sales_with_dimensions,
+)
 
 SOURCE_TABLE = "retail.bronze.historical_sales"
 
@@ -46,95 +49,31 @@ def _get_sales_with_dimensions(
         sales_df
         if sales_df is not None
         else spark.read.table("retail.silver.sales_silver")
-    ).alias("s")
+    )
 
     customers = (
         customers_df
         if customers_df is not None
         else spark.read.table("retail.bronze.customers")
-    ).alias("c")
+    )
 
     products = (
         products_df
         if products_df is not None
         else spark.read.table("retail.bronze.products")
-    ).alias("p")
+    )
 
     stores = (
         stores_df
         if stores_df is not None
         else spark.read.table("retail.bronze.stores")
-    ).alias("st")
-
-    df = (
-        sales
-        .join(
-            customers,
-            F.col("s.customer_id") == F.col("c.customer_id"),
-            "left"
-        )
-        .join(
-            products,
-            F.col("s.product_id") == F.col("p.product_id"),
-            "left"
-        )
-        .join(
-            stores,
-            F.col("s.store_id") == F.col("st.store_id"),
-            "left"
-        )
     )
 
-    return (
-        df
-        .select(
-            "s.*",
-            F.col("c.registration_date").alias("customer_registration_date"),
-            F.col("c.customer_segment").alias("customer_segment"),
-            F.col("p.created_at").alias("product_created_at"),
-            F.col("p.category").alias("product_category"),
-            F.col("st.opening_date").alias("store_opening_date"),
-            F.col("st.store_type").alias("store_type")
-        )
-        .withColumn(
-            "valid_customer_reference",
-            F.col("customer_registration_date").isNotNull()
-            & (F.col("transaction_date") >= F.col("customer_registration_date"))
-        )
-        .withColumn(
-            "valid_product_reference",
-            F.col("product_created_at").isNotNull()
-            & (F.col("transaction_date") >= F.to_date("product_created_at"))
-        )
-        .withColumn(
-            "valid_store_reference",
-            F.col("store_opening_date").isNotNull()
-            & (F.col("transaction_date") >= F.col("store_opening_date"))
-        )
-        .withColumn(
-            "valid_discount_amount",
-            F.round(
-                F.col("quantity") * F.col("unit_price")
-                * F.col("discount_percent") / 100,
-                2
-            ) == F.col("discount_amount")
-        )
-        .withColumn(
-            "valid_total_amount",
-            F.round(
-                F.col("quantity") * F.col("unit_price")
-                - F.col("discount_amount"),
-                2
-            ) == F.col("total_amount")
-        )
-        .withColumn(
-            "valid_advanced_quality",
-            F.col("valid_customer_reference")
-            & F.col("valid_product_reference")
-            & F.col("valid_store_reference")
-            & F.col("valid_discount_amount")
-            & F.col("valid_total_amount")
-        )
+    return get_sales_with_dimensions(
+        sales_df=sales,
+        customers_df=customers,
+        products_df=products,
+        stores_df=stores
     )
 
 @dp.materialized_view(name="sales_silver_enriched")

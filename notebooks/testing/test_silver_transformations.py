@@ -15,8 +15,8 @@ from pyspark.sql.types import (
 from datetime import date, datetime
 from decimal import Decimal
 
-from src.pipelines.silver.sales_silver import (
-    _get_sales_with_dimensions,
+from src.pipelines.silver.transformations import (
+    get_sales_with_dimensions,
 )
 
 # COMMAND ----------
