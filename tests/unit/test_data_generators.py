@@ -4,6 +4,7 @@ import pandas as pd
 from src.generators.customers import generate_customers
 from src.generators.products import generate_products
 from src.generators.stores import generate_stores
+from src.generators.cdc_events import generate_cdc_events
 
 
 def test_generate_customers():
@@ -50,3 +51,45 @@ def test_generate_stores():
     opening_dates = pd.to_datetime(df["opening_date"])
 
     assert (opening_dates <= pd.Timestamp("2026-12-09")).all()
+
+
+def test_generate_cdc_events(tmp_path):
+    file_path = generate_cdc_events(output_dir=tmp_path)
+
+    assert file_path.exists()
+
+    df = pd.read_csv(file_path)
+
+    expected_columns = [
+        "customer_id",
+        "customer_name",
+        "email",
+        "city",
+        "customer_segment",
+        "operation",
+        "sequence_num",
+    ]
+
+    assert list(df.columns) == expected_columns
+    assert len(df) == 6
+
+    assert df["sequence_num"].is_unique
+    assert sorted(df["sequence_num"].tolist()) == [1, 2, 3, 4, 5, 6]
+
+    assert set(df["operation"].unique()) == {
+        "INSERT",
+        "UPDATE",
+        "DELETE",
+    }
+
+    assert df["operation"].value_counts().to_dict() == {
+        "INSERT": 3,
+        "UPDATE": 2,
+        "DELETE": 1,
+    }
+
+    customer_sequences = df.groupby("customer_id")["sequence_num"]
+
+    assert customer_sequences.apply(
+        lambda sequences: sequences.is_monotonic_increasing
+    ).all()
