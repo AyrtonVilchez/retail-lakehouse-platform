@@ -5,6 +5,8 @@ from src.generators.customers import generate_customers
 from src.generators.products import generate_products
 from src.generators.stores import generate_stores
 from src.generators.cdc_events import generate_cdc_events
+from src.generators.cdc_out_of_order import generate_out_of_order_events
+
 
 
 def test_generate_customers():
@@ -93,3 +95,45 @@ def test_generate_cdc_events(tmp_path):
     assert customer_sequences.apply(
         lambda sequences: sequences.is_monotonic_increasing
     ).all()
+
+
+def test_generate_out_of_order_events(tmp_path):
+    output_dir = tmp_path / "cdc_out_of_order"
+
+    generate_out_of_order_events(output_dir)
+
+    output_file = output_dir / "customers_cdc_out_of_order.csv"
+
+    assert output_file.exists()
+
+    df = pd.read_csv(output_file)
+
+    assert len(df) == 3
+    assert list(df.columns) == [
+        "customer_id",
+        "customer_name",
+        "email",
+        "city",
+        "customer_segment",
+        "operation",
+        "sequence_num",
+        "arrival_order"
+    ]
+
+    assert df["customer_id"].nunique() == 1
+    assert df["customer_id"].iloc[0] == "CUST004"
+
+    assert df["sequence_num"].tolist() == [3, 1, 2]
+    assert df["arrival_order"].tolist() == [1, 2, 3]
+
+    assert df["operation"].tolist() == [
+        "UPDATE",
+        "INSERT",
+        "UPDATE"
+    ]
+
+    assert df["customer_segment"].tolist() == [
+        "VIP",
+        "REGULAR",
+        "PREMIUM"
+    ]
