@@ -1,4 +1,6 @@
 
+from pyspark.sql import DataFrame, SparkSession
+from delta.tables import DeltaTable
 from pyspark.sql import DataFrame
 from pyspark.sql import functions as F
 from pyspark.sql.types import (
@@ -88,3 +90,65 @@ def split_valid_and_invalid_events(
     )
 
     return valid_df, quarantine_df
+
+
+def persist_valid_events(
+    spark: SparkSession,
+    valid_df: DataFrame,
+) -> None:
+    """
+    Persist valid Kafka sales events into Silver using Delta MERGE.
+    """
+
+    if not spark.catalog.tableExists(SILVER_TABLE):
+        (
+            valid_df.write
+            .format("delta")
+            .mode("overwrite")
+            .saveAsTable(SILVER_TABLE)
+        )
+        return
+
+    delta_table = DeltaTable.forName(spark, SILVER_TABLE)
+
+    (
+        delta_table.alias("target")
+        .merge(
+            valid_df.alias("source"),
+            "target.event_id = source.event_id",
+        )
+        .whenMatchedUpdateAll()
+        .whenNotMatchedInsertAll()
+        .execute()
+    )
+
+
+def persist_quarantine_events(
+    spark: SparkSession,
+    quarantine_df: DataFrame,
+) -> None:
+    """
+    Persist rejected Kafka sales events into Quarantine using Delta MERGE.
+    """
+
+    if not spark.catalog.tableExists(QUARANTINE_TABLE):
+        (
+            quarantine_df.write
+            .format("delta")
+            .mode("overwrite")
+            .saveAsTable(QUARANTINE_TABLE)
+        )
+        return
+
+    delta_table = DeltaTable.forName(spark, QUARANTINE_TABLE)
+
+    (
+        delta_table.alias("target")
+        .merge(
+            quarantine_df.alias("source"),
+            "target.event_id = source.event_id",
+        )
+        .whenMatchedUpdateAll()
+        .whenNotMatchedInsertAll()
+        .execute()
+    )
