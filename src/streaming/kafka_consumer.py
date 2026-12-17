@@ -39,7 +39,7 @@ def get_kafka_stream_options(dbutils):
     )
 
     jaas_config = (
-        'org.apache.kafka.common.security.plain.PlainLoginModule required '
+        'kafkashaded.org.apache.kafka.common.security.plain.PlainLoginModule required '
         f'username="{api_key}" '
         f'password="{api_secret}";'
     )
@@ -50,7 +50,7 @@ def get_kafka_stream_options(dbutils):
         "kafka.security.protocol": "SASL_SSL",
         "kafka.sasl.mechanism": "PLAIN",
         "kafka.sasl.jaas.config": jaas_config,
-        "startingOffsets": "latest",
+        "startingOffsets": "earliest",
         "failOnDataLoss": "false",
     }
 
@@ -73,7 +73,7 @@ def decode_sales_stream(kafka_stream):
     Decode Kafka messages and preserve Kafka metadata.
     """
     from pyspark.sql.functions import col
-    
+
     return kafka_stream.select(
         col("key").cast("string").alias("event_key"),
         col("value").cast("string").alias("event_json"),
@@ -96,6 +96,7 @@ def write_sales_stream(sales_stream):
             "checkpointLocation",
             CHECKPOINT_LOCATION,
         )
+        .trigger(availableNow=True)
         .toTable(BRONZE_TABLE)
     )
 

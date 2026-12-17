@@ -53,10 +53,14 @@ def test_kafka_stream_options_authentication():
 
     assert 'username="test-api-key"' in jaas_config
     assert 'password="test-api-secret"' in jaas_config
+    assert (
+        "kafkashaded.org.apache.kafka.common.security.plain.PlainLoginModule"
+        in jaas_config
+    )
 
 
 def test_kafka_stream_options_starting_offsets():
     options = get_kafka_stream_options(MockDbutils())
 
-    assert options["startingOffsets"] == "latest"
+    assert options["startingOffsets"] == "earliest"
     assert options["failOnDataLoss"] == "false"
